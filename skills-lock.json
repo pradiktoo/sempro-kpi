@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "_catatan": "Diperbarui 12 Nov 2026 agar mencerminkan 13 skill yang benar-benar ada di .agents/skills/. Skill bertanda source 'unknown' terpasang tanpa catatan asal; jangan menebak repo-nya. Folder .agents/skills/shared/ bukan skill (tidak memuat SKILL.md).",
+  "skills": {
+    "academic-paper": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "academic-paper-reviewer": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "academic-pipeline": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "deep-research": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "humanize-academic-writing": {
+      "source": "momo2young/humanize-academic-writing",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "a014c0a5878ce277f00ab5dfa78e339cd159d447376b1bdc02335783b011e8e2"
+    },
+    "humanizer-id": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "humanizer-id-jurnal": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "scientific-schematics": {
+      "source": "kalarislabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/scientific-schematics/SKILL.md",
+      "computedHash": "3b72e5ab924ff34998dc5519e3fb4d7b2e95744ede0f29b477b658bf4f20e3cc"
+    },
+    "scientific-visualization": {
+      "source": "kalarislabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/scientific-visualization/SKILL.md",
+      "computedHash": "6878d329f6c3a7196d2217049e93677b7471eb4b00be5ec7f85b9c263eb24434"
+    },
+    "sr-screener": {
+      "source": "unknown",
+      "sourceType": "unknown",
+      "skillPath": "SKILL.md"
+    },
+    "uinjkt-fdikom-kpi-style": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": "SKILL.md",
+      "_catatan": "Diduga dibuat khusus untuk proyek ini (isinya spesifik KPI FDIKOM UIN Jakarta); tidak ada catatan unduhan."
+    },
+    "unslop": {
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "skillPath": "harness/pstack/claude-code/skills/unslop/SKILL.md",
+      "computedHash": "4069ec6c10a0228152079f52706221dc469a9e30a3040398eefd1e9c18fe6cf2"
+    },
+    "unslop-academic-writing": {
+      "source": "kalarislabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/unslop-academic-writing/SKILL.md",
+      "computedHash": "e33431158420fe77d4fb1716b5041b936aafd62ce8ffd40aad727156e5ee78ae"
+    }
+  }
+}

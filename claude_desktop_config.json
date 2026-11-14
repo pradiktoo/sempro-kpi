@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "uinjkt-repo-fetcher": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch",
+        "--ignore-robots-txt"
+      ]
+    },
+    "mendeley": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.mcpbundles.com/bundle/mendeley"
+      ]
+    },
+    "consensus": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.consensus.app/mcp"
+      ]
+    }
+  }
+}

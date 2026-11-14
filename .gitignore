@@ -1,0 +1,12 @@
+# Sampah Python (dibuat otomatis, bisa dibuat ulang)
+__pycache__/
+*.pyc
+
+# Berkas sementara Word/Office saat dokumen sedang dibuka
+~$*
+*.tmp
+
+# Berkas sistem
+Thumbs.db
+desktop.ini
+.DS_Store

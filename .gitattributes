@@ -1,0 +1,3 @@
+# Simpan setiap berkas persis apa adanya (tanpa mengubah akhir baris),
+# supaya isi folder di laptop dan di GitHub selalu identik.
+* -text
