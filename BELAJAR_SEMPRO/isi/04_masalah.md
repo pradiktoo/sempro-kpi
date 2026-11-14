@@ -96,13 +96,13 @@ Inilah tabel yang paling berguna saat sidang. Tiap rumusan masalah punya alatnya
 
 Mengikuti cara Toulmin membangun polanya. Klaim, data, dan pembenaran adalah kerangka dasar. Tiga berikutnya berfungsi sebagai penguat dan pembatas. RM 1 menanyakan kerangka dasarnya. RM 2 menanyakan bagaimana bukti sains dan dalil syariat diposisikan lewat dukungan, modalitas, dan sanggahan.
 
-Dasar: H.1.a; ck. 39 Toulmin hlm. 90–97 {ok}.
+Dasar: H.1.a; ck. 40 Toulmin hlm. 90–97 {ok}.
 
 ### T: Apa maksud “memosisikan bukti sains dan dalil syariat” di RM 2?
 
 Melihat klaim mana yang didukung sains dan klaim mana yang didukung syariat, serta seberapa pasti masing-masing dinyatakan. Toulmin menulis bahwa jenis dukungan berbeda antarbidang. Dalam dakwah sains-Islam, bidangnya dua.
 
-Dasar: H.1.a paragraf terakhir; ck. 40 Toulmin hlm. 96 {ok}. Frasa itu tidak didefinisikan tersendiri di naskah, jadi penjelasannya {l}.
+Dasar: H.1.a paragraf terakhir; ck. 41 Toulmin hlm. 96 {ok}. Frasa itu tidak didefinisikan tersendiri di naskah, jadi penjelasannya {l}.
 
 ### T: Videonya penuh *meme* dan teks layar. Kenapa tidak dianalisis?
 

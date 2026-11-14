@@ -187,13 +187,13 @@ Bila satu bagian naskah berubah, berkas di kolom kanan yang harus dicek.
 | :--- | :--- |
 | Sampul, judul | `01_judul.md`, `00_mulai.md` |
 | A paragraf 1–4, catatan kaki 1–7 | `02_idealita.md` |
-| A paragraf 5–akhir, catatan kaki 8–19, Tabel 1.1 | `03_realita.md` |
+| A paragraf 5–akhir, catatan kaki 8–20, Tabel 1.1 | `03_realita.md` |
 | B, C, D, E, F | `04_masalah.md`, `00_mulai.md` (peta dan tabel satu menit) |
-| G, Tabel 1.2, catatan kaki 20–32 | `05_terdahulu.md`, kartu "Kajian terdahulu" di `12_kuis.md` |
-| H.1.a, Gambar 1.2, catatan kaki 33–40 | `06_toulmin.md` |
-| H.1.b, H.2, catatan kaki 41–52 | `07_retorika.md` |
-| H.3, Bagan 1.1, I, catatan kaki 53 | `08_kerangka.md` |
-| J.1–J.11, catatan kaki 54–59, Tabel 1.5 | `09_metode.md` |
+| G, Tabel 1.2, catatan kaki 21–33 | `05_terdahulu.md`, kartu "Kajian terdahulu" di `12_kuis.md` |
+| H.1.a, Gambar 1.2, catatan kaki 34–41 | `06_toulmin.md` |
+| H.1.b, H.2, catatan kaki 42–53 | `07_retorika.md` |
+| H.3, Bagan 1.1, I, catatan kaki 54 | `08_kerangka.md` |
+| J.1–J.11, catatan kaki 55–60, Tabel 1.5 | `09_metode.md` |
 | J.6, Tabel 1.3, Tabel 1.4 | `10_mengode.md`, contoh "Video V1" di `06_toulmin.md` |
 | Catatan kaki dan Daftar Pustaka | `13_rujukan.md`, kartu "Siapa bilang apa" di `12_kuis.md`, semua tanda `{ok}` dan `{k}` |
 | Keputusan baru di `16`, temuan audit baru | tanya-jawab di berkas bagiannya, `14_terbuka.md` |
@@ -239,3 +239,4 @@ Yang bukan dari naskah dan diberi keterangan di halaman: semua kalimat "Bahasa s
 | 14 Nov 2026, 21.55 WIB | Claude (sesi chat) | sama | Atas arahan Dito 21.41: penjelasan dengan contoh sehari-hari. `06`: tabel enam elemen dengan contoh hujan, kotak "kata rem dan kata siapa", contoh diagram V1 menjadi argumen ketiga, dua kalimat disesuaikan dengan naskah. `10`: "Tabel 1.4 dijelaskan dari nol", kotak kata rem, tiga tanya-jawab baru. `12`: tiga soal kuis baru. `15`: kolom "Contoh sehari-hari" untuk 42 istilah. Aturan isi butir 9 ditambah. Versi sebelumnya ada di `arsip/` berakhiran `versi_14Nov_2141`. |
 | 14 Nov 2026, 22.20 WIB | Claude (sesi chat) | sama | Atas arahan Dito 22.07: hal baru dari sesi lain (berkas `34`, `35`) dimasukkan. `06`: "Tiga kacamata untuk video yang sama" dan tiga tanya-jawab (kenapa Toulmin belum dipakai di KPI, kenapa bukan van Dijk, beda dengan skripsi yang menguraikan *logos*). `14`: satu butir dibetulkan, empat butir keputusan ditambah. Semua bertanda jawaban lisan; angka dari `35` belum dicek ulang. |
 | 14 Nov 2026, 22.30 WIB | Claude (sesi chat) | sama | Atas pilihan Dito (GitHub Pages): repo umum `pradiktoo/ruang-belajar-sempro` dibuat lewat browser Claude Desktop, Pages diaktifkan dari `main`, dan `PASANG_KE_WEB.bat` ditambahkan. Skrip itu belum pernah dijalankan saat baris ini ditulis. |
+| 14 Nov 2026, 23.54 WIB | Claude (sesi chat) | `04` versi 14 Nov 23.54 | Mengikuti naskah (log `38`): satu catatan kaki baru (nomor 19), sehingga semua nomor catatan kaki 19 ke atas di berkas isi naik satu. `03`: butir 7 mengikuti kalimat *logos* yang baru. `06`: dua kalimat dasar jawaban. `07`: arti penyampaian lisan; daftar unsur yang masih “intonasi, jeda, dan gestur” dibetulkan. `13`: jumlah catatan kaki dan pustaka, satu baris baru (Afifah; Pramesti). `14`: satu butir selesai dibuang, tiga butir disesuaikan. `00`: baris versi. Versi sebelumnya ada di `arsip/` berakhiran `versi_14Nov_2354`. |

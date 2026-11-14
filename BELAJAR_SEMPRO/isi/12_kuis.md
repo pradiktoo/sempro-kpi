@@ -274,8 +274,8 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Kemp, Digital 2026 | Jangkauan iklan YouTube di Indonesia 151 juta, 65,5% pengguna internet. Catatan kaki 8. |
 | Marwantika dkk. (2026) | Minat dan produksi video pendek moderasi beragama di kalangan Gen Z meningkat 2019–2024. Catatan kaki 9. |
 | Rosfiani dkk. (2026) | Sebagian Gen Z meragukan kedalaman dakwah yang terlalu ringkas. Penelitiannya tentang TikTok. Catatan kaki 10. |
-| Bigliardi (2017) | Klaim “keajaiban ilmiah” digolongkan pseudoscience. Catatan kaki 11 dan 50. |
-| Khoiri & Sulthoni (2024) | Pengaitan ayat dengan sains berpeluang keliru bila ayat tidak memberi isyarat tegas. Catatan kaki 51. |
+| Bigliardi (2017) | Klaim “keajaiban ilmiah” digolongkan pseudoscience. Catatan kaki 11 dan 51. |
+| Khoiri & Sulthoni (2024) | Pengaitan ayat dengan sains berpeluang keliru bila ayat tidak memberi isyarat tegas. Catatan kaki 52. |
 | Toulmin (2003) | The Uses of Argument. Enam elemen hlm. 90–97; backing antarbidang hlm. 96; asal sebutan “model Toulmin” hlm. vii–viii. |
 | Schuetz | Entri teori argumentasi di Ensiklopedia Teori Komunikasi. Sentralitas penalaran bagi teori komunikasi. Halaman belum dicek ke buku. |
 | Băiaș (2025) | Menelaah keterbatasan model Toulmin dalam kajian retorika, hlm. 23–25. |

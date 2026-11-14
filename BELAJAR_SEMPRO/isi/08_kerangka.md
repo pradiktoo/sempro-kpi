@@ -5,7 +5,7 @@ kelompok: Epistemologi: teori dan metode
 nomor: Bagian 8 · Epistemologi
 judul: Kerangka pemikiran dan pernyataan penelitian
 sumber-naskah: Naskah: H.3, I
-bahan: 04 bagian H.3, Bagan 1.1, bagian I, catatan kaki 53; Pedoman hlm. 14
+bahan: 04 bagian H.3, Bagan 1.1, bagian I, catatan kaki 54; Pedoman hlm. 14
 tugas: Ceritakan kerangka pemikiranmu dari atas ke bawah tanpa melihat bagan. Lalu sebut lima dugaanmu.
 ---
 
@@ -44,7 +44,7 @@ tugas: Ceritakan kerangka pemikiranmu dari atas ke bawah tanpa melihat bagan. La
 5. Penyampaian lisan diduga **menegaskan** elemen argumen tersebut.
 
 > [!AKADEMIK] Dasar dugaan tentang *warrant*
-> Al-Farobi menemukan *warrant* lebih jarang muncul daripada klaim dan data. Guilfoyle dkk. menemukan siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya. {ok} ((ck. 53 (abstrak)))
+> Al-Farobi menemukan *warrant* lebih jarang muncul daripada klaim dan data. Guilfoyle dkk. menemukan siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya. {ok} ((ck. 54 (abstrak)))
 
 > [!SEDERHANA]
 > Orang biasanya menyebut kesimpulan dan buktinya, tetapi jarang mengucapkan “kenapa bukti itu nyambung”. Penelitian lain sudah menemukan hal itu. Aku menduga video ini pun begitu.
@@ -63,13 +63,13 @@ Dasar: Pedoman hlm. 14 {ok}; bagian I.
 
 Saya laporkan apa adanya. Misalnya, bila *warrant* ternyata lebih sering diucapkan, itu temuan yang berbeda dari Al-Farobi dan Guilfoyle dkk., dan justru layak dibahas.
 
-Dasar: Bagian I; ck. 53. Jawaban ini {l}.
+Dasar: Bagian I; ck. 54. Jawaban ini {l}.
 
 ### T: Apa dasar dugaanmu bahwa *warrant* lebih sering tersirat?
 
 Dua temuan terdahulu. Al-Farobi menemukan *warrant* lebih jarang muncul daripada klaim dan data. Guilfoyle dkk. menemukan siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya.
 
-Dasar: Bagian I; ck. 53 {ok} (abstrak).
+Dasar: Bagian I; ck. 54 {ok} (abstrak).
 
 ### T: Jelaskan kerangka pemikiranmu.
 

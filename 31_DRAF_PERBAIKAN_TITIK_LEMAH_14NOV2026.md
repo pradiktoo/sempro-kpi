@@ -1,7 +1,7 @@
 # 31 — DRAF Perbaikan Titik Lemah yang Bisa Dikerjakan Agen — 14 November 2026
 
 **Penulis berkas:** Claude (sesi chat tanpa terminal, lanjutan `28` dan `30`), atas permintaan Dito pukul 18.17 WIB.
-**Status per 14 Nov 19.50 WIB: butir 1 (versi `32`), 2a, 2b, 3, 4, 5, 6, dan 8 SUDAH DITERAPKAN atas ACC Dito ("gas", 19.43); rincian di `33`. Butir 2c dan 7 belum diterapkan (pilihan, belum dijawab).** Status lama: DRAF. Belum ada yang diterapkan. Naskah `04` dan docx tidak disentuh (`16` A.3). Setelah Dito menyetujui butir tertentu, hanya butir itu yang diterapkan (`16` H.5).
+**Status per 14 Nov 19.50 WIB: butir 1 (versi `32`), 2a, 2b, 3, 4, 5, 6, dan 8 SUDAH DITERAPKAN atas ACC Dito ("gas", 19.43); rincian di `33`. Butir 2c dan 7 belum diterapkan (pilihan, belum dijawab).** **Tambahan 14 Nov 23.54 WIB: butir 2c DITERAPKAN atas jawaban Dito 23.43 (log `38`); butir 7 tetap belum.** Status lama: DRAF. Belum ada yang diterapkan. Naskah `04` dan docx tidak disentuh (`16` A.3). Setelah Dito menyetujui butir tertentu, hanya butir itu yang diterapkan (`16` H.5).
 
 ## Cara memilih
 

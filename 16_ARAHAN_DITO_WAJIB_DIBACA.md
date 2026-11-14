@@ -2,7 +2,7 @@
 
 Berkas ini mengumpulkan semua arahan Dito agar tidak perlu diulang. Bila ada arahan baru, **tambahkan di sini** dengan tanggalnya. Bila dua arahan bertentangan, yang bertanggal lebih baru yang berlaku.
 
-Terakhir diperbarui: 14 November 2026, 16.12 WIB.
+Terakhir diperbarui: 14 November 2026, 23.54 WIB.
 
 ## A. Lingkup dan cara kerja
 
@@ -105,3 +105,13 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 5. (21.18) Contoh modalitas di Tabel 1.3 harus memenuhi dua syarat: ada di transkrip **dan** benar-benar menandai kadar kepastian. "Menurut sains modern" dikeluarkan karena hanya menyebut sudut pandang (temuan ChatGPT, dicek agen, ACC Dito).
 6. Arahan 14 Nov lain dicatat di berkasnya masing-masing: aturan Git dan ruang kerja tiap AI (`ATURAN_GIT_DAN_RUANG_KERJA_AI.md`), cek katalog perpustakaan (`24`), dan keputusan visual (E.8, `26`).
 6. (21.02) Semua percakapan Claude tentang proyek ini dan semua pekerjaannya dicatat ke folder, dan berkasnya dikirim juga ke chat. Rekap di `34`; hasil yang sebelumnya hanya ada di chat disalin ke `35` dan `36`.
+
+## K. Arahan 14 November 2026, 23.43 WIB
+
+1. Sebelum menjalankan perubahan, agen membaca dulu semua log riwayat dan isi folder, lalu melaporkan dengan jujur mana yang dibaca penuh dan mana yang belum. Tujuannya supaya isi yang masuk ke proposal benar. (Menguatkan I.1–I.3.)
+2. Draf kalimat *logos* di Latar Belakang (`35` Bagian 8) dan kalimat definisi penyampaian lisan (`31` butir 2c) **disetujui** dan diterapkan (log `38`). Halaman dua skripsi yang dikutip dibuka dulu di repositori sebelum naskah diubah.
+3. `31` butir 7 (Saputra 2025 sebagai kajian terdahulu ketiga belas) **belum diterapkan**; Dito menanyakan alasannya ("jadi banyak banget"). Menunggu jawaban Dito sesudah penjelasan.
+4. Catatan kaki Aristoteles (nomor lama 41, kini 42): diputuskan sesudah Dito ke perpustakaan.
+5. `DRAF3_GAYA_KPI_LANDASAN_TEORI.md` boleh dipindah ke arsip. Agen di sesi chat tidak bisa memindah berkas; berkasnya masih di folder utama.
+6. Satu halaman jawaban "kenapa Toulmin" untuk Pak Fanshoby boleh dibuat, **tetapi tidak dimasukkan ke proposal**.
+7. Nomor catatan kaki bergeser sejak log `38`: nomor lama 19–59 menjadi 20–60. Angka catatan kaki di Bagian G, H, dan log lama mengikuti penomoran saat ditulis.

@@ -156,7 +156,9 @@ Yang dibaca di tiap skripsi: abstrak, rumusan masalah, teori *logos*, temuan *lo
 
 Saran saat itu tetap Toulmin. Sudah ada preseden di KPI bahwa *logos* dirinci dengan alat tambahan di luar Aristoteles.
 
-## 8. Draf perbaikan satu kalimat Latar Belakang (BELUM DITERAPKAN)
+## 8. Draf perbaikan satu kalimat Latar Belakang (DITERAPKAN 14 Nov 23.54 WIB, log `38`)
+
+> Catatan 14 Nov 23.54: Dito menyetujui draf ini pukul 23.43. Sebelum diterapkan, rentang halaman kedua skripsi dibuka langsung di repositori UIN Jakarta dan cocok (Afifah h. 88–99; Pramesti h. 90–94). Teks di bawah dibiarkan sebagai riwayat.
 
 Kalimat di `04` baris 60 (masih ada per 14 Nov 21.06):
 

@@ -40,7 +40,7 @@ Hitung sendiri: Analisis (1) Struktur (2) Argumentasi (3) Pesan (4) Dakwah (5) P
 
 Karena yang saya lihat isinya, bukan gelar penyampainya. Dakwah dalam naskah saya dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Kelima video membahas ajaran Islam: keharaman babi, Isra' Mi'raj, hadis tinggi Nabi Adam, mukjizat Bulan terbelah, dan hukum tape. Di dalamnya dipakai dalil dan konsep syariat, misalnya *maqasid syariah* di V1 dan hadis tentang khamar di V5. Dari enam unsur dakwah, yang saya teliti adalah *maddah*, yaitu pesannya.
 
-Dasar: H.2.a; Aziz (ck. 48) dan Ilaihi (ck. 49) {k}. Uraian per video adalah {l}; di naskah, H.2.a hanya memuat definisinya.
+Dasar: H.2.a; Aziz (ck. 49) dan Ilaihi (ck. 50) {k}. Uraian per video adalah {l}; di naskah, H.2.a hanya memuat definisinya.
 
 ### T: Kenapa kata “Profesor” ditulis di judul?
 
@@ -58,7 +58,7 @@ Dasar: Berkas 05 dan keputusan rencana cadangan di berkas 16 {l}.
 
 Ya. Bentuknya monolog, satu orang berbicara kepada khalayak. Hendrikus menyebut cabang retorika yang membahas pidato tunggal sebagai *monologika*. Sharma menyebut pidato yang direkam dan diunggah ke *YouTube* sebagai *digital oratory*. Yang berubah salurannya, bukan kegiatannya.
 
-Dasar: H.1.b; ck. 42 Hendrikus {k}; ck. 47 Sharma {ok} (baru abstrak).
+Dasar: H.1.b; ck. 43 Hendrikus {k}; ck. 48 Sharma {ok} (baru abstrak).
 
 ### T: Apa beda “struktur argumentasi” dengan “isi pesan”?
 

@@ -73,7 +73,7 @@ Dasar: ck. 4 Nasution & Musyarrofah hlm. 133 {ok}; ck. 5 Aziz {k}.
 
 *Qaulan sadida* menuntut perkataan yang benar dan tidak memanipulasi fakta. Dalam model Toulmin, hal itu bisa diamati lewat modalitas dan sanggahan: apakah penutur menyatakan klaimnya sepasti buktinya, dan apakah ia menyebut pengecualiannya. Naskah saya menyebut ketepatan argumen sejalan dengan *qaulan sadida* dan *qaulan baligha*.
 
-Dasar: H.1.b; ck. 45 Arbi {k}. Penghubungan ke modalitas dan sanggahan adalah {l}.
+Dasar: H.1.b; ck. 46 Arbi {k}. Penghubungan ke modalitas dan sanggahan adalah {l}.
 
 ### T: Tafsir ayatnya kamu ambil dari mana?
 

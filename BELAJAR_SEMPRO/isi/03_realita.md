@@ -5,7 +5,7 @@ kelompok: Kerangka utama
 nomor: Bagian 3 · Kerangka utama
 judul: Realita dan celahnya
 sumber-naskah: Naskah: A, paragraf 5 sampai akhir
-bahan: 04 bagian A paragraf 5–akhir, catatan kaki 8–19; Tabel 1.1; J.8 kalimat terakhir
+bahan: 04 bagian A paragraf 5–akhir, catatan kaki 8–20; Tabel 1.1; J.8 kalimat terakhir
 tugas: Ceritakan realitanya dari dua sisi (konten dan penonton), lalu sebut celahnya dalam satu kalimat.
 ---
 
@@ -38,7 +38,7 @@ tugas: Ceritakan realitanya dari dua sisi (konten dan penonton), lalu sebut cela
 > 4. **Ada kanal yang mengangkat persoalan itu.** Pemiliknya Guru Besar Ilmu Kimia FMIPA UI. Lewat segmen `#BehindTheScience` ia menyampaikan monolog singkat tentang titik temu sains dan ajaran Islam.
 > 5. **Kolom komentar memperlihatkan dua hal.** Penonton memang menimbang ajaran agama dengan nalar sains, misalnya komentar bahwa penjelasan beliau menjawab pertanyaan “sedari SD”. Penonton juga menghargai kejujuran ilmiah, misalnya komentar bahwa iman yang kuat tidak perlu dibela dengan “hoax science”. Nama akun disamarkan. {ok} ((ck. 15))
 > 6. **Video babi menjadi gambaran cara beliau berargumen.** Keharaman diletakkan dalam kerangka *maqasid syariah*. Alasan cacing pita dinilai “tidak sepenuhnya kuat secara ilmiah”. Ketika ditanya adakah alasan ilmiah yang konkret, jawabannya “belum ada”, dan kata “belum” ditekankan. Riset DNA diangkat sebagai “pemantik” dan ujungnya disebut pertanyaan yang belum terjawab. {ok} ((ck. 16, V1 detik 00:13–01:43))
-> 7. **Penelitian KPI umumnya memakai Aristoteles.** Kerangka itu belum merinci bagaimana klaim ditopang bukti dan penalaran di dalam unsur *logos*. Untuk itu dipakai model Toulmin. {ok} ((ck. 18 Dwiputra, ck. 19 Toulmin hlm. 87–97))
+> 7. **Penelitian KPI umumnya memakai Aristoteles.** Sebagian sudah menguraikan *logos* lebih jauh, misalnya ke penalaran deduktif dan induktif atau entimem dan contoh. Uraian itu menggolongkan jenis penalaran, tetapi belum memetakan fungsi setiap pernyataan di dalam satu argumen. Untuk itu dipakai model Toulmin. {ok} ((ck. 18 Dwiputra; ck. 19 Afifah h. 88–99 dan Pramesti h. 90–94; ck. 20 Toulmin hlm. 87–97))
 
 ## Lima video yang diteliti
 
