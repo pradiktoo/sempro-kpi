@@ -2,7 +2,7 @@
 
 Berkas ini mengumpulkan semua arahan Dito agar tidak perlu diulang. Bila ada arahan baru, **tambahkan di sini** dengan tanggalnya. Bila dua arahan bertentangan, yang bertanggal lebih baru yang berlaku.
 
-Terakhir diperbarui: 14 November 2026, 13.55 WIB.
+Terakhir diperbarui: 14 November 2026, 16.12 WIB.
 
 ## A. Lingkup dan cara kerja
 
@@ -50,6 +50,7 @@ Terakhir diperbarui: 14 November 2026, 13.55 WIB.
 5. Sampul: **"Dosen Pembimbing"**, bukan "Dosen Pengampu" (arahan 13 Nov 00.22; pengampu adalah dosen mata kuliah). Nama: Muhammad Fanshoby, M.Sos.
 6. Keabsahan data **memakai istilah triangulasi** (sumber dan teori), ditambah ketekunan pengamatan dan pengodean ulang. Yang tidak boleh kembali: kalimat "memeriksa silang klaim ilmiah terhadap literatur kimia-fisika serta tafsir", karena penelitian ini memetakan struktur argumen, bukan menguji kebenaran isinya.
 7. Nama akun komentar penonton disamarkan (protokol di `09`).
+8. (14 Nov 15.51) **Unsur visual dibuang.** RM3 hanya penyampaian lisan menurut *pronuntiatio* (suara, jeda, mimik, gerak tubuh). Suntingan visual (teks layar, ilustrasi, *meme*) tidak dianalisis. Ini membalik bagian visual "Opsi B" di `09`; jangan dihidupkan lagi tanpa perintah Dito. Rincian di `26`.
 
 ## F. Hal yang masih menunggu jawaban Dito
 
@@ -84,7 +85,7 @@ Terakhir diperbarui: 14 November 2026, 13.55 WIB.
 15. (02.09) **Aturan berhenti.** Ulasan AI lain (ChatGPT, Gemini, atau agen ini) hanya boleh mengubah naskah bila temuannya (a) bisa ditunjuk di berkas atau sumber, dan (b) memang kesalahan: fakta keliru, sitasi keliru, isi yang saling bertentangan, atau aturan pedoman/arahan yang dilanggar. Temuan berbentuk "perlu diperkuat", "bisa ditanya penguji", atau "tambahkan kalimat pengaman" **tidak masuk naskah**; tempatnya di daftar tanya-jawab (`CATATAN_BELAJAR…`). Agen tidak menawarkan putaran perbaikan baru atas dasar temuan jenis kedua.
 16. (02.09) Skrip lama yang bisa menyesatkan agen lain tidak dibiarkan aktif; dipangkas atau diarsipkan (agen tidak menghapus berkas).
 
-Keputusan isi tambahan (melengkapi Bagian E): Tabel 1.4 berisi dua argumen berantai dari V1 dengan kode bernomor (C1…Q2); elemen yang tidak ada ditulis "tidak ditemukan"; contoh modalitas harus berasal dari transkrip; Gambar 1.2 dan Bagan 1.1 hanya boleh memuat istilah yang ada di naskah.
+Keputusan isi tambahan (melengkapi Bagian E): Tabel 1.4 berisi **tiga** argumen berantai dari V1 dengan kode bernomor (C1…Q3) sejak 14 Nov 19.50 (log `33`; sebelumnya dua argumen, C1…Q2); kunci keputusannya ada di `32` Bagian 6 dan alat ceknya `python tools/cek_tabel_1_4.py`; elemen yang tidak ada ditulis "tidak ditemukan"; contoh modalitas harus berasal dari transkrip; Gambar 1.2 dan Bagan 1.1 hanya boleh memuat istilah yang ada di naskah.
 
 Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Bagian 7. Riwayat: `17` Bagian 9 — ACC tujuh penanda, perbaikan sitasi Sharma dkk., Tabel 1.4, triangulasi sumber/podcast, Gambar 1.2 dan Bagan 1.1, serta butir audit pola.
 
@@ -94,3 +95,13 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 2. (13.32) Bacaan harus penuh, dan MCP serta repositori UIN Jakarta harus dicek sungguhan ("itu krusial"). Yang belum terbaca penuh dilaporkan apa adanya.
 3. (13.46) Sebelum mengubah berkas, agen mengecek ulang temuannya sendiri ke berkas dan sumbernya. Perubahan baru dikerjakan bila temuannya terbukti.
 4. (13.46) Repositori UIN Jakarta diakses lewat Claude Desktop (browser bawaannya).
+
+## J. Arahan 14 November 2026, sore
+
+1. (16.05) Cek ulang seluruh folder, lalu bersihkan yang lama dan yang sudah tidak cocok. Dikerjakan tanpa menghapus berkas (A.6): isi yang tidak cocok disesuaikan, versi sebelumnya diarsipkan. Rincian di `27`.
+2. (19.28–19.43) Tabel 1.4 diganti menjadi tiga argumen berantai dan dikunci (`32`, `33`). Dito menyetujui penerapannya bersama butir 2a, 2b, 3, 4, 5, 6, dan 8 di `31` dengan jawaban "gas". Butir 2c dan 7 di `31` tidak diterapkan karena berstatus pilihan dan belum dijawab. Tabel 1.4 tidak diaudit ulang kecuali `python tools/cek_tabel_1_4.py` melaporkan temuan atau ada kesalahan yang bisa ditunjuk (H.15).
+3. (19.28) Penjelasan untuk Dito ditulis sesederhana mungkin ("seperti menjelaskan ke bayi"): pakai contoh sehari-hari, baru istilahnya.
+4. Singkatan halaman di naskah: "h.", bukan "hlm." (mengikuti contoh di pedoman; `30`, `33`).
+5. (21.18) Contoh modalitas di Tabel 1.3 harus memenuhi dua syarat: ada di transkrip **dan** benar-benar menandai kadar kepastian. "Menurut sains modern" dikeluarkan karena hanya menyebut sudut pandang (temuan ChatGPT, dicek agen, ACC Dito).
+6. Arahan 14 Nov lain dicatat di berkasnya masing-masing: aturan Git dan ruang kerja tiap AI (`ATURAN_GIT_DAN_RUANG_KERJA_AI.md`), cek katalog perpustakaan (`24`), dan keputusan visual (E.8, `26`).
+6. (21.02) Semua percakapan Claude tentang proyek ini dan semua pekerjaannya dicatat ke folder, dan berkasnya dikirim juga ke chat. Rekap di `34`; hasil yang sebelumnya hanya ada di chat disalin ke `35` dan `36`.

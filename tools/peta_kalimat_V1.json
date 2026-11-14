@@ -1,0 +1,209 @@
+{
+ "video": "V1 (HcpfX82xOBQ)",
+ "catatan": "Peta seluruh kalimat V1 menurut transkrip di referensi_fulltext. 'bantahan': true menandai kalimat penutur yang membantah pendapat pihak lain (aturan ketiga J.6). Dibuat Claude 14 Nov 2026; dipakai tools/cek_tabel_1_4.py.",
+ "kalimat": [
+  {
+   "no": 1,
+   "waktu": "00:00",
+   "teks": "Babi diharamkan dalam Islam bukan karena kebiasaan kotornya atau mengandung cacing pita.",
+   "kedudukan": "pembuka; ringkasan isi yang diuraikan lagi mulai 00:41"
+  },
+  {
+   "no": 2,
+   "waktu": "00:04",
+   "teks": "Dalam sains ini tidak sepenuhnya benar.",
+   "kedudukan": "pembuka; ringkasan isi yang diuraikan lagi mulai 00:41"
+  },
+  {
+   "no": 3,
+   "waktu": "00:06",
+   "teks": "Ada alasan lain yang lebih kuat dari pernyataan tersebut.",
+   "kedudukan": "pembuka; ringkasan isi yang diuraikan lagi mulai 00:41"
+  },
+  {
+   "no": 4,
+   "waktu": "00:09",
+   "teks": "Saya Prof. Zulys, guru besar FMIPA UI.",
+   "kedudukan": "perkenalan; bukan elemen argumen"
+  },
+  {
+   "no": 5,
+   "waktu": "00:11",
+   "teks": "Kita bahas dalam behind the science.",
+   "kedudukan": "perkenalan; bukan elemen argumen"
+  },
+  {
+   "no": 6,
+   "waktu": "00:13",
+   "teks": "Dalam Islam, setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut maqasid syariah.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "B3"
+  },
+  {
+   "no": 7,
+   "waktu": "00:17",
+   "teks": "Tujuan syariah yaitu menjaga agama, jiwa, akal, keturunan, dan harta.",
+   "kedudukan": "rincian dukungan (maqasid syariah); tidak ditampilkan"
+  },
+  {
+   "no": 8,
+   "waktu": "00:22",
+   "teks": "Artinya apa yang dihalalkan dan diharamkan selalu mengarah pada satu kebaikan untuk manusia. meskipun tidak selalu langsung bisa kita pahami.",
+   "kedudukan": "rincian dukungan (maqasid syariah); tidak ditampilkan"
+  },
+  {
+   "no": 9,
+   "waktu": "00:30",
+   "teks": "Lalu, bagaimana dengan haramnya babi?",
+   "kedudukan": "pertanyaan peralihan; bukan elemen argumen"
+  },
+  {
+   "no": 10,
+   "waktu": "00:32",
+   "teks": "Sering kita dengar alasan-alasan seperti babi membawa penyakit cacing pita, bakteri patogen, hidup di lingkungan kotor, perilaku biologisnya menyimpang.",
+   "kedudukan": "pendapat pihak lain yang dibantah; bukan argumen penutur"
+  },
+  {
+   "no": 11,
+   "waktu": "00:41",
+   "teks": "Namun jujur sebagai ilmuwan, alasan-alasan ini tidak sepenuhnya kuat secara ilmiah.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "C1",
+   "bantahan": true
+  },
+  {
+   "no": 12,
+   "waktu": "00:46",
+   "teks": "Karena teknologi modern bisa mensterilkan bakteri patogen, menghilangkan cacing pita.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "D1"
+  },
+  {
+   "no": 13,
+   "waktu": "00:50",
+   "teks": "Hewan lain juga biasa hidup kotor dan perilaku biologisnya menyimpang tapi tetap halal.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "D1"
+  },
+  {
+   "no": 14,
+   "waktu": "00:55",
+   "teks": "Jadi, apakah ada alasan ilmiah konkret yang bisa menjawab keharaman babi ini?",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "C2"
+  },
+  {
+   "no": 15,
+   "waktu": "00:59",
+   "teks": "Jawabannya belum ada.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "C2"
+  },
+  {
+   "no": 16,
+   "waktu": "01:00",
+   "teks": "Perlu digarisbawahi kata belum.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "Q2"
+  },
+  {
+   "no": 17,
+   "waktu": "01:02",
+   "teks": "Artinya bisa jadi dengan riset lebih lanjut kita bisa temukan jawaban pasti.",
+   "kedudukan": "penjelasan kata \"belum\"; bukan sanggahan (keputusan 13 Nov, log 18)"
+  },
+  {
+   "no": 18,
+   "waktu": "01:06",
+   "teks": "Sebagai pemantik kita bahas salah satu argumen menarik riset soal DNA pada babi.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 19,
+   "waktu": "01:10",
+   "teks": "Riset menunjukkan kemiripan DNA manusia dan babi mencapai 98%.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 20,
+   "waktu": "01:13",
+   "teks": "Beberapa struktur organ babi seperti jantung, ginjal, kulit sangat mirip dengan manusia.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 21,
+   "waktu": "01:18",
+   "teks": "Bahkan digunakan dalam teknologi xenotransplantasi cangkok organ di University of Maryland School of Medicine.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 22,
+   "waktu": "01:24",
+   "teks": "Hasilnya pasien bisa hidup hingga 2 bulan.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 23,
+   "waktu": "01:26",
+   "teks": "Ini menunjukkan satu hal.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 24,
+   "waktu": "01:28",
+   "teks": "Secara biologis babi adalah hewan yang dekat dengan manusia.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 25,
+   "waktu": "01:31",
+   "teks": "Kalau suatu hari teknologi rekayasa genetika organ babi semakin maju, apakah dapat disimpulkan bahwa memakan babi akan mendekati konsep kanibalisme semu?",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 26,
+   "waktu": "01:41",
+   "teks": "sebuah pertanyaan yang belum terjawab sepenuhnya oleh sains.",
+   "kedudukan": "argumen sisipan tentang DNA (\"pemantik\"); dipetakan pada tahap analisis"
+  },
+  {
+   "no": 27,
+   "waktu": "01:45",
+   "teks": "Sains adalah proses memahami sunatullah bisa semakin menguatkan keyakinan tapi tidak selalu menjadi dasar utama ketaatan.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "C3"
+  },
+  {
+   "no": 28,
+   "waktu": "01:52",
+   "teks": "Karena iman tidak membutuhkan pembuktian laboratorium.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "W3"
+  },
+  {
+   "no": 29,
+   "waktu": "01:55",
+   "teks": "Kita taat karena yakin Allah maha tahu.",
+   "kedudukan": "masuk Tabel 1.4",
+   "kode": "B3"
+  },
+  {
+   "no": 30,
+   "waktu": "01:57",
+   "teks": "Tidak perlu menunggu paham semua hikmahnya.",
+   "kedudukan": "penegasan ulang klaim ketiga; tidak ditampilkan"
+  },
+  {
+   "no": 31,
+   "waktu": "01:59",
+   "teks": "Bahkan kita tetap taat sebelum sains menemukannya.",
+   "kedudukan": "penegasan ulang klaim ketiga; tidak ditampilkan"
+  },
+  {
+   "no": 32,
+   "waktu": "02:02",
+   "teks": "Wall bawab. Hanya Allah yang maha tahu.",
+   "kedudukan": "penutup (transkrip otomatis salah dengar; di layar tertulis \"Wallahu a'lam bish shawab\"); bukan elemen argumen"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{JUDUL_HALAMAN}} (versi cetak)</title>
+<!--
+  BERKAS INI HASIL BANGUN. JANGAN DISUNTING LANGSUNG.
+  Versi cetak dari folder isi/. Dibuat ulang oleh bangun_halaman.py bersama halaman layar.
+  Cara mencetak: buka berkas ini di Chrome atau Edge, tekan Ctrl+P, kertas A4.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tata letak: buku cetak A4, satu kolom, tiap bagian mulai di halaman baru. */
+:root{
+  color-scheme:light;
+  --ink:#111; --muted:#555; --line:#bbb; --soft:#f0f2f0; --accent:#0b6e69;
+  --c:#b23a48; --d:#2a6bb5; --w:#2c8a57; --b:#8a5a2b; --q:#a8700f; --r:#7548b0; --p:#55606e;
+  --f:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+@page{ size:A4; margin:16mm 15mm 18mm; @bottom-center{ content:counter(page); font-family:"Segoe UI",Arial,sans-serif; font-size:9pt; color:#555 } }
+*{box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+html{background:#fff}
+body{margin:0 auto; max-width:180mm; padding:0 4mm; background:#fff; color:var(--ink); font-family:var(--f); font-size:10.5pt; line-height:1.45}
+@media screen{ body{padding:12mm 5mm} }
+h1{font-size:24pt; line-height:1.1; margin:0 0 4mm}
+h2{font-size:16pt; line-height:1.15; margin:0}
+h3{font-size:12pt; margin:5mm 0 2mm; break-after:avoid}
+h4{font-size:10.5pt; margin:3.5mm 0 1.5mm; break-after:avoid}
+p{margin:1.6mm 0}
+ul,ol{margin:1.6mm 0; padding-left:6mm}
+li{margin:.8mm 0}
+a{color:inherit; text-decoration:none}
+a[href^="http"]::after{content:" (" attr(href) ")"; font-size:8.5pt; color:var(--muted); word-break:break-all}
+code{font-family:Consolas,"Courier New",monospace; font-size:9.5pt}
+small{font-size:8.5pt; color:var(--muted)}
+
+.sampul{min-height:240mm; display:flex; flex-direction:column; justify-content:center; break-after:page}
+.sampul .garis{height:3mm; width:40mm; background:var(--accent); margin-bottom:8mm}
+.sampul ol{columns:2; column-gap:10mm; margin-top:3mm}
+.sampul .ket{color:var(--muted); font-size:9.5pt; margin-top:8mm}
+
+.modul{break-before:page}
+.modul:first-of-type{break-before:auto}
+.hero h1{font-size:15pt; margin-bottom:1mm}
+.hero .ver{display:flex; flex-wrap:wrap; gap:2mm; margin:2mm 0 4mm}
+.hero .ver span{font-size:8.5pt; border:.3mm solid var(--line); border-radius:3mm; padding:.3mm 2.5mm}
+.mhead{border-bottom:.6mm solid var(--ink); padding-bottom:2mm; margin-bottom:3mm}
+.mhead .no{display:block; font-size:8.5pt; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:700}
+.mhead .src{font-size:8.5pt; color:var(--muted)}
+
+.inti{border-left:1.4mm solid var(--accent); background:var(--soft); padding:2.5mm 4mm; margin:3mm 0; break-inside:avoid}
+.inti .lbl{display:block; font-size:8pt; letter-spacing:.08em; text-transform:uppercase; color:var(--accent)}
+.duo{display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin:3mm 0; break-inside:avoid}
+.duo > div{border:.3mm solid var(--line); border-top:1mm solid var(--ink); padding:2mm 3mm}
+.duo > div.sd{border-top-color:var(--accent)}
+.duo .lbl{display:block; font-size:8pt; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.card,.warnbox{border:.3mm solid var(--line); padding:2.5mm 4mm; margin:3mm 0; break-inside:avoid}
+.card > h4:first-child{margin-top:0}
+.warnbox{border-left:1.4mm solid var(--q)}
+.note{font-size:9pt; color:var(--muted)}
+.kutip{border-left:1mm solid var(--ink); padding:1.5mm 4mm; margin:3mm 0; break-inside:avoid}
+.kutip small{display:block; margin-top:1mm}
+.kalimat{background:var(--soft); padding:2mm 3mm}
+
+.st{font-size:8pt; border:.3mm solid var(--w); border-radius:3mm; padding:0 2mm; white-space:nowrap}
+.st.k{border-color:var(--q); background:#fdf3dc}
+.st.l{border-color:var(--p); border-style:dashed}
+.ck{font-size:8.5pt; color:var(--muted)}
+.el{display:inline-block; min-width:4.6mm; text-align:center; border-radius:1mm; padding:0 1mm; font-weight:700; font-size:9pt; color:#fff}
+.el-c{background:var(--c)} .el-d{background:var(--d)} .el-w{background:var(--w)} .el-b{background:var(--b)} .el-q{background:var(--q)} .el-r{background:var(--r)} .el-p{background:var(--p)}
+
+.tw{margin:3mm 0}
+table{border-collapse:collapse; width:100%; font-size:9.5pt}
+th,td{border:.3mm solid var(--line); padding:1.3mm 2mm; text-align:left; vertical-align:top}
+th{background:var(--soft); font-size:8.5pt; text-transform:uppercase; letter-spacing:.04em}
+tr{break-inside:avoid}
+td.num{white-space:nowrap}
+td.sela{background:var(--soft); font-size:9pt}
+
+.rantai{counter-reset:r; margin:3mm 0}
+.rantai > div{counter-increment:r; display:grid; grid-template-columns:7mm 1fr; gap:2mm; padding:1.2mm 0; border-bottom:.2mm solid var(--line); break-inside:avoid}
+.rantai > div::before{content:counter(r); font-weight:700; width:5.5mm; height:5.5mm; border-radius:50%; background:var(--ink); color:#fff; text-align:center; font-size:8.5pt; line-height:5.5mm}
+.rantai p{margin:0}
+.angka{display:grid; grid-template-columns:repeat(4,1fr); gap:2.5mm; margin:3mm 0}
+.angka div{border:.3mm solid var(--line); padding:2mm 2.5mm; break-inside:avoid}
+.angka b{display:block; font-size:14pt; color:var(--accent)}
+.angka span{font-size:8.5pt; color:var(--muted)}
+.timbang{display:grid; grid-template-columns:1fr auto 1fr; gap:3mm; margin:3mm 0; break-inside:avoid}
+.timbang > div{border:.3mm solid var(--line); padding:2mm 3mm}
+.timbang .vs{border:0; align-self:center; font-weight:700; color:var(--muted); padding:0}
+.timbang h4{margin-top:0}
+.corong{display:flex; flex-direction:column; align-items:center; gap:1.2mm; margin:3mm 0; break-inside:avoid}
+.corong div{border:.3mm solid var(--line); padding:1.2mm 3mm; text-align:center; font-size:9.5pt}
+.peta{margin:3mm 0}
+.band{display:grid; grid-template-columns:42mm 1fr; gap:2.5mm; break-inside:avoid}
+.band .q{background:var(--ink); color:#fff; padding:2mm 3mm; font-weight:700; font-size:9.5pt}
+.band .q small{display:block; color:#ddd; font-weight:400}
+.band .steps{display:flex; gap:2mm}
+.band .steps a{flex:1; border:.3mm solid var(--line); padding:1.5mm 2.5mm; font-size:9pt}
+.band .steps a b{display:block}
+.panah{text-align:center; font-size:7pt; color:var(--muted); line-height:1.6}
+.judul-bedah{display:grid; grid-template-columns:repeat(3,1fr); gap:2.5mm; margin:3mm 0}
+.judul-bedah div{border:.3mm solid var(--line); padding:2mm 2.5mm; break-inside:avoid}
+.judul-bedah b{display:block}
+.judul-bedah span{display:block; font-size:8pt; text-transform:uppercase; letter-spacing:.05em; color:var(--accent)}
+.judul-bedah p{margin:0; font-size:9pt; color:var(--muted)}
+.ayat{font-family:"Amiri","Traditional Arabic","Times New Roman",serif; font-size:17pt; line-height:1.9; direction:rtl; text-align:right; margin:1mm 0}
+
+.qa-c{border-top:.2mm solid var(--line); padding:1.5mm 0 1mm; break-inside:avoid}
+.qa-c .q{font-weight:700}
+.qa-c .q::before{content:"T: "; color:var(--accent)}
+.qa-c .dasar{font-size:9pt; color:var(--muted)}
+.tulis{margin-top:5mm; break-inside:avoid; font-size:9.5pt}
+.tulis .ruang{height:42mm; border:.3mm dashed var(--line); margin-top:1.5mm;
+  background:repeating-linear-gradient(#fff, #fff 7.6mm, #ddd 7.6mm, #ddd 7.9mm)}
+ul.cek-c{list-style:none; padding:0}
+ul.cek-c li{display:grid; grid-template-columns:6mm 1fr; gap:1.5mm; padding:1.2mm 0; border-bottom:.2mm solid var(--line); break-inside:avoid}
+ul.cek-c .kotak{width:4mm; height:4mm; border:.4mm solid var(--ink); margin-top:.8mm}
+ul.cek-c small{display:block}
+ol.soal-c > li{margin:2mm 0; break-inside:avoid}
+ol.soal-c ol{margin:.5mm 0}
+ol.kunci-c{columns:2; column-gap:8mm; font-size:9.5pt}
+ol.kunci-c li{break-inside:avoid}
+.foot{font-size:8.5pt; color:var(--muted); border-top:.3mm solid var(--line); margin-top:8mm; padding-top:2mm}
+@media screen and (max-width:600px){ .duo,.timbang,.band,.judul-bedah{grid-template-columns:1fr} .angka{grid-template-columns:1fr 1fr} .band .steps{flex-direction:column} .sampul ol,ol.kunci-c{columns:1} }
+</style>
+</head>
+<body>
+<div class="sampul">
+  <div class="garis"></div>
+  <h1>{{JUDUL_HALAMAN}}</h1>
+  <p>Versi cetak. Bahan belajar untuk menguasai proposal sendiri: tiap bagian ditulis dengan bahasa akademik dan bahasa sederhana, disertai pertanyaan yang mungkin diajukan dosen dan dasar rujukannya.</p>
+  <h3>Isi</h3>
+  <ol>
+{{DAFTAR_ISI}}
+  </ol>
+  <p class="ket">Tanda di samping rujukan: <span class="st">sudah dicek</span> isi dan halamannya sudah dicocokkan dengan sumbernya. <span class="st k">belum dicek ke buku</span> halamannya belum dicocokkan dengan buku. <span class="st l">jawaban lisan</span> tidak tertulis di naskah.</p>
+</div>
+
+{{ISI}}
+
+<p class="foot">{{PENUTUP}}</p>
+</body>
+</html>

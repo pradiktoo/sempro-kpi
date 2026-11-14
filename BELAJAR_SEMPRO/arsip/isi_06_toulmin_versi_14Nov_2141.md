@@ -1,0 +1,202 @@
+---
+id: toulmin
+menu: 6. Teori utama: Toulmin
+kelompok: Epistemologi: teori dan metode
+nomor: Bagian 6 · Epistemologi
+judul: Teori utama: Model Argumentasi Toulmin
+sumber-naskah: Naskah: H.1.a
+bahan: 04 bagian H.1.a, Gambar 1.2, catatan kaki 33–40; berkas 11; riset_toulmin/; 16 E.1–E.3
+tugas: Buat satu argumen dari hidupmu sendiri (misalnya kenapa kamu memilih topik ini), lalu tunjukkan mana C, D, W, B, Q, dan R-nya.
+---
+
+> [!INTI]
+> Stephen Toulmin menulis buku The Uses of Argument pada tahun 1958. Menurutnya, pola premis lalu kesimpulan terlalu sederhana untuk menilai argumen sehari-hari. Ia meniru cara orang berargumen di pengadilan. Sebuah argumen ia bagi menjadi enam bagian. Klaim adalah yang mau ditegakkan. Data adalah buktinya. Pembenaran atau warrant adalah jembatan dari bukti ke klaim. Dukungan atau backing adalah penjamin jembatan itu. Modalitas atau qualifier adalah kadar yakinnya. Sanggahan atau rebuttal adalah keadaan ketika klaim itu tidak berlaku. Dalam penelitianmu, model ini menjadi pisau analisis untuk membedah tiap kalimat Profesor Zulys.
+
+> [!AKADEMIK]
+> Teori utama penelitian ini adalah Model Argumentasi Stephen E. Toulmin, yang membedah argumen ke dalam enam elemen: *claim*, *data*, *warrant*, *backing*, *qualifier*, dan *rebuttal*. Model ini dipakai sebagai pisau analisis untuk memetakan susunan argumen dalam monolog singkat, dalam payung teori argumentasi dan retorika.
+
+> [!SEDERHANA]
+> Toulmin memberiku enam laci. Setiap kalimat dalam video kumasukkan ke laci yang sesuai dengan tugasnya. Dari situ kelihatan argumen itu berdiri di atas apa.
+
+## Dari mana model ini datang
+
+> [!LANGKAH]
+> 1. **Kritik terhadap silogisme.** Silogisme hanya mengenal premis dan kesimpulan. Toulmin menilainya terlalu sederhana untuk menilai argumen sehari-hari. {ok} ((ck. 33, Toulmin hlm. 1–2, 87–89))
+> 2. **Meminjam cara kerja hukum.** Di pengadilan, sebuah klaim dipertahankan di hadapan pihak lain melalui bukti, alasan, dan dukungan, dengan batas dan pengecualian tertentu. {ok} ((ck. 34, Toulmin hlm. 7–8))
+> 3. **Enam elemen.** Tiga yang pertama adalah kerangka dasar. Tiga berikutnya berfungsi sebagai penguat dan pembatas. {ok} ((ck. 39, Toulmin hlm. 90–97))
+
+## Enam elemen, lihat bekerja pada contoh
+
+> [!WIDGET] diagram-toulmin
+
+## Definisi di naskahmu dan artinya
+
+| Elemen | Definisi di naskah (H.1.a) | Bahasa sederhana |
+| --- | --- | --- |
+| [C] Klaim | Pernyataan atau kesimpulan yang diajukan agar diterima khalayak. | Ujung yang mau ia tuju. |
+| [D] Data | Fakta, hasil pengamatan, atau dalil yang dipakai langsung sebagai landasan klaim. | Pijakannya. |
+| [W] Pembenaran | Alasan yang menghubungkan data dengan klaim. | Jembatan dari pijakan ke ujung. Sering tidak diucapkan. |
+| [B] Dukungan | Landasan yang menopang pembenaran ketika pembenaran itu diragukan. | Tiang penyangga jembatan. |
+| [Q] Modalitas | Penanda derajat kepastian klaim, seperti “belum” atau “tidak sepenuhnya”. | Kadar yakin. Biasanya hanya satu kata atau frasa. |
+| [R] Sanggahan | Kondisi pengecualian yang membatasi berlakunya klaim penutur sendiri. | “Kecuali kalau…”. |
+
+> [!PERINGATAN]
+> **Jebakan terbesar: *rebuttal* bukan bantahan terhadap orang lain.**
+>
+> Dalam debat, *rebuttal* berarti membantah lawan. Dalam model Toulmin, artinya kondisi pengecualian atas klaim penutur sendiri. Ketika Prof. Zulys membantah alasan cacing pita, itu bukan *rebuttal*. Itu argumen baru dengan klaim dan datanya sendiri. Naskahmu menuliskannya sebagai aturan pengodean ketiga. {ok} ((Toulmin hlm. 93–94))
+
+## Dukungan dari dua bidang
+
+Toulmin menulis bahwa jenis *backing* berbeda antara satu bidang dan bidang lain. Dalam dakwah sains-Islam, dukungan datang dari dua bidang. {ok} ((ck. 40, Toulmin hlm. 96))
+
+> [!BANDING] dan
+> **Dukungan sains**
+>
+> Hukum alam dan hasil riset.
+>
+> **Dukungan syariat**
+>
+> Al-Qur'an, hadis, dan *maqasid syariah*.
+
+Inilah yang membuat Toulmin cocok untuk objekmu. Model ini bisa menunjukkan klaim mana yang disangga sains dan klaim mana yang disangga syariat.
+
+## Posisi model ini dalam ilmu komunikasi
+
+Ini bagian yang diminta Pak Fans untuk dipastikan. Pelajari rantainya sampai kamu bisa mengucapkannya tanpa melihat.
+
+> [!LANGKAH]
+> 1. Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari **teori argumentasi**.
+> 2. Janice Schuetz menulis entri teori argumentasi dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss. Menurutnya, teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika, dan menjelaskan sentralitas penalaran bagi teori komunikasi. {k} ((ck. 35, hlm. 54; kota terbit belum dicek))
+> 3. Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi. {k} ((ck. 36))
+> 4. Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. {ok} ((ck. 37, Toulmin hlm. vii–viii))
+> 5. Model ini punya batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya. Karena itu, dalam penelitianmu model ini dipakai untuk memetakan susunan argumen dalam monolog singkat. {k} ((ck. 38 bagian Schuetz)) {ok} ((Băiaș hlm. 23–25))
+
+> [!KARTU] Kalimat yang jujur untuk diucapkan
+> “Toulmin menulis bukunya sebagai filsuf. Namun, sebutan ‘model Toulmin’ lahir di kalangan sarjana komunikasi, dan itu Toulmin sendiri yang mencatatnya di prakata edisi 2003. Dalam *Ensiklopedia Teori Komunikasi*, model ini dibahas di entri teori argumentasi. Jadi saya menempatkannya sebagai pisau analisis, dalam payung teori argumentasi dan retorika.”
+>
+> > [!CATATAN]
+> > {l} Disusun dari laporan riset di foldermu (berkas 11). Di naskah, hal ini tidak ditulis dengan nada membela diri, sesuai arahanmu sendiri. Ucapkan bagian ensiklopedia hanya setelah kamu membuka bukunya dan melihat halamannya.
+
+> [!KARTU] Rencana cadangan bila teori utama diminta diganti
+> Keputusan yang sudah kamu ambil: subbab landasan teori menjadi “Teori Retorika”, dan model Toulmin turun menjadi alat analisis unsur *logos*. Rumusan masalah dan data tidak berubah. Judul juga aman, karena judul tidak menyebut nama teori.
+
+## Kalau ditanya dosen
+
+### T: Toulmin itu filsuf. Kenapa teorinya dipakai di penelitian komunikasi?
+
+Benar, Toulmin menulis bukunya sebagai filsuf. Namun, ia sendiri mencatat di prakata edisi 2003 bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. Dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss, model ini dibahas dalam entri teori argumentasi yang ditulis Janice Schuetz. Menurut Schuetz, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi. Karena itu saya menempatkannya sebagai pisau analisis dalam payung teori argumentasi dan retorika.
+
+Dasar: H.1.a paragraf 2; ck. 37 Toulmin hlm. vii–viii {ok}; ck. 35–36 Schuetz {k}.
+
+### T: Kenapa Toulmin, bukan Aristoteles seperti skripsi KPI lain?
+
+Ada tiga alasan. Pertama, rumusan masalah saya menanyakan susunan argumen, dan Toulmin merinci fungsi setiap pernyataan dalam satu argumen. Kedua, objek saya memadukan sains dan syariat, dan Toulmin menyediakan gagasan bahwa dukungan berbeda antarbidang. Ketiga, retorika dakwah di KPI umumnya sudah dikaji dengan Aristoteles. Retorika tidak saya tinggalkan: Toulmin memperdalam unsur *logos*, dan penyampaian tetap saya telaah dengan *pronuntiatio*.
+
+Dasar: A paragraf penutup; H.1.b; ck. 40 {ok}. Susunan tiga alasan ini {l}, dari laporan riset berkas 11.
+
+### T: Aristoteles juga punya entimem. Bukankah itu sudah membahas penalaran?
+
+Betul, dan saya tidak bermaksud mengatakan Aristoteles tidak membahas penalaran. Entimem menunjukkan bahwa sebagian premis tidak diucapkan, dan itu sejalan dengan *warrant* yang tersirat. Yang saya butuhkan dari Toulmin adalah enam fungsi yang bisa dipakai untuk mengode kalimat demi kalimat.
+
+Dasar: {l}. Kalimat di naskah berbunyi: kerangka tersebut belum merinci bagaimana sebuah klaim ditopang bukti dan penalaran di dalam unsur *logos*. Bila dosen menilainya terlalu keras, katakan kamu siap melunakkannya.
+
+### T: *Rebuttal* itu bantahan, kan? Beliau banyak membantah mitos. Itu *rebuttal*?
+
+Bukan. Dalam model Toulmin, *rebuttal* adalah kondisi pengecualian atas klaim penutur sendiri. Bantahan terhadap pendapat pihak lain saya kode sebagai argumen baru, karena ia punya klaim dan data sendiri. Contoh sanggahan yang jelas ada di V5: cairan tape menjadi haram jika berpotensi memabukkan.
+
+Dasar: H.1.a butir 6; J.6 aturan ketiga; Toulmin hlm. 93–94 {ok}.
+
+### T: *Warrant* yang tidak diucapkan itu kata siapa? Itu karanganmu?
+
+Memang tidak diucapkan penutur. Saya merumuskannya hanya dari data dan klaim yang ada dalam transkrip, lalu menandainya tersirat. Toulmin sendiri menulis bahwa data dirujuk secara terang, sedangkan *warrant* dirujuk secara diam-diam. Rumusan saya juga diuji lewat pengodean ulang dan diskusi dengan pembimbing.
+
+Dasar: J.6 aturan keempat; J.8; Toulmin hlm. 92 {ok}.
+
+### T: Ayat dan hadis kamu kode sebagai data atau *backing*?
+
+Tergantung fungsinya. Bila dipakai langsung sebagai bukti klaim, saya kode data. Bila dipakai untuk menjamin pembenaran, saya kode dukungan.
+
+Dasar: J.6 aturan kedua.
+
+### T: Apa kelemahan model Toulmin?
+
+Dua yang saya tulis. *Ensiklopedia Teori Komunikasi* menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika. Karena itu saya memakainya untuk memetakan susunan argumen dalam monolog singkat, bukan untuk proses perdebatan.
+
+Dasar: H.1.a paragraf 3; ck. 38: Băiaș hlm. 23–25 {ok}, bagian Schuetz {k}.
+
+### T: Apakah setiap video pasti memuat enam elemen?
+
+Tidak harus. Elemen yang tidak ada saya tulis “tidak ditemukan”. Pada uji coba V1, argumen pertama tidak memuat dukungan dan sanggahan, dan argumen kedua tidak memuat sanggahan.
+
+Dasar: Keterangan di bawah Tabel 1.4.
+
+### T: Jelaskan model Toulmin dengan contohmu sendiri.
+
+Langit mendung gelap dan angin kencang: itu data. Jadi kemungkinan besar sebentar lagi hujan: “sebentar lagi hujan” klaimnya, “kemungkinan besar” modalitasnya. Penghubungnya, mendung gelap biasanya diikuti hujan: itu pembenaran. Yang menjaminnya, catatan cuaca selama ini: itu dukungan. Kecuali angin membawa awannya menjauh: itu sanggahan.
+
+Dasar: Contoh buatan untuk belajar. Contoh di buku Toulmin sendiri adalah Harry yang lahir di Bermuda, hlm. 97 {ok}.
+
+### T: Kalau teori utamamu diminta diganti menjadi retorika, bagaimana?
+
+Saya siap. Subbab landasan teori menjadi Teori Retorika, dan model Toulmin menjadi alat analisis unsur *logos*. Rumusan masalah dan data tidak berubah.
+
+Dasar: Keputusan yang sudah kamu ambil, tercatat di berkas 16 {l}.
+
+### T: Toulmin itu teori atau model?
+
+Di naskah saya menyebutnya Model Argumentasi Toulmin dan menempatkannya sebagai pisau analisis. Pedoman mendefinisikan landasan teori sebagai teori utama yang digunakan sebagai pisau analisis. Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari teori argumentasi.
+
+Dasar: Pedoman hlm. 32 {ok}; H.1.a. Apakah kata “model” boleh menjadi judul subbab, tanyakan ke pembimbing {l}.
+
+### T: Hampir semua video dibuka dengan membantah pendapat orang. Kalau itu bukan *rebuttal*, apakah model Toulmin menangkap ciri itu?
+
+Tertangkap, lewat argumennya sendiri. Bantahan itu saya kode sebagai argumen baru yang punya klaim dan datanya sendiri, jadi tetap terpetakan dalam enam elemen. Yang tidak saya lakukan adalah menyebutnya *rebuttal*, karena istilah itu dalam model Toulmin berarti pengecualian atas klaim sendiri.
+
+Dasar: J.6 aturan ketiga; Toulmin hlm. 93–94 {ok}. Jawaban ini {l}.
+
+### T: Demirel Ucan dan Henderson mengingatkan cara pembuktian agama berbeda dari sains. Bagaimana kamu menyikapinya?
+
+Itu sebabnya saya membedakan dukungan menurut bidangnya. Dukungan sains berupa hukum alam dan hasil riset. Dukungan syariat berupa Al-Qur'an, hadis, dan *maqasid syariah*. Saya tidak mengukur dalil dengan ukuran sains.
+
+Dasar: G butir 12; H.1.a paragraf terakhir; ck. 31, 40 {ok}.
+
+## Data: contoh diagram
+
+### Contoh sehari-hari
+
+| Elemen | Isi |
+| --- | --- |
+| D | Langit mendung gelap dan angin kencang. |
+| Q | kemungkinan besar |
+| C | Sebentar lagi hujan. |
+| W | Mendung gelap biasanya diikuti hujan. |
+| B | Catatan cuaca selama ini menunjukkan pola itu. |
+| R | Kecuali angin membawa awannya menjauh. |
+| Kalimat | Langit mendung gelap [D], jadi kemungkinan besar [Q] sebentar lagi hujan [C], sebab mendung gelap biasanya diikuti hujan [W], sebagaimana tercatat selama ini [B], kecuali angin membawa awannya menjauh [R] |
+| Catatan | Contoh buatan untuk belajar. Tidak ada di naskah. |
+
+### Contoh Toulmin sendiri
+
+| Elemen | Isi |
+| --- | --- |
+| D | Harry lahir di Bermuda. |
+| Q | agaknya |
+| C | Harry warga negara Inggris. |
+| W | Orang yang lahir di Bermuda umumnya warga negara Inggris. |
+| B | Undang-undang kewarganegaraan yang berlaku. |
+| R | Kecuali kedua orang tuanya orang asing, atau ia sudah pindah kewarganegaraan. |
+| Kalimat | Harry lahir di Bermuda [D], jadi agaknya [Q] ia warga negara Inggris [C], sebab orang yang lahir di Bermuda umumnya warga negara Inggris [W], berdasarkan undang-undang [B], kecuali orang tuanya orang asing [R] |
+| Catatan | Contoh dari buku Toulmin, hlm. 97. Diterjemahkan bebas untuk belajar. |
+
+### Video V1, argumen kedua
+
+| Elemen | Isi |
+| --- | --- |
+| D | Alasan ilmiah konkret untuk keharaman babi belum ada. (Ini klaim argumen pertama, C1.) |
+| Q | “tidak selalu” |
+| C | “Sains adalah proses memahami sunatullah, bisa semakin menguatkan keyakinan, tapi tidak selalu menjadi dasar utama ketaatan.” |
+| W | “Karena iman tidak membutuhkan pembuktian laboratorium.” |
+| B | “Dalam Islam, setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut maqasid syariah.” |
+| R | Tidak ditemukan pada argumen ini. |
+| Kalimat | Alasan ilmiah konkret belum ada [D], jadi sains tidak selalu [Q] menjadi dasar utama ketaatan [C], karena iman tidak membutuhkan pembuktian laboratorium [W], dan setiap aturan Islam adalah bagian dari *maqasid syariah* [B] |
+| Catatan | Sesuai Tabel 1.4 di naskah. Dukungannya berasal dari bidang syariat. |

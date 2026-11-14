@@ -1,0 +1,102 @@
+# 16 — Arahan Dito (Kumpulan dari Semua Sesi) — WAJIB DIBACA SEBELUM MENYENTUH NASKAH
+
+Berkas ini mengumpulkan semua arahan Dito agar tidak perlu diulang. Bila ada arahan baru, **tambahkan di sini** dengan tanggalnya. Bila dua arahan bertentangan, yang bertanggal lebih baru yang berlaku.
+
+Terakhir diperbarui: 14 November 2026, 16.12 WIB.
+
+## A. Lingkup dan cara kerja
+
+1. Fokus **Sempro**, bukan skripsi utuh. Jangan menulis Bab IV–VI.
+2. Sumber kebenaran naskah hanya `04_NASKAH_PROPOSAL_BARU.md`. Docx dibangun dengan `python tools/build_docx.py` (atau `python tools/perbarui_daftar_isi.py`). Docx tidak disunting langsung.
+3. Tunjukkan draf dulu sebelum menulis ke naskah, **kecuali** Dito berkata "langsung eksekusi" (seperti 13 Nov 00.22).
+4. Sebelum membuat apa pun, telusuri dulu seluruh bahan di folder. Jangan asal buat, jangan pasrah bila bahan tidak ada: sebutkan apa yang dibutuhkan, Dito yang mencarikan.
+5. Bila ada yang janggal atau meragukan, **tanya Dito**.
+6. Jangan menghapus berkas apa pun tanpa bertanya.
+7. Setiap sesi dicatat ke log bernomor lanjut, dan `00_MULAI_DI_AGEN_BARU.md` diperbarui.
+8. Berkas dikirim sebagai **.docx, bukan PDF**.
+9. Pakai skill di `.agents\skills` **tanpa disuruh**: `uinjkt-fdikom-kpi-style`, `humanizer-id` (`scripts/audit.py --preset akademik`), `unslop-academic-writing` (`scripts/slop_check.py`), `academic-paper-reviewer`. `thesis-debugger` dipakai bila Dito sudah menaruhnya di folder (belum ada per 13 Nov).
+10. Dito harus menguasai skripsinya sendiri: jelaskan alasan tiap perubahan, jangan hanya mengubah.
+11. Jangan memakai penilaian AI lain (atau AI ini) sebagai juri. Yang dipegang hanya temuan yang bisa dicek ke berkas, pedoman, atau sumber.
+
+## B. Dasar aturan
+
+1. Dasar format dan isi: **Buku Pedoman FDIKOM 2024** (`buku-pedoman-skripsi-1.md`) dan **skripsi KPI UIN Jakarta yang sudah terbit** di repositori. Repositori dilihat **langsung** lewat browser, bukan dari catatan di folder.
+2. Proposal teman (Awan, Dalhas) **bukan rujukan**. "Cukup tahu saja."
+3. Kertas **B5**; margin kiri 4 cm, atas/bawah/kanan 3 cm; Times New Roman 12 (pedoman hlm. 39–40).
+4. Rujukan: **70% terbit lima tahun terakhir** wajib dipenuhi (pedoman, butir Daftar Pustaka). Jangan menerima angka di bawah itu.
+5. **Buku/karya dosen FDIKOM dianjurkan pedoman** (kalimat pedoman: "dianjurkan untuk menggunakan referensi artikel jurnal ilmiah, buku dosen di lingkungan Fakultas Dakwah dan Ilmu Komunikasi ... yang relevan"). Arahan Dito 13 Nov: kalau pedoman menyebutnya, berarti harus ada. Syaratnya tetap: relevan, dibaca langsung, berhalaman. *(Catatan agen 14 Nov: kalimat yang dikutip itu ada di butir Daftar Pustaka, hlm. 15. Dua butir Tinjauan Kajian Terdahulu di pedoman, hlm. 13 dan 31, memakai kata "diwajibkan". Naskah sudah memenuhinya.)*
+6. Daftar Tabel/Gambar hanya dibuat bila jumlahnya lebih dari lima (pedoman).
+
+## C. Sitasi
+
+1. Jangan mengarang sitasi, nomor halaman, DOI, atau kutipan. Yang belum terbukti diberi tanda `[PERLU VERIFIKASI]`.
+2. Jangan meminjam nomor halaman dari catatan kaki skripsi orang lain.
+3. Catatan kaki tidak boleh ratusan. Versi 115 catatan kaki dinilai "too much".
+4. Penanda verifikasi tidak boleh terbawa ke naskah yang dicetak untuk Sempro.
+
+## D. Gaya penulisan
+
+1. Seperti skripsi KPI UIN Jakarta yang sudah terbit: tidak terlalu eksplisit, tidak defensif.
+2. Jangan menyebut "pedoman" di badan teks untuk membenarkan pilihan. Jangan menulis "Toulmin bukan ilmu komunikasi melainkan filsafat".
+3. Paragraf pendek (3–5 kalimat). Kalimat wajar seperti ditulis manusia, umumnya 10–20 kata, tidak lebih dari 25. Aturan lama "maksimal 15 kata" **dicabut** 12 Nov 21.25.
+4. Tidak perlu kutipan langsung Toulmin yang panjang di landasan teori.
+
+## E. Keputusan isi yang sudah diambil
+
+1. Teori utama tetap **model Toulmin** sebagai pisau analisis; posisinya di ilmu komunikasi dijelaskan lewat entri Janice Schuetz di *Ensiklopedia Teori Komunikasi*. Retorika sebagai teori pendukung. Jangan kembali ke van Dijk.
+2. Rencana cadangan bila dosen menolak Toulmin ("Skenario B"): subbab menjadi "Teori Retorika", Toulmin sebagai alat analisis *logos*. Rumusan masalah dan data tidak berubah.
+3. *Rebuttal* = kondisi pengecualian atas klaim penutur sendiri, bukan bantahan terhadap pihak lain.
+4. *Subscriber*: **sekitar 191 ribu per 12 November 2026** (angka ">150 ribu" dari Antigravity salah). Bukti: tangkapan layar halaman kanal **harus** disimpan di `assets/bukti/` (lihat G.3). Per 13 Nov 01.45 folder itu belum ada.
+5. Sampul: **"Dosen Pembimbing"**, bukan "Dosen Pengampu" (arahan 13 Nov 00.22; pengampu adalah dosen mata kuliah). Nama: Muhammad Fanshoby, M.Sos.
+6. Keabsahan data **memakai istilah triangulasi** (sumber dan teori), ditambah ketekunan pengamatan dan pengodean ulang. Yang tidak boleh kembali: kalimat "memeriksa silang klaim ilmiah terhadap literatur kimia-fisika serta tafsir", karena penelitian ini memetakan struktur argumen, bukan menguji kebenaran isinya.
+7. Nama akun komentar penonton disamarkan (protokol di `09`).
+8. (14 Nov 15.51) **Unsur visual dibuang.** RM3 hanya penyampaian lisan menurut *pronuntiatio* (suara, jeda, mimik, gerak tubuh). Suntingan visual (teks layar, ilustrasi, *meme*) tidak dianalisis. Ini membalik bagian visual "Opsi B" di `09`; jangan dihidupkan lagi tanpa perintah Dito. Rincian di `26`.
+
+## F. Hal yang masih menunggu jawaban Dito
+
+1. Ejaan dan gelar nama dosen di sampul: "Muhammad Fanshoby, M.Sos." (teman menulis "Fanshobby" dan "Fanshoby").
+2. Tabel 1.4 (contoh kalimat tiap kode dari video V1): Dito perlu mencocokkannya sendiri dengan video, karena inilah yang akan ditanya penguji.
+3. Jeda pengodean ulang ditulis "dua minggu". Ubah bila Dito ingin jeda lain.
+
+## G. Bahan yang perlu disiapkan Dito
+
+1. Foto tiga halaman *Ensiklopedia Teori Komunikasi*: awal entri "Argumentation Theories" sampai hlm. 51, halaman Kronologi, halaman hak cipta.
+2. Buku fisik untuk nomor halaman: Aziz (*Ilmu Dakwah*), Ilaihi, Hendrikus, Aristoteles (Basabasi), Munawwir, Jumroni, Sugiyono, Abdussamad, dan **Arbi (*Psikologi Komunikasi dan Tabligh*)**. Catatan 13 Nov: PDF Arbi di repositori (handle 41254) hanya lima halaman pindaian, jadi harus buku fisik.
+3. Tangkapan layar halaman kanal `@agustinozulys730` yang memperlihatkan jumlah *subscriber*, disimpan sebagai `assets/bukti/kanal_subscriber_<tanggal>.png`.
+4. Cek redaksi terjemahan QS. An-Nahl 125 dan Al-Ahzab 70 di quran.kemenag.go.id.
+5. Volume dan halaman artikel Marwantika dkk. (2026), Pappas (2024), Băiaș (2025).
+
+## H. Arahan 13 November 2026, 01.06–01.30 WIB
+
+1. **Jangan membawa-bawa buku pedoman, fakultas, atau UIN di badan teks** untuk membenarkan isi atau bentuk (contoh yang dilarang: "pedoman fakultas mengamanatkan agar skripsi mengintegrasikan keilmuan, keislaman, dan keindonesiaan"). Catatan kaki ke pedoman boleh bila memang merujuk aturan.
+2. **Jangan membandingkan fakultas** ("sudah dipakai FITK, belum FDIKOM") dan jangan menulis "X juga memakai…" hanya sebagai pembenaran.
+3. Setiap kalimat yang tidak lazim harus bisa dijawab: **"ini mengikuti skripsi KPI siapa?"** Bila kalimat itu buatan agen sendiri, katakan terus terang; jangan dipertahankan "biar mantap".
+4. Istilah teknis yang tidak dijelaskan dan tidak bersumber ("argumen sebagai produk") dan frasa janggal ("penelitian peneliti") tidak dipakai.
+5. **Saat memperbaiki, ubah hanya yang disetujui.** Jangan ada bagian lain yang ikut berubah. Buktikan dengan perbandingan sebelum–sesudah.
+6. Setelah perbaikan, **audit seluruh naskah dengan pola protes Dito** dan laporkan apa lagi yang berpotensi dipertanyakan, sebelum Dito yang menemukannya.
+7. **Cek semua sitasi dan DOI** ke sumbernya (Crossref, laman jurnal, repositori), bukan hanya yang bertanda verifikasi.
+8. Jelaskan cara kerja metode (pengodean, *warrant* tersirat, triangulasi, pengodean ulang) sampai Dito paham; Dito yang akan ditanya penguji.
+9. Pendapat ChatGPT atau Gemini boleh menjadi bahan pertimbangan, tetapi tiap klaimnya dicek ke berkas dulu (sejalan dengan A.11). Agen boleh menolak dengan alasan.
+10. Laporan akhir harus jelas: apa yang diubah, apa yang belum, apa yang ditunggu.
+11. (01.42) **Catatan kaki ayat merujuk situs Qur'an Kemenag** (`quran.kemenag.go.id`), redaksi terbaru. Tidak lagi "edisi 2019".
+12. (01.42) Dito tidak perlu mengunduh video; **agen menyusun Tabel 1.4 dari transkrip di folder**, lalu Dito mencocokkannya dengan video.
+13. (01.42) Sebelum Dito memotret buku, **agen memberi daftar foto yang dibutuhkan** (ada di `18` Bagian 6).
+14. (01.47) Masukan AI lain ditimbang dengan argumen yang berdasar, tidak sembarangan diikuti atau ditolak.
+15. (02.09) **Aturan berhenti.** Ulasan AI lain (ChatGPT, Gemini, atau agen ini) hanya boleh mengubah naskah bila temuannya (a) bisa ditunjuk di berkas atau sumber, dan (b) memang kesalahan: fakta keliru, sitasi keliru, isi yang saling bertentangan, atau aturan pedoman/arahan yang dilanggar. Temuan berbentuk "perlu diperkuat", "bisa ditanya penguji", atau "tambahkan kalimat pengaman" **tidak masuk naskah**; tempatnya di daftar tanya-jawab (`CATATAN_BELAJAR…`). Agen tidak menawarkan putaran perbaikan baru atas dasar temuan jenis kedua.
+16. (02.09) Skrip lama yang bisa menyesatkan agen lain tidak dibiarkan aktif; dipangkas atau diarsipkan (agen tidak menghapus berkas).
+
+Keputusan isi tambahan (melengkapi Bagian E): Tabel 1.4 berisi dua argumen berantai dari V1 dengan kode bernomor (C1…Q2); elemen yang tidak ada ditulis "tidak ditemukan"; contoh modalitas harus berasal dari transkrip; Gambar 1.2 dan Bagan 1.1 hanya boleh memuat istilah yang ada di naskah.
+
+Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Bagian 7. Riwayat: `17` Bagian 9 — ACC tujuh penanda, perbaikan sitasi Sharma dkk., Tabel 1.4, triangulasi sumber/podcast, Gambar 1.2 dan Bagan 1.1, serta butir audit pola.
+
+## I. Arahan 14 November 2026, 13.22–13.46 WIB
+
+1. (13.22) Di awal sesi, agen membaca semua isi folder secara berurutan dan memakai skill yang ada.
+2. (13.32) Bacaan harus penuh, dan MCP serta repositori UIN Jakarta harus dicek sungguhan ("itu krusial"). Yang belum terbaca penuh dilaporkan apa adanya.
+3. (13.46) Sebelum mengubah berkas, agen mengecek ulang temuannya sendiri ke berkas dan sumbernya. Perubahan baru dikerjakan bila temuannya terbukti.
+4. (13.46) Repositori UIN Jakarta diakses lewat Claude Desktop (browser bawaannya).
+
+## J. Arahan 14 November 2026, sore
+
+1. (16.05) Cek ulang seluruh folder, lalu bersihkan yang lama dan yang sudah tidak cocok. Dikerjakan tanpa menghapus berkas (A.6): isi yang tidak cocok disesuaikan, versi sebelumnya diarsipkan. Rincian di `27`.
+2. Arahan 14 Nov lain dicatat di berkasnya masing-masing: aturan Git dan ruang kerja tiap AI (`ATURAN_GIT_DAN_RUANG_KERJA_AI.md`), cek katalog perpustakaan (`24`), dan keputusan visual (E.8, `26`).

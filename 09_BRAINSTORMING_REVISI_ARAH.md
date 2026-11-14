@@ -1,5 +1,7 @@
 # BRAINSTORMING, ATURAN PENGAMBILAN KOMENTAR, STORYBOARD, & UJI FRAME REVISI OPSI B (10 Nov 2026)
 
+> **CATATAN 14 Nov 2026 (log `27`):** berkas ini riwayat keputusan 10–11 Nov dan isinya tidak diubah. **Bagian visual Opsi B sudah dibatalkan Dito pada 14 Nov 2026, 15.51 WIB**: suntingan visual (teks layar, ilustrasi, *meme*) tidak lagi dianalisis, dan RM3 hanya penyampaian lisan. Yang berlaku sekarang ada di `26_LOG_SESI_14NOV2026_BUANG_VISUAL_DARI_RM3.md` dan `16` E.8. Protokol komentar penonton di Bagian II masih dirujuk `16` E.7.
+
 > **Status:** Tahap 1 (*Brainstorming*), Tahap 2 (*Storyboard* Revisi), & Tahap 3 (*Uji Frame*) untuk **Opsi B** — **Menunggu Persetujuan (ACC) Dito** serta tautan referensi *podcast* Profesor Agustino Zulys sebelum merombak `04_NASKAH_PROPOSAL_BARU.md` dan mengompilasi ulang `.docx`.
 
 ---

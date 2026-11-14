@@ -1,0 +1,31 @@
+---
+id: terbuka
+menu: 14. Yang masih terbuka
+kelompok: Pegangan
+nomor: Bagian 14 · Pegangan
+judul: Yang masih terbuka
+sumber-naskah: Catatan di foldermu
+bahan: 16 bagian F dan G; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT
+---
+
+> [!INTI]
+> Menguasai proposal juga berarti tahu bagian mana yang belum beres. Daftar ini dikumpulkan dari catatan dan audit di foldermu, termasuk audit terbaru berkas 28. Kalau dosen menyentuh salah satunya, kamu sudah tahu jawabannya: akui, lalu sebut rencanamu.
+
+> [!CEKLIS]
+> - [ ] Buka delapan buku dan tutup 15 penanda verifikasi. :: Naskah belum boleh dicetak untuk Sempro selama penanda itu masih ada.
+> - [ ] Tonton V1 dan cocokkan Tabel 1.4 kalimat demi kalimat. :: Termasuk memilih dukungan untuk W2: detik 00:13 atau 01:54.
+> - [ ] Dengarkan V1 detik 01:10–01:14. :: Transkrip otomatis menulis “98%”. Teks di layar video menulis “89-98% mirip”.
+> - [ ] Hitung jumlah seluruh video segmen #BehindTheScience per 9 November 2026. :: Supaya kriteria “tayangan tertinggi” bisa dibuktikan. Hendra (2023) menulis jumlah populasinya.
+> - [ ] Simpan tangkapan layar jumlah *subscriber* kanal. :: Tempatnya di assets/bukti/.
+> - [ ] Betulkan transkrip sebelum pengodean. :: Draf transkrip berasal dari teks otomatis dan masih ada salah dengar.
+> - [ ] Tanyakan ke dosen: jeda pengodean ulang dua minggu. :: Belum punya sumber tertulis.
+> - [ ] Tanyakan ke dosen: apakah membandingkan pengodean Toulmin dengan pembacaan retorika boleh disebut triangulasi teori.
+> - [ ] Putuskan perlu tidaknya wawancara dengan Prof. Zulys atau timnya.
+> - [ ] Buka docx di Word. :: Cek nomor halaman, lambang ﷺ di Tabel 1.1, dan Daftar Isi.
+> - [ ] Siapkan hasil cek plagiarisme. :: Pedoman meminta hasilnya disertakan saat proposal diajukan, paling tinggi 30%.
+> - [ ] Tambah buku teks sampai sepuluh. :: Pedoman meminta minimal 10 rujukan buku teks. Di daftar pustaka baru ada delapan. Pilih terbitan lima tahun terakhir supaya porsi pustaka mutakhir tidak turun.
+> - [ ] Lengkapi kelebihan dan kekurangan tiap kajian terdahulu. :: Pedoman memintanya. Naskah baru memuat persamaan dan perbedaan.
+> - [ ] Cek buku Aziz halaman 5. :: Dua rumusan dakwah yang berbeda di naskah sama-sama merujuk halaman itu (catatan kaki 2 dan 48).
+> - [ ] Bahas rumusan masalah ketiga dengan dosen. :: Istilah “penyampaian lisan” mencakup mimik dan gerak tubuh, dan daftar unsurnya belum seragam di H.1.b, J.5, dan Tabel 1.3.
+> - [ ] Pastikan ke prodi soal tulisan “Dosen Pembimbing” di sampul.
+> - [ ] Slide presentasi Sempro. :: Belum dibuat.

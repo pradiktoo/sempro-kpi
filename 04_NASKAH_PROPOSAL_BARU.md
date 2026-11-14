@@ -57,7 +57,7 @@ Video tentang babi memberi gambaran cara beliau berargumen. Sejak awal, keharama
 
 Penyampaian itu ditopang oleh suntingan visual. Sejumlah penonton memuji perpaduan pembawaan beliau dengan sisipan *meme* yang membuat video tidak kaku. Dalam sebuah *podcast* juga disebut bahwa tim penyunting videonya berasal dari Generasi Z dan memakai *meme* yang mutakhir.[^17]
 
-Monolog semacam itu menarik dikaji dari sisi susunan argumennya. Penelitian retorika dakwah di Prodi KPI umumnya memakai retorika Aristoteles, baik *ethos*, *pathos*, dan *logos* maupun lima kanon retorika.[^18] Kerangka tersebut belum merinci bagaimana sebuah klaim ditopang bukti dan penalaran di dalam unsur *logos*. Untuk keperluan itu, penelitian ini memakai Model Argumentasi Stephen E. Toulmin yang membedah argumen ke dalam enam elemen.[^19] Analisis dilengkapi dengan pengamatan atas cara penyampaian lisan dan visual menopang argumen tersebut.
+Monolog semacam itu menarik dikaji dari sisi susunan argumennya. Penelitian retorika dakwah di Prodi KPI umumnya memakai retorika Aristoteles, baik *ethos*, *pathos*, dan *logos* maupun lima kanon retorika.[^18] Kerangka tersebut belum merinci bagaimana sebuah klaim ditopang bukti dan penalaran di dalam unsur *logos*. Untuk keperluan itu, penelitian ini memakai Model Argumentasi Stephen E. Toulmin yang membedah argumen ke dalam enam elemen.[^19] Analisis dilengkapi dengan pengamatan atas cara penyampaian lisan menopang argumen tersebut.
 
 Berdasarkan uraian di atas, peneliti tertarik melakukan penelitian berjudul **“Analisis Struktur Argumentasi Pesan Dakwah Profesor Agustino Zulys tentang Sains dan Islam di *YouTube Shorts*”**.
 
@@ -69,14 +69,14 @@ Berdasarkan latar belakang di atas, peneliti mengidentifikasi beberapa masalah s
 
 1. Sebagian konten dakwah bertema sains di media sosial masih memuat klaim cocokologi atau *pseudoscience*.
 2. Penonton menimbang mukjizat dan hukum syariat dengan ukuran sains modern.
-3. Format *YouTube Shorts* menuntut pemadatan argumen lisan dan penyajian visual dalam durasi singkat.
+3. Format *YouTube Shorts* menuntut pemadatan argumen lisan dalam durasi singkat.
 4. Susunan argumen pesan dakwah Profesor Agustino Zulys dan cara penyampaiannya belum dikaji secara ilmiah.
 
 ---
 
 ## C. Fokus Penelitian
 
-Penelitian ini difokuskan pada struktur argumentasi pesan dakwah Profesor Agustino Zulys di *YouTube Shorts*. Analisis diarahkan pada enam elemen model Toulmin, yaitu *claim*, *data*, *warrant*, *backing*, *qualifier*, dan *rebuttal*. Penelitian ini juga mengamati penyampaian lisan dan penyajian visual sejauh keduanya menopang argumen. Dampak video terhadap keimanan atau sikap penonton tidak diteliti.
+Penelitian ini difokuskan pada struktur argumentasi pesan dakwah Profesor Agustino Zulys di *YouTube Shorts*. Analisis diarahkan pada enam elemen model Toulmin, yaitu *claim*, *data*, *warrant*, *backing*, *qualifier*, dan *rebuttal*. Penelitian ini juga mengamati penyampaian lisan sejauh menopang argumen. Suntingan visual, seperti teks layar, ilustrasi, dan sisipan *meme*, tidak dianalisis karena dikerjakan oleh tim penyunting. Dampak video terhadap keimanan atau sikap penonton juga tidak diteliti.
 
 Objek penelitian dibatasi pada lima video `#BehindTheScience` di kanal `@agustinozulys730`. Kelima video dipilih secara *purposive* per 9 November 2026 dengan tiga kriteria. Video harus membahas persinggungan sains dan ajaran Islam, memiliki tayangan tertinggi pada segmen itu, serta memuat monolog argumentatif yang utuh. Rincian kelima video disajikan pada Tabel 1.1.
 
@@ -104,7 +104,7 @@ Bagaimana struktur argumentasi pesan dakwah Profesor Agustino Zulys tentang sain
 ### 2. Rumusan Masalah Minor
 1. Bagaimana penerapan elemen *claim*, *data*, dan *warrant* dalam pesan dakwah Profesor Agustino Zulys?
 2. Bagaimana penggunaan *backing*, *qualifier*, dan *rebuttal* dalam memosisikan bukti sains dan dalil syariat?
-3. Bagaimana penyampaian lisan dan penyajian visual menopang struktur argumen dalam kelima video tersebut?
+3. Bagaimana penyampaian lisan menopang struktur argumen dalam kelima video tersebut?
 
 ---
 
@@ -116,7 +116,7 @@ Menganalisis struktur argumentasi pesan dakwah Profesor Agustino Zulys tentang s
 ### 2. Tujuan Khusus
 1. Mendeskripsikan penerapan elemen *claim*, *data*, dan *warrant* dalam pesan dakwah Profesor Agustino Zulys.
 2. Menganalisis penggunaan *backing*, *qualifier*, dan *rebuttal* dalam memosisikan bukti sains dan dalil syariat.
-3. Menganalisis fungsi penyampaian lisan dan penyajian visual dalam menopang struktur argumen tersebut.
+3. Menganalisis fungsi penyampaian lisan dalam menopang struktur argumen tersebut.
 
 ---
 
@@ -198,7 +198,7 @@ Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari teori argumentasi. 
 Model ini juga memiliki batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika.[^38] Oleh karena itu, model Toulmin dalam penelitian ini dipakai untuk memetakan susunan argumen dalam monolog singkat.
 
 ![Gambar 1.2 Skema Anatomi Enam Elemen Argumentasi Stephen E. Toulmin](assets/skema_toulmin.png)
-*Sumber: Diadaptasi dari Stephen E. Toulmin, The Uses of Argument (Cambridge: Cambridge University Press, 2003), hlm. 97.*
+*Sumber: Diadaptasi dari Stephen E. Toulmin, The Uses of Argument (Cambridge: Cambridge University Press, 2003), h. 97.*
 
 Sebagaimana tampak pada Gambar 1.2, Toulmin membagi argumen ke dalam enam elemen.[^39] Tiga yang pertama merupakan kerangka dasar, sedangkan tiga berikutnya berfungsi sebagai penguat dan pembatas:
 
@@ -209,14 +209,14 @@ Sebagaimana tampak pada Gambar 1.2, Toulmin membagi argumen ke dalam enam elemen
 5. **Modalitas (*qualifier*)**, yaitu penanda derajat kepastian klaim, seperti “belum” atau “tidak sepenuhnya”.
 6. **Sanggahan (*rebuttal*)**, yaitu kondisi pengecualian yang membatasi berlakunya klaim penutur sendiri.
 
-Toulmin menambahkan bahwa jenis *backing* berbeda antara satu bidang dan bidang lain.[^40] Dalam dakwah sains-Islam, dukungan itu berasal dari dua bidang, yaitu sains dan syariat. Dukungan pertama berupa hukum alam dan hasil riset. Dukungan kedua berupa Al-Qur'an, hadis, dan *maqasid syariah*.
+Toulmin menambahkan bahwa jenis *backing* berbeda antara satu bidang dan bidang lain.[^40] Dalam dakwah sains-Islam, dukungan itu dapat berasal dari dua bidang, yaitu sains dan syariat. Dukungan pertama berupa hukum alam dan hasil riset. Dukungan kedua berupa Al-Qur'an, hadis, dan *maqasid syariah*.
 
 #### b. Retorika dan *Public Speaking* dalam Komunikasi Dakwah
 Sebagai teori pendukung, penelitian ini merujuk pada retorika. Aristoteles mendefinisikan retorika sebagai kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi.[^41] Dori Wuwur Hendrikus memaknainya sebagai seni berbicara, dengan *monologika* sebagai cabang yang membahas pidato tunggal di hadapan khalayak.[^42] Dalam kajian dakwah, Wahidin Saputra menelaah ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Ia menemukan bahwa argumen dalam ceramah itu ditata dengan struktur yang logis dan persuasif.[^43]
 
 Model Toulmin dipakai untuk memperdalam unsur *logos*, yaitu dengan merinci fungsi setiap pernyataan di dalam satu argumen. Pappas, misalnya, memakai model ini di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif.[^44] Dalam komunikasi Islam, ketepatan argumen itu sejalan dengan prinsip *qaulan sadida* dan *qaulan baligha*.[^45]
 
-Adapun penyampaian ditelaah dengan konsep *pronuntiatio*, yaitu teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh.[^46] Sharma menyebut pidato yang direkam dan diunggah ke *YouTube* sebagai *digital oratory*.[^47] Dalam bentuk itu, penyampaian lisan berpadu dengan teks layar, ilustrasi, dan sisipan *meme*. Unsur-unsur itu diamati sejauh menopang elemen argumen, bukan sebagai elemen argumen tersendiri.
+Adapun penyampaian ditelaah dengan konsep *pronuntiatio*, yaitu teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh.[^46] Sharma menyebut pidato yang direkam dan diunggah ke *YouTube* sebagai *digital oratory*.[^47] Dalam penelitian ini, penyampaian diamati sejauh menopang elemen argumen, bukan sebagai elemen argumen tersendiri.
 
 ### 2. Kajian Konseptual
 
@@ -233,7 +233,7 @@ Dakwah bertema sains berangkat dari keyakinan bahwa wahyu dan alam tidak bertent
 
 Penelitian ini berangkat dari dua kenyataan. Penonton menimbang ajaran agama dengan nalar sains, sementara sebagian konten dakwah menjawabnya dengan cocokologi. Di tengah keadaan itu, Profesor Agustino Zulys menyajikan monolog sains-Islam melalui segmen `#BehindTheScience`.
 
-Lima video segmen tersebut dianalisis dengan model Toulmin sebagai pisau analisis, dalam payung teori argumentasi dan retorika. Elemen *claim*, *data*, dan *warrant* dipetakan untuk menjawab rumusan masalah pertama. Elemen *backing*, *qualifier*, dan *rebuttal* dipetakan untuk menjawab rumusan masalah kedua. Penyampaian lisan dan visual ditelaah dengan konsep retorika untuk menjawab rumusan masalah ketiga. Alur tersebut digambarkan pada Bagan 1.1.
+Lima video segmen tersebut dianalisis dengan model Toulmin sebagai pisau analisis, dalam payung teori argumentasi dan retorika. Elemen *claim*, *data*, dan *warrant* dipetakan untuk menjawab rumusan masalah pertama. Elemen *backing*, *qualifier*, dan *rebuttal* dipetakan untuk menjawab rumusan masalah kedua. Penyampaian lisan ditelaah dengan konsep retorika untuk menjawab rumusan masalah ketiga. Alur tersebut digambarkan pada Bagan 1.1.
 
 ```mermaid
 flowchart TD
@@ -241,10 +241,10 @@ flowchart TD
     B --> C["5 Video Terpilih Segmen #BehindTheScience"]
     C --> P["Payung Keilmuan: Ilmu Komunikasi — Teori Argumentasi & Retorika"]
     P --> D1["Pisau Analisis: Model Argumentasi Toulmin"]
-    P --> D2["Konsep Pendukung: Retorika Public Speaking (pronuntiatio) & Visual"]
+    P --> D2["Konsep Pendukung: Retorika Public Speaking (pronuntiatio)"]
     D1 --> E["RM 1: Claim, Data, Warrant"]
     D1 --> F["RM 2: Backing, Qualifier, Rebuttal"]
-    D2 --> G["RM 3: Penyampaian Lisan & Visual"]
+    D2 --> G["RM 3: Penyampaian Lisan"]
     E --> H["Pemetaan Struktur Argumentasi Dakwah Sains-Islam di YouTube Shorts"]
     F --> H
     G --> H
@@ -256,7 +256,7 @@ flowchart TD
 
 Pernyataan penelitian dalam proposal ini adalah sebagai berikut:
 
-> *Struktur argumentasi pesan dakwah Profesor Agustino Zulys di YouTube Shorts dapat dipetakan dengan model Toulmin. Elemen claim dan data diduga dinyatakan secara tersurat dalam setiap video, sedangkan warrant diduga lebih sering tersirat. Elemen backing diduga berasal dari dua bidang, yaitu sains dan syariat. Elemen qualifier dan rebuttal diduga membatasi kepastian klaim sains. Penyampaian lisan dan visual diduga menegaskan elemen argumen tersebut.*
+> *Struktur argumentasi pesan dakwah Profesor Agustino Zulys di YouTube Shorts dapat dipetakan dengan model Toulmin. Elemen claim dan data diduga dinyatakan secara tersurat dalam setiap video, sedangkan warrant diduga lebih sering tersirat. Elemen backing diduga berasal dari dua bidang, yaitu sains dan syariat. Elemen qualifier dan rebuttal diduga membatasi kepastian klaim sains. Penyampaian lisan diduga menegaskan elemen argumen tersebut.*
 
 Dugaan tentang *warrant* berpijak pada temuan terdahulu. Al-Farobi menemukan *warrant* lebih jarang muncul daripada klaim dan data. Guilfoyle dkk. menemukan siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya.[^53]
 
@@ -277,7 +277,7 @@ Penelitian dilakukan secara daring pada kanal *YouTube* tersebut. Pengumpulan da
 Data primer penelitian ini adalah rekaman dan transkrip lima video pada Tabel 1.1. Data sekunder meliputi buku *The Uses of Argument*, literatur retorika dan dakwah, artikel jurnal, serta rekaman *podcast* yang memuat keterangan Profesor Agustino Zulys tentang kontennya.
 
 ### 5. Teknik Pengumpulan Data
-Data dikumpulkan dengan dua teknik. Pertama, observasi nonpartisipan, yaitu menonton kelima video berulang kali sambil mencatat tuturan, intonasi, gestur, dan sajian visualnya. Kedua, dokumentasi, yaitu mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan.
+Data dikumpulkan dengan dua teknik. Pertama, observasi nonpartisipan, yaitu menonton kelima video berulang kali sambil mencatat tuturan, suara, jeda, mimik, dan gerak tubuh penutur. Kedua, dokumentasi, yaitu mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan.
 
 ### 6. Instrumen Penelitian
 Instrumen utama penelitian kualitatif adalah peneliti sendiri.[^55] Sebagai alat bantu, peneliti memakai lembar pengodean. Lembar ini adalah tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Indikator setiap kode disajikan pada Tabel 1.3.
@@ -286,37 +286,43 @@ Instrumen utama penelitian kualitatif adalah peneliti sendiri.[^55] Sebagai alat
 
 | Elemen (Kode) | Indikator dalam Transkrip dan Rekaman | Pertanyaan Penuntun |
 | :--- | :--- | :--- |
-| Klaim (C) | Kesimpulan tentang hubungan sains dan ketetapan syariat | Apa yang ingin ditegakkan penutur? |
+| Klaim (C) | Pernyataan atau kesimpulan yang diajukan penutur agar diterima penonton | Apa yang ingin ditegakkan penutur? |
 | Data (D) | Fakta ilmiah, peristiwa, atau dalil yang dipakai langsung sebagai bukti klaim | Bukti apa yang diajukan? |
 | Pembenaran (W) | Alasan yang menghubungkan data dengan klaim, tersurat atau tersirat | Mengapa bukti itu mendukung klaim? |
 | Dukungan (B) | Otoritas ilmiah atau syariat yang dirujuk untuk menjamin pembenaran | Apa yang menjamin alasan itu sah? |
-| Modalitas (Q) | Penanda kepastian, seperti “belum”, “tidak sepenuhnya”, “menurut sains modern” | Seberapa pasti klaim itu dinyatakan? |
+| Modalitas (Q) | Penanda kepastian, seperti “belum” dan “tidak sepenuhnya” | Seberapa pasti klaim itu dinyatakan? |
 | Sanggahan (R) | Kondisi pengecualian yang disebut penutur atas klaimnya sendiri | Dalam keadaan apa klaim itu tidak berlaku? |
-| Penyampaian dan Visual (DV) | Intonasi, jeda, gestur, teks layar, ilustrasi, dan *meme* per penanda waktu | Elemen mana yang ditegaskan oleh penyampaian itu? |
+| Penyampaian (P) | Suara, jeda, mimik, dan gerak tubuh per penanda waktu | Elemen mana yang ditegaskan oleh penyampaian itu? |
 
-*Sumber: Diadaptasi dari Toulmin (2003), hlm. 90–97, dan Hendrikus (2009).*
+*Sumber: Diadaptasi dari Toulmin (2003), h. 90–97, dan Hendrikus (2009).*
 
 Pengodean mengikuti empat aturan. Satu kalimat mendapat satu kode sesuai fungsinya, dengan dua pengecualian. Modalitas dicatat sebagai kata atau frasa di dalam kalimat lain, dan klaim suatu argumen boleh menjadi data argumen berikutnya. Ayat atau hadis dikode sebagai data bila menjadi bukti langsung, dan sebagai dukungan bila menjamin pembenaran. Bantahan terhadap pendapat pihak lain dikode sebagai argumen baru, bukan sebagai sanggahan. *Warrant* yang tidak diucapkan dirumuskan peneliti hanya dari data dan klaim yang ada dalam transkrip, lalu ditandai sebagai tersirat.
 
-Sebagai uji coba, lembar ini diterapkan pada dua argumen dalam video V1. Hasilnya disajikan pada Tabel 1.4.
+Sebagai uji coba, lembar ini diterapkan pada tiga argumen berantai dalam video V1. Hasilnya disajikan pada Tabel 1.4.
 
-**Tabel 1.4 Contoh Pengodean Dua Argumen pada Video V1**
+**Tabel 1.4 Contoh Pengodean Tiga Argumen pada Video V1**
 
 | Kode | Kalimat dalam Transkrip V1 | Waktu |
 | :---: | :--- | :---: |
-| C1 | “Jadi, apakah ada alasan ilmiah konkret yang bisa menjawab keharaman babi ini? Jawabannya belum ada.” | 00:55 |
+| C1 | “Namun jujur sebagai ilmuwan, alasan-alasan ini tidak sepenuhnya kuat secara ilmiah.” | 00:41 |
 | D1 | “Karena teknologi modern bisa mensterilkan bakteri patogen, menghilangkan cacing pita.” | 00:46 |
-| W1 | Tidak diucapkan. Rumusan peneliti: alasan yang dapat diatasi teknologi bukan alasan ilmiah yang konkret. | – |
-| Q1 | Kata “belum” di dalam kalimat klaim, ditegaskan dengan “Perlu digarisbawahi kata belum.” | 01:00 |
-| C2 | “Sains adalah proses memahami sunatullah, bisa semakin menguatkan keyakinan, tapi tidak selalu menjadi dasar utama ketaatan.” | 01:45 |
-| D2 | Klaim argumen pertama (C1), yaitu alasan ilmiah konkret belum ada. | 00:55 |
-| W2 | “Karena iman tidak membutuhkan pembuktian laboratorium.” | 01:52 |
-| B2 | “Dalam Islam, setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut *maqasid syariah*.” | 00:13 |
-| Q2 | Frasa “tidak selalu” di dalam kalimat klaim. | 01:49 |
+| D1 | “Hewan lain juga biasa hidup kotor dan perilaku biologisnya menyimpang tapi tetap halal.” | 00:50 |
+| W1 | Tidak diucapkan. Rumusan peneliti: alasan yang dapat diatasi teknologi, atau yang juga berlaku pada hewan halal, tidak sepenuhnya kuat sebagai alasan keharaman babi. | – |
+| Q1 | Frasa “tidak sepenuhnya” di dalam kalimat klaim. | 00:44 |
+| C2 | “Jadi, apakah ada alasan ilmiah konkret yang bisa menjawab keharaman babi ini? Jawabannya belum ada.” | 00:55 |
+| D2 | Klaim argumen pertama (C1), yaitu alasan-alasan yang beredar tidak sepenuhnya kuat. | 00:41 |
+| W2 | Tidak diucapkan. Rumusan peneliti: alasan yang tidak kuat secara ilmiah belum dapat disebut alasan ilmiah yang konkret. | – |
+| Q2 | Kata “belum” di dalam kalimat klaim, ditegaskan dengan “Perlu digarisbawahi kata belum.” | 01:00 |
+| C3 | “Sains adalah proses memahami sunatullah, bisa semakin menguatkan keyakinan, tapi tidak selalu menjadi dasar utama ketaatan.” | 01:45 |
+| D3 | Klaim argumen kedua (C2), yaitu alasan ilmiah konkret belum ada. | 00:55 |
+| W3 | “Karena iman tidak membutuhkan pembuktian laboratorium.” | 01:52 |
+| B3 | “Dalam Islam, setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut *maqasid syariah*.” | 00:13 |
+| B3 | “Kita taat karena yakin Allah Maha Tahu.” | 01:55 |
+| Q3 | Frasa “tidak selalu” di dalam kalimat klaim. | 01:50 |
 
 *Sumber: Transkrip video V1, olahan peneliti (2026).*
 
-Angka pada kode menunjukkan urutan argumen. Klaim argumen pertama (C1) menjadi data bagi argumen kedua (D2). Elemen *backing* dan *rebuttal* tidak ditemukan pada argumen pertama, sedangkan pada argumen kedua hanya *rebuttal* yang tidak ditemukan. Susunan argumen yang utuh pada kelima video baru dipetakan pada tahap analisis. Kode penyampaian dan visual diisi dari pengamatan rekaman sehingga tidak dicontohkan di sini.
+Angka pada kode menunjukkan urutan argumen. Argumen pertama adalah bantahan penutur terhadap alasan populer, sehingga dikode sebagai argumen tersendiri. Klaimnya (C1) menjadi data bagi argumen kedua (D2), dan klaim argumen kedua (C2) menjadi data bagi argumen ketiga (D3). Elemen *backing* dan *rebuttal* tidak ditemukan pada argumen pertama dan kedua, sedangkan pada argumen ketiga hanya *rebuttal* yang tidak ditemukan. Tabel ini hanya memuat kalimat inti ketiga argumen. Kalimat lain, seperti pembuka, perkenalan, dan sisipan tentang DNA, tidak ditampilkan. Susunan argumen yang utuh pada kelima video baru dipetakan pada tahap analisis. Kode penyampaian diisi dari pengamatan rekaman sehingga tidak dicontohkan di sini.
 
 ### 7. Teknik Analisis Data
 Data dianalisis dengan model interaktif Miles dan Huberman yang terdiri atas tiga langkah.[^56] Pada tahap reduksi, peneliti memilah kalimat transkrip ke dalam lembar pengodean. Pada tahap penyajian, hasil pengodean disusun menjadi tabel dan skema argumen tiap video. Pada tahap penarikan kesimpulan, peneliti merumuskan pola argumen dan fungsi penyampaiannya.
@@ -368,61 +374,62 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 15. Hatta, Fatiha Ardi. “Struktur Argumentasi Dakwah Quraish Shihab Berjudul ‘Hakikat Akal dalam Islam’.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 3, no. 1 (2025): 45–66. `https://doi.org/10.55372/bilhikmahjkpi.v3i1.52`.
 16. Hendra, Aulia Gusma. “Retorika Dakwah Ustadzah Syifa Nurfadhilah melalui TikTok.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023. `https://repository.uinjkt.ac.id/dspace/handle/123456789/74860`.
 17. Hendrikus, Dori Wuwur. *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi*. Yogyakarta: Kanisius, 2009.
-18. Ilaihi, Wahyu. *Komunikasi Dakwah*. Bandung: Remaja Rosdakarya, 2010.
-19. Jumroni. *Metode-Metode Penelitian Komunikasi*. Jakarta: UIN Jakarta Press, 2006.
-20. Kementerian Agama Republik Indonesia. *Qur'an Kemenag*. Jakarta: Lajnah Pentashihan Mushaf Al-Qur'an. `https://quran.kemenag.go.id`. Diakses 13 November 2026.
-21. Kemp, Simon. *Digital 2026: Indonesia*. DataReportal, 2025. `https://datareportal.com/reports/digital-2026-indonesia`.
-22. Khoiri, Shohib, dan Akhmad Sulthoni. “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains.” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024): 26–43. `https://doi.org/10.58438/alkarima.v8i1.195`.
-23. Marhamah, Khofifa Nur. “Retorika Dakwah Tretan Muslim di Youtube (Analisis Konten Tretan Muslim di Akun Youtube Deddy Corbuzier).” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2023. `https://digilib.uin-suka.ac.id/id/eprint/60117`.
-24. Marwantika, Asna Istya, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda. “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z.” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739. `https://doi.org/10.55324/iss.v5i2.1053`.
-25. Munawwir, Ahmad Warson. *Kamus Al-Munawwir Arab-Indonesia Terlengkap*. Surabaya: Pustaka Progresif, 1997.
-26. Nasution, Mutia El Ilmi Putri, dan Umi Musyarrofah. “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 128–143. `https://doi.org/10.15408/interaksi.v1i2.23889`.
-27. Pappas, Shannon. “Birds Are Not Real: Exploring the Toulmin Model of Argumentation.” *Communication Teacher* 38, no. 2 (2024): 105–110. `https://doi.org/10.1080/17404622.2023.2300702`.
-28. Prayogi, Azidin, dan Hendra Bagus Yulianto. “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228. `https://doi.org/10.55372/bilhikmahjkpi.v2i1.30`.
-29. Ramadhan, Muhammad Rayhan. “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88990`.
-30. Rosfiani, Okta, dkk. “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok.” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185. `https://doi.org/10.51878/educational.v6i1.8861`.
-31. Saputra, Wahidin. “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 115–129. `https://journal.uinjkt.ac.id/interaksi/article/view/49090`.
-32. Schuetz, Janice. “Argumentation Theories.” Dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, diterjemahkan oleh Tri Wibowo BS. [Kota terbit PERLU VERIFIKASI]: Kencana, 2016.
-33. Sharma, Daneshwar. “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube.” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166. `https://doi.org/10.1177/23294906221133066`.
-34. Susanto, Dedi, Risnita, dan M. Syahran Jailani. “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah.” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 53–61. `https://doi.org/10.61104/jq.v1i1.60`.
-35. Syamaun, Syukri. “Analisis Struktur Argumentasi Pesan Komunikasi Dakwah dalam Khotbah Jumat di Kota Banda Aceh.” *Ittishal: Jurnal Komunikasi dan Media* 2, no. 2 (2025): 150–160. `https://ittishal.org/index.php/jkm/article/view/103`.
-36. Tamila, Latifah. “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023. `https://repository.uinjkt.ac.id/dspace/handle/123456789/75104`.
-37. Toulmin, Stephen E. *The Uses of Argument*. Updated Edition. Cambridge: Cambridge University Press, 2003.
-38. Uswatussolihah, Uus, Siti Zaenab, dan Desy Syafriani. “The Contestation of Religious Moderation in Digital Da'wah: Study on Buya Syakur and Buya Yahya YouTube Channels.” *Jurnal Dakwah Risalah* 35, no. 2 (2024): 138–160. `https://doi.org/10.24014/jdr.v35i2.32713`.
-39. YNTV. “Prof Zulys Bongkar Mitos Sains dan Agama.” Video *YouTube*, diunggah 17 September 2026. `https://youtu.be/z07M-QFMV04`.
-40. Zulys, Agustino. “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?” Video *YouTube Shorts*, 02:06, diunggah 7 April 2026. `https://youtube.com/shorts/HcpfX82xOBQ`.
-41. Zulys, Agustino. “Benarkah Bulan Pernah Terbelah pada Zaman Nabi Muhammad ﷺ? Adakah Bukti Sainsnya?” Video *YouTube Shorts*, 01:41, diunggah 8 Oktober 2026. `https://youtube.com/shorts/GbMDZkMLy1A`.
-42. Zulys, Agustino. “Benarkah Nabi Adam Tingginya 30 Meter?” Video *YouTube Shorts*, 01:47, diunggah 31 Juli 2026. `https://youtube.com/shorts/hklme0_LFdY`.
-43. Zulys, Agustino. “Secara Sains Modern, Isra' Mi'raj Memang Terdengar Mustahil.” Video *YouTube Shorts*, 02:10, diunggah 20 Juni 2026. `https://youtube.com/shorts/q8DdVYMoock`.
-44. Zulys, Agustino. “Tape mengandung alkoho [sic], halal atau haram?” Video *YouTube Shorts*, 01:32, diunggah 31 Maret 2026. `https://youtube.com/shorts/seot2HTSCA8`.
+18. Humas FMIPA UI. “Professor at FMIPA UI Highlights Challenges of Hydrogen Energy and the Role of Advanced Materials.” Departemen Kimia FMIPA UI, 11 April 2026. `https://chem.ui.ac.id/?p=6689`. Diakses 14 November 2026.
+19. Ilaihi, Wahyu. *Komunikasi Dakwah*. Bandung: Remaja Rosdakarya, 2010.
+20. Jumroni. *Metode-Metode Penelitian Komunikasi*. Jakarta: UIN Jakarta Press, 2006.
+21. Kementerian Agama Republik Indonesia. *Qur'an Kemenag*. Jakarta: Lajnah Pentashihan Mushaf Al-Qur'an. `https://quran.kemenag.go.id`. Diakses 13 November 2026.
+22. Kemp, Simon. *Digital 2026: Indonesia*. DataReportal, 2025. `https://datareportal.com/reports/digital-2026-indonesia`.
+23. Khoiri, Shohib, dan Akhmad Sulthoni. “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains.” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024): 26–43. `https://doi.org/10.58438/alkarima.v8i1.195`.
+24. Marhamah, Khofifa Nur. “Retorika Dakwah Tretan Muslim di Youtube (Analisis Konten Tretan Muslim di Akun Youtube Deddy Corbuzier).” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2023. `https://digilib.uin-suka.ac.id/id/eprint/60117`.
+25. Marwantika, Asna Istya, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda. “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z.” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739. `https://doi.org/10.55324/iss.v5i2.1053`.
+26. Munawwir, Ahmad Warson. *Kamus Al-Munawwir Arab-Indonesia Terlengkap*. Surabaya: Pustaka Progresif, 1997.
+27. Nasution, Mutia El Ilmi Putri, dan Umi Musyarrofah. “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 128–143. `https://doi.org/10.15408/interaksi.v1i2.23889`.
+28. Pappas, Shannon. “Birds Are Not Real: Exploring the Toulmin Model of Argumentation.” *Communication Teacher* 38, no. 2 (2024): 105–110. `https://doi.org/10.1080/17404622.2023.2300702`.
+29. Prayogi, Azidin, dan Hendra Bagus Yulianto. “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228. `https://doi.org/10.55372/bilhikmahjkpi.v2i1.30`.
+30. Ramadhan, Muhammad Rayhan. “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88990`.
+31. Rosfiani, Okta, dkk. “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok.” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185. `https://doi.org/10.51878/educational.v6i1.8861`.
+32. Saputra, Wahidin. “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 115–129. `https://journal.uinjkt.ac.id/interaksi/article/view/49090`.
+33. Schuetz, Janice. “Argumentation Theories.” Dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, diterjemahkan oleh Tri Wibowo BS. [Kota terbit PERLU VERIFIKASI]: Kencana, 2016.
+34. Sharma, Daneshwar. “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube.” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166. `https://doi.org/10.1177/23294906221133066`.
+35. Susanto, Dedi, Risnita, dan M. Syahran Jailani. “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah.” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 53–61. `https://doi.org/10.61104/jq.v1i1.60`.
+36. Syamaun, Syukri. “Analisis Struktur Argumentasi Pesan Komunikasi Dakwah dalam Khotbah Jumat di Kota Banda Aceh.” *Ittishal: Jurnal Komunikasi dan Media* 2, no. 2 (2025): 150–160. `https://ittishal.org/index.php/jkm/article/view/103`.
+37. Tamila, Latifah. “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023. `https://repository.uinjkt.ac.id/dspace/handle/123456789/75104`.
+38. Toulmin, Stephen E. *The Uses of Argument*. Updated Edition. Cambridge: Cambridge University Press, 2003.
+39. Uswatussolihah, Uus, Siti Zaenab, dan Desy Syafriani. “The Contestation of Religious Moderation in Digital Da'wah: Study on Buya Syakur and Buya Yahya YouTube Channels.” *Jurnal Dakwah Risalah* 35, no. 2 (2024): 138–160. `https://doi.org/10.24014/jdr.v35i2.32713`.
+40. YNTV. “Prof Zulys Bongkar Mitos Sains dan Agama.” Video *YouTube*, diunggah 17 September 2026. `https://youtu.be/z07M-QFMV04`.
+41. Zulys, Agustino. “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?” Video *YouTube Shorts*, 02:06, diunggah 7 April 2026. `https://youtube.com/shorts/HcpfX82xOBQ`.
+42. Zulys, Agustino. “Benarkah Bulan Pernah Terbelah pada Zaman Nabi Muhammad ﷺ? Adakah Bukti Sainsnya?” Video *YouTube Shorts*, 01:41, diunggah 8 Oktober 2026. `https://youtube.com/shorts/GbMDZkMLy1A`.
+43. Zulys, Agustino. “Benarkah Nabi Adam Tingginya 30 Meter?” Video *YouTube Shorts*, 01:47, diunggah 31 Juli 2026. `https://youtube.com/shorts/hklme0_LFdY`.
+44. Zulys, Agustino. “Secara Sains Modern, Isra' Mi'raj Memang Terdengar Mustahil.” Video *YouTube Shorts*, 02:10, diunggah 20 Juni 2026. `https://youtube.com/shorts/q8DdVYMoock`.
+45. Zulys, Agustino. “Tape mengandung alkoho [sic], halal atau haram?” Video *YouTube Shorts*, 01:32, diunggah 31 Maret 2026. `https://youtube.com/shorts/seot2HTSCA8`.
 
 ---
 
 ### Catatan Kaki (*Footnotes*)
 
-[^1]: Ahmad Warson Munawwir, *Kamus Al-Munawwir Arab-Indonesia Terlengkap* (Surabaya: Pustaka Progresif, 1997), hlm. 406. [PERLU VERIFIKASI: halaman diambil dari skripsi lain, belum dicek di kamusnya]
-[^2]: Moh. Ali Aziz, *Ilmu Dakwah*, Edisi Revisi (Jakarta: Kencana, 2019), hlm. 5. [PERLU VERIFIKASI: buka bukunya]
+[^1]: Ahmad Warson Munawwir, *Kamus Al-Munawwir Arab-Indonesia Terlengkap* (Surabaya: Pustaka Progresif, 1997), h. 406. [PERLU VERIFIKASI: halaman diambil dari skripsi lain, belum dicek di kamusnya]
+[^2]: Moh. Ali Aziz, *Ilmu Dakwah*, Edisi Revisi (Jakarta: Kencana, 2019), h. 5. [PERLU VERIFIKASI: buka bukunya]
 [^3]: Kementerian Agama Republik Indonesia, *Qur'an Kemenag*, QS. An-Nahl [16]: 125, `https://quran.kemenag.go.id`, diakses 13 November 2026.
 [^4]: Mutia El Ilmi Putri Nasution dan Umi Musyarrofah, “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 133.
-[^5]: Moh. Ali Aziz, *Ilmu Dakwah*, hlm. 38. [PERLU VERIFIKASI: buka bukunya]
+[^5]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 38. [PERLU VERIFIKASI: buka bukunya]
 [^6]: Kementerian Agama Republik Indonesia, *Qur'an Kemenag*, QS. Al-Ahzab [33]: 70.
-[^7]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh* (Jakarta: Amzah, 2012), hlm. [PERLU VERIFIKASI: buka buku fisiknya; PDF di repositori hanya lima halaman pindaian].
+[^7]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh* (Jakarta: Amzah, 2012), h. [PERLU VERIFIKASI: buka buku fisiknya; PDF di repositori hanya lima halaman pindaian].
 [^8]: Simon Kemp, *Digital 2026: Indonesia* (DataReportal, 2025), `https://datareportal.com/reports/digital-2026-indonesia`.
 [^9]: Asna Istya Marwantika, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda, “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z,” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739, abstrak.
 [^10]: Okta Rosfiani dkk., “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok,” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185.
 [^11]: Stefano Bigliardi, “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism,” *Zygon: Journal of Religion and Science* 52, no. 1 (2017): 146–171.
 [^12]: YNTV, “Prof Zulys Bongkar Mitos Sains dan Agama,” video *YouTube*, diunggah 17 September 2026, menit 10:50–12:22, `https://youtu.be/z07M-QFMV04`.
-[^13]: Observasi peneliti pada kanal *YouTube* Prof. Agustino Zulys, `https://www.youtube.com/@agustinozulys730`, diakses 12 November 2026.
+[^13]: Observasi peneliti pada kanal *YouTube* Prof. Agustino Zulys, `https://www.youtube.com/@agustinozulys730`, diakses 12 November 2026. Tentang jabatan guru besarnya, lihat Humas FMIPA UI, “Professor at FMIPA UI Highlights Challenges of Hydrogen Energy and the Role of Advanced Materials,” Departemen Kimia FMIPA UI, 11 April 2026, `https://chem.ui.ac.id/?p=6689`, diakses 14 November 2026.
 [^14]: Observasi peneliti pada lima video *YouTube Shorts* Agustino Zulys, diakses 9–11 November 2026. Rincian dan tautan tiap video tercantum pada Tabel 1.1 dan Daftar Pustaka.
-[^15]: Dokumentasi peneliti atas komentar teratas video V3 (akun `@ari***`) dan V4 (akun `@ras***`), diakses 11 November 2026.
+[^15]: Dokumentasi peneliti atas komentar teratas kelima video, diakses 11 November 2026. Kutipan diambil dari video V3 (akun `@ari***`) dan V4 (akun `@ras***`).
 [^16]: Agustino Zulys, “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?,” video *YouTube Shorts*, diunggah 7 April 2026, detik 00:13–01:43, `https://youtube.com/shorts/HcpfX82xOBQ`.
 [^17]: Dokumentasi peneliti atas komentar video V3 (akun `@Zlf***`), diakses 11 November 2026; YNTV, “Prof Zulys Bongkar Mitos Sains dan Agama,” menit 01:17:05–01:17:36.
-[^18]: Lihat, misalnya, Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024), hlm. 8; uraian lengkap pada bagian Tinjauan Kajian Terdahulu.
-[^19]: Stephen E. Toulmin, *The Uses of Argument*, Updated Edition (Cambridge: Cambridge University Press, 2003), hlm. 87–97.
-[^20]: Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube,” hlm. iv.
-[^21]: Latifah Tamila, “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), hlm. v.
-[^22]: Aulia Gusma Hendra, “Retorika Dakwah Ustadzah Syifa Nurfadhilah melalui TikTok” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), hlm. 6–8.
-[^23]: Muhammad Rayhan Ramadhan, “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025), hlm. 1–7.
+[^18]: Lihat, misalnya, Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024), h. 8; uraian lengkap pada bagian Tinjauan Kajian Terdahulu.
+[^19]: Stephen E. Toulmin, *The Uses of Argument*, Updated Edition (Cambridge: Cambridge University Press, 2003), h. 87–97.
+[^20]: Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube,” h. iv.
+[^21]: Latifah Tamila, “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), h. v.
+[^22]: Aulia Gusma Hendra, “Retorika Dakwah Ustadzah Syifa Nurfadhilah melalui TikTok” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), h. 6–8.
+[^23]: Muhammad Rayhan Ramadhan, “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025), h. 1–7.
 [^24]: Kotangenia Al-Farobi, “Assessing Toulmin-Based Argumentation of Logical Sentence Construction in Undergraduate EFL Theses Discussions” (Skripsi, Fakultas Ilmu Tarbiyah dan Keguruan UIN Syarif Hidayatullah Jakarta, 2026), abstrak.
 [^25]: Falich Arkan, “Retorika Dakwah Gus Iqdam tentang Resep Urip Ayem di Akun Youtube Santri NU Chanel” (Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2024), abstrak.
 [^26]: Khofifa Nur Marhamah, “Retorika Dakwah Tretan Muslim di Youtube (Analisis Konten Tretan Muslim di Akun Youtube Deddy Corbuzier)” (Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2023), abstrak.
@@ -432,30 +439,30 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^30]: Uus Uswatussolihah, Siti Zaenab, dan Desy Syafriani, “The Contestation of Religious Moderation in Digital Da'wah: Study on Buya Syakur and Buya Yahya YouTube Channels,” *Jurnal Dakwah Risalah* 35, no. 2 (2024): 138–160.
 [^31]: Ayse Demirel Ucan dan J. Bryan Henderson, “A Critical Religious Education Perspective on Argumentation in Science and Religious Education,” *Science & Education* (2026): 1–29.
 [^32]: Selain kajian nomor 8–11, lihat Azidin Prayogi dan Hendra Bagus Yulianto, “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’,” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228; Nur Aida dan Devi Jezika Putri, “Teknik Argumentasi Dakwah Ustaz Sony Abi Kim dalam Video Podcast di YouTube,” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 2 (2024): 437–456.
-[^33]: Stephen E. Toulmin, *The Uses of Argument*, hlm. 1–2, 87–89.
-[^34]: Stephen E. Toulmin, *The Uses of Argument*, hlm. 7–8.
-[^35]: Janice Schuetz, “Argumentation Theories,” dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, ed. Stephen W. Littlejohn dan Karen A. Foss, terj. Tri Wibowo BS ([kota terbit PERLU VERIFIKASI]: Kencana, 2016), hlm. 54.
-[^36]: Janice Schuetz, “Argumentation Theories,” hlm. 55 untuk daftar bacaan; uraian adaptasi oleh Brockriede dan Ehninger pada hlm. [PERLU VERIFIKASI: foto halaman awal entri].
-[^37]: Stephen E. Toulmin, *The Uses of Argument*, hlm. vii–viii.
-[^38]: Janice Schuetz, “Argumentation Theories,” hlm. [PERLU VERIFIKASI: foto halaman awal entri]; Cosmin-Constantin Băiaș, “Analysis and Evaluation of Toulmin's Model of Practical Argumentation,” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 23–25.
-[^39]: Stephen E. Toulmin, *The Uses of Argument*, hlm. 90–97.
-[^40]: Stephen E. Toulmin, *The Uses of Argument*, hlm. 96.
-[^41]: Aristoteles, *Retorika: Seni Berbicara* (Yogyakarta: Basabasi, 2018), hlm. 17. [PERLU VERIFIKASI: buka bukunya]
-[^42]: Dori Wuwur Hendrikus, *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi* (Yogyakarta: Kanisius, 2009), hlm. 14–16. [PERLU VERIFIKASI: buka bukunya]
+[^33]: Stephen E. Toulmin, *The Uses of Argument*, h. 1–2, 87–89.
+[^34]: Stephen E. Toulmin, *The Uses of Argument*, h. 7–8.
+[^35]: Janice Schuetz, “Argumentation Theories,” dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, ed. Stephen W. Littlejohn dan Karen A. Foss, terj. Tri Wibowo BS ([kota terbit PERLU VERIFIKASI]: Kencana, 2016), h. 54.
+[^36]: Janice Schuetz, “Argumentation Theories,” h. 55 untuk daftar bacaan; uraian adaptasi oleh Brockriede dan Ehninger pada h. [PERLU VERIFIKASI: foto halaman awal entri].
+[^37]: Stephen E. Toulmin, *The Uses of Argument*, h. vii–viii.
+[^38]: Janice Schuetz, “Argumentation Theories,” h. [PERLU VERIFIKASI: foto halaman awal entri]; Cosmin-Constantin Băiaș, “Analysis and Evaluation of Toulmin's Model of Practical Argumentation,” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 23–25.
+[^39]: Stephen E. Toulmin, *The Uses of Argument*, h. 90–97.
+[^40]: Stephen E. Toulmin, *The Uses of Argument*, h. 96.
+[^41]: Aristoteles, *Retorika: Seni Berbicara* (Yogyakarta: Basabasi, 2018), h. 17. [PERLU VERIFIKASI: buka bukunya]
+[^42]: Dori Wuwur Hendrikus, *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi* (Yogyakarta: Kanisius, 2009), h. 14–16. [PERLU VERIFIKASI: buka bukunya]
 [^43]: Wahidin Saputra, “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 126.
 [^44]: Shannon Pappas, “Birds Are Not Real: Exploring the Toulmin Model of Argumentation,” *Communication Teacher* 38, no. 2 (2024): 105–110.
-[^45]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh*, hlm. [PERLU VERIFIKASI].
-[^46]: Dori Wuwur Hendrikus, *Retorika*, hlm. 61–65. [PERLU VERIFIKASI: buka bukunya]
+[^45]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh*, h. [PERLU VERIFIKASI].
+[^46]: Dori Wuwur Hendrikus, *Retorika*, h. 61–65. [PERLU VERIFIKASI: buka bukunya]
 [^47]: Daneshwar Sharma, “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube,” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166, abstrak.
-[^48]: Moh. Ali Aziz, *Ilmu Dakwah*, hlm. 5. [PERLU VERIFIKASI: buka bukunya]
-[^49]: Wahyu Ilaihi, *Komunikasi Dakwah* (Bandung: Remaja Rosdakarya, 2010), hlm. 19–20. [PERLU VERIFIKASI: buka bukunya]
-[^50]: Stefano Bigliardi, “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism,” hlm. 146–171.
+[^48]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 5. [PERLU VERIFIKASI: buka bukunya]
+[^49]: Wahyu Ilaihi, *Komunikasi Dakwah* (Bandung: Remaja Rosdakarya, 2010), h. 19–20. [PERLU VERIFIKASI: buka bukunya]
+[^50]: Stefano Bigliardi, “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism,” h. 146–171.
 [^51]: Shohib Khoiri dan Akhmad Sulthoni, “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains,” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024), abstrak.
 [^52]: Asna Istya Marwantika, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda, “Short-Form Videos Da'wah,” abstrak.
 [^53]: Kotangenia Al-Farobi, “Assessing Toulmin-Based Argumentation,” abstrak; Liam Guilfoyle, Judith Hillier, dan Nigel Fancourt, “Students' Argumentation in the Contexts of Science, Religious Education, and Interdisciplinary Science-Religious Education Scenarios,” *Research in Science & Technological Education* 41, no. 2 (2023): 759–776, abstrak.
-[^54]: Jumroni, *Metode-Metode Penelitian Komunikasi* (Jakarta: UIN Jakarta Press, 2006), hlm. 28. [PERLU VERIFIKASI: buka bukunya]
-[^55]: Zuchri Abdussamad, *Metode Penelitian Kualitatif* (Makassar: Syakir Media Press, 2021), hlm. 141.
-[^56]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, hlm. 176.
-[^57]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, hlm. 189.
+[^54]: Jumroni, *Metode-Metode Penelitian Komunikasi* (Jakarta: UIN Jakarta Press, 2006), h. 28. [PERLU VERIFIKASI: buka bukunya]
+[^55]: Zuchri Abdussamad, *Metode Penelitian Kualitatif* (Makassar: Syakir Media Press, 2021), h. 141.
+[^56]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 176.
+[^57]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 189.
 [^58]: Dedi Susanto, Risnita, dan M. Syahran Jailani, “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah,” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 56–57.
-[^59]: Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah* (Jakarta: FDIKOM UIN Syarif Hidayatullah Jakarta, 2024), hlm. 28.
+[^59]: Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah* (Jakarta: FDIKOM UIN Syarif Hidayatullah Jakarta, 2024), h. 28.
