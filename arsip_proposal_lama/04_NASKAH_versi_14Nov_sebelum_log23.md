@@ -145,7 +145,7 @@ Peneliti menelaah dua belas kajian terdahulu untuk menemukan persamaan, perbedaa
 
 4. **Keempat**, skripsi Muhammad Rayhan Ramadhan (KPI UIN Jakarta, 2025) tentang wacana pesan dakwah pada konten *YouTube* Kasisolusi.[^23] Ia membedah struktur teks sebuah *podcast* panjang dengan analisis wacana Teun A. van Dijk. Keduanya sama-sama membongkar susunan teks pesan dakwah. Penelitian ini berbeda karena mengkaji monolog pendek dengan model argumen.
 
-5. **Kelima**, skripsi Kotangenia Al-Farobi (FITK UIN Jakarta, 2026) yang menilai argumentasi berbasis Toulmin pada bagian pembahasan 21 skripsi berbahasa Inggris.[^24] Ia menemukan *claim* dan *data* paling dominan, sedangkan *warrant* dan *qualifier* lebih jarang muncul. Persamaannya terletak pada model yang dipakai. Perbedaannya, Al-Farobi mengkaji tulisan akademik, sedangkan penelitian ini mengkaji tuturan dakwah.
+5. **Kelima**, skripsi Kotangenia Al-Farobi (FITK UIN Jakarta, 2026) yang menilai argumentasi berbasis Toulmin pada bagian pembahasan dua puluh satu skripsi berbahasa Inggris.[^24] Ia menemukan *claim* dan *data* paling dominan, sedangkan *warrant* dan *qualifier* lebih jarang muncul. Persamaannya terletak pada model yang dipakai. Perbedaannya, Al-Farobi mengkaji tulisan akademik, sedangkan penelitian ini mengkaji tuturan dakwah.
 
 6. **Keenam**, skripsi Falich Arkan (KPI UIN Sunan Kalijaga, 2024) tentang retorika dakwah Gus Iqdam di *YouTube*.[^25] Dengan analisis isi dan semiotika Saussure, ia menguraikan gaya bahasa, suara, dan gerak tubuh sang pendakwah. Persamaannya terletak pada perhatian terhadap penyampaian lisan di *YouTube*. Perbedaannya, penelitian ini menempatkan penyampaian sebagai penopang argumen.
 

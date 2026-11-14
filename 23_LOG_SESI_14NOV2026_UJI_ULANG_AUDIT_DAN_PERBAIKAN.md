@@ -1,6 +1,8 @@
 # 23 — Log Sesi 14 November 2026 (13.50–14.15 WIB): Uji Ulang Saran Audit dan Perbaikan
 
-**Penulis berkas:** Claude. Lanjutan dari `22`.
+**Penulis berkas:** Claude. Lanjutan dari `22_AUDIT_SUDUT_PANDANG_KPI_UINJKT_14NOV2026.md`.
+
+> **Catatan penomoran.** Sesi ini berjalan bersamaan dengan sesi Claude lain yang menulis `22_LOG_SESI_14NOV2026_BACA_PENUH_CEK_ALAT_DAN_DUA_PERBAIKAN.md` (13.22–13.55). Akibatnya ada dua berkas bernomor 22. Saya tidak menomori ulang atau menghapus apa pun. Perubahan sesi itu pada `04` ("dua puluh satu skripsi", baris 148) saya temukan saat hendak menyimpan, lalu perbaikan saya terapkan ulang di atas versinya, sehingga keduanya ada di naskah sekarang.
 **Arahan Dito (13.53):** belum sempat ke perpustakaan; cari sendiri rujukan yang bisa diakses, yang terkunci kirim DOI-nya; sebelum mengubah, baca folder, pegang pedoman FDIKOM, dan buka repositori UIN Jakarta untuk memastikan lagi saran perubahan (metode, latar belakang, RM3); lalu perbaiki yang bisa diperbaiki sekarang.
 
 ## 1. Yang dibaca
@@ -54,7 +56,8 @@ Bukti tidak ada yang lain berubah: `diff` naskah lama dan baru hanya menyentuh b
 - 59 catatan kaki, 44 pustaka, 5 tabel, 3 gambar. **15 penanda `[PERLU VERIFIKASI]` masih ada**, jadi docx belum siap cetak (`16` C.4).
 - Docx 42 halaman (hitungan LibreOffice). **Belum dicek di Word**: nomor halaman, lambang ﷺ di Tabel 1.1, Daftar Isi.
 - Skrip `humanizer-id` dan `unslop` tidak dijalankan sesi ini.
-- Arsip: `04_NASKAH_versi_14Nov_sebelum_log23.md`, `build_docx_versi_14Nov_sebelum_log23.py`, `Proposal_Skripsi_versi_13Nov_sebelum_log23.docx`. Tidak ada berkas yang dihapus.
+- Arsip di `arsip_proposal_lama/`: `04_NASKAH_versi_14Nov_sebelum_log23.md` (naskah sesudah sesi `22_LOG`, sebelum sesi ini), `Proposal_Skripsi_versi_14Nov_sebelum_log23.docx`, `build_docx_versi_14Nov_sebelum_log23.py`. Ada juga `Proposal_Skripsi_versi_13Nov_sebelum_log23.docx`: itu docx sebelum sesi `22_LOG`, tersimpan karena saya mengarsipkan sebelum tahu ada sesi lain. Tidak ada berkas yang dihapus.
+- Perubahan sesi ini belum di-*commit* ke Git; folder kini punya `.git`, dan saya tidak menjalankan perintah Git apa pun.
 - Berkas yang kini tidak sinkron dengan naskah: `21` (catatan kaki 16 dan 20), `CATATAN_BELAJAR…` Bagian 4 (baris triangulasi teori). Keduanya tidak saya ubah.
 
 ## 6. Sumber yang dicari

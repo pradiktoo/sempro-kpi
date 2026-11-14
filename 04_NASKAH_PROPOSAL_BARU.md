@@ -44,16 +44,16 @@ Fitur video pendek *YouTube Shorts* mempercepat penyebaran konten dakwah itu. Ma
 
 Tuntutan itu makin berat pada dakwah bertema sains. Sebagian konten berusaha membuktikan ajaran agama dengan klaim “keajaiban ilmiah” yang oleh Bigliardi digolongkan sebagai *pseudoscience*.[^11] Di Indonesia gejala ini populer disebut cocokologi. Contohnya klaim bahwa emas haram bagi laki-laki karena partikelnya larut lewat keringat, yang dinilai Profesor Agustino Zulys keliru secara kimia.[^12]
 
-Berdasarkan pengamatan awal peneliti, salah satu kanal yang menjawab tantangan itu adalah `@agustinozulys730`. Pemiliknya, Profesor Agustino Zulys, adalah Guru Besar Ilmu Kimia FMIPA Universitas Indonesia. Per 12 November 2026 kanal tersebut memiliki sekitar 191 ribu *subscriber*.[^13] Melalui segmen bertagar `#BehindTheScience`, ia menyampaikan monolog singkat tentang titik temu sains dan ajaran Islam di *YouTube Shorts*.
+Berdasarkan pengamatan awal peneliti, salah satu kanal yang mengangkat persoalan itu adalah `@agustinozulys730`. Pemiliknya, Profesor Agustino Zulys, adalah Guru Besar Ilmu Kimia FMIPA Universitas Indonesia. Per 12 November 2026 kanal tersebut memiliki sekitar 191 ribu *subscriber*.[^13] Melalui segmen bertagar `#BehindTheScience`, ia menyampaikan monolog singkat tentang titik temu sains dan ajaran Islam di *YouTube Shorts*.
 
 ![Gambar 1.1 Dokumentasi Pengamatan Awal Konten YouTube Shorts Profesor Agustino Zulys](assets/observasi_awal_shorts.png)
 *Sumber: Dokumentasi Pengamatan Awal Peneliti pada Kanal YouTube @agustinozulys730 (2026).*
 
-Lima video pada segmen itu meraih jutaan tayangan. Video tentang alasan keharaman babi ditonton 5,54 juta kali, disusul video *Isra' Mi'raj* sebanyak 3,24 juta kali. Tiga video lain membahas tinggi Nabi Adam, terbelahnya Bulan, dan hukum tape, masing-masing dengan 2,92 juta, 2,19 juta, dan 1,78 juta tayangan.[^14] Jumlah tayangan kelimanya melampaui 15,7 juta.
+Lima video pada segmen itu meraih jutaan tayangan. Video tentang alasan keharaman babi ditonton 5,55 juta kali, disusul video *Isra' Mi'raj* sebanyak 3,25 juta kali. Tiga video lain membahas tinggi Nabi Adam, terbelahnya Bulan, dan hukum tape, masing-masing dengan 2,93 juta, 2,19 juta, dan 1,79 juta tayangan.[^14] Jumlah tayangan kelimanya melampaui 15,7 juta.
 
 Kolom komentar kelima video memperlihatkan dua hal. Pertama, penonton memang menimbang ajaran agama dengan nalar sains. Seorang penonton menulis bahwa penjelasan beliau menjawab pertanyaannya “sedari SD” tentang sebuah hadis. Kedua, banyak penonton menghargai kejujuran ilmiah, misalnya komentar bahwa iman yang kuat tidak perlu dibela dengan “hoax science”.[^15]
 
-Video tentang babi memberi gambaran cara beliau berargumen. Sejak awal, keharaman itu ia letakkan dalam kerangka *maqasid syariah*. Alasan populer seperti cacing pita ia nilai “tidak sepenuhnya kuat secara ilmiah” karena teknologi modern dapat menghilangkannya. Ketika bertanya adakah alasan ilmiah yang konkret, ia menjawab “belum ada” dan menekankan kata “belum”.[^16]
+Video tentang babi memberi gambaran cara beliau berargumen. Sejak awal, keharaman itu ia letakkan dalam kerangka *maqasid syariah*. Alasan populer seperti cacing pita ia nilai “tidak sepenuhnya kuat secara ilmiah” karena teknologi modern dapat menghilangkannya. Ketika bertanya adakah alasan ilmiah yang konkret, ia menjawab “belum ada” dan menekankan kata “belum”. Sebagai “pemantik”, ia lalu mengangkat riset kemiripan DNA manusia dan babi, yang ujungnya ia sebut pertanyaan yang belum terjawab sepenuhnya oleh sains.[^16]
 
 Penyampaian itu ditopang oleh suntingan visual. Sejumlah penonton memuji perpaduan pembawaan beliau dengan sisipan *meme* yang membuat video tidak kaku. Dalam sebuah *podcast* juga disebut bahwa tim penyunting videonya berasal dari Generasi Z dan memakai *meme* yang mutakhir.[^17]
 
@@ -264,11 +264,11 @@ Dugaan tentang *warrant* berpijak pada temuan terdahulu. Al-Farobi menemukan *wa
 
 ## J. Metodologi Penelitian
 
-### 1. Paradigma, Pendekatan, dan Metode
-Penelitian ini memakai paradigma konstruktivisme, yang memandang realitas komunikasi sebagai hasil pemaknaan.[^54] Dengan paradigma itu, monolog Profesor Agustino Zulys dipandang sebagai pesan yang disusun secara sadar. Pendekatan yang dipakai adalah kualitatif dengan metode analisis deskriptif. Data disajikan dalam bentuk uraian kata, bukan angka statistik.
+### 1. Paradigma, Pendekatan, Metode, dan Sifat Penelitian
+Penelitian ini memakai paradigma konstruktivisme, yang memandang realitas komunikasi sebagai hasil pemaknaan.[^54] Dengan paradigma itu, monolog Profesor Agustino Zulys dipandang sebagai pesan yang disusun secara sadar. Pendekatan yang dipakai adalah kualitatif dengan metode analisis deskriptif. Penelitian ini bersifat deskriptif, sehingga data disajikan dalam bentuk uraian kata, bukan angka statistik.
 
 ### 2. Subjek dan Objek Penelitian
-Subjek penelitian ini adalah Profesor Agustino Zulys selaku pembuat pesan pada kanal `@agustinozulys730`. Objeknya adalah struktur argumentasi pesan dakwah tentang sains dan Islam beserta penyampaiannya. Unit analisisnya adalah lima video pada Tabel 1.1.
+Subjek penelitian ini adalah Profesor Agustino Zulys selaku pembuat pesan pada kanal `@agustinozulys730`. Objeknya adalah struktur argumentasi pesan dakwah tentang sains dan Islam beserta penyampaiannya. Unit analisisnya adalah lima video pada Tabel 1.1, dengan kalimat dalam transkrip sebagai satuan pengodean.
 
 ### 3. Tempat dan Waktu Penelitian
 Penelitian dilakukan secara daring pada kanal *YouTube* tersebut. Pengumpulan dan analisis data direncanakan berlangsung setelah seminar proposal, yaitu Desember 2026 sampai Maret 2027. Rincian kegiatannya disajikan pada Tabel 1.5.
@@ -296,7 +296,7 @@ Instrumen utama penelitian kualitatif adalah peneliti sendiri.[^55] Sebagai alat
 
 *Sumber: Diadaptasi dari Toulmin (2003), hlm. 90–97, dan Hendrikus (2009).*
 
-Pengodean mengikuti empat aturan. Satu kalimat mendapat satu kode sesuai fungsinya, kecuali modalitas yang dicatat sebagai kata atau frasa di dalam kalimat lain. Ayat atau hadis dikode sebagai data bila menjadi bukti langsung, dan sebagai dukungan bila menjamin pembenaran. Bantahan terhadap pendapat pihak lain dikode sebagai argumen baru, bukan sebagai sanggahan. *Warrant* yang tidak diucapkan dirumuskan peneliti hanya dari data dan klaim yang ada dalam transkrip, lalu ditandai sebagai tersirat.
+Pengodean mengikuti empat aturan. Satu kalimat mendapat satu kode sesuai fungsinya, dengan dua pengecualian. Modalitas dicatat sebagai kata atau frasa di dalam kalimat lain, dan klaim suatu argumen boleh menjadi data argumen berikutnya. Ayat atau hadis dikode sebagai data bila menjadi bukti langsung, dan sebagai dukungan bila menjamin pembenaran. Bantahan terhadap pendapat pihak lain dikode sebagai argumen baru, bukan sebagai sanggahan. *Warrant* yang tidak diucapkan dirumuskan peneliti hanya dari data dan klaim yang ada dalam transkrip, lalu ditandai sebagai tersirat.
 
 Sebagai uji coba, lembar ini diterapkan pada dua argumen dalam video V1. Hasilnya disajikan pada Tabel 1.4.
 
@@ -311,7 +311,7 @@ Sebagai uji coba, lembar ini diterapkan pada dua argumen dalam video V1. Hasilny
 | C2 | “Sains adalah proses memahami sunatullah, bisa semakin menguatkan keyakinan, tapi tidak selalu menjadi dasar utama ketaatan.” | 01:45 |
 | D2 | Klaim argumen pertama (C1), yaitu alasan ilmiah konkret belum ada. | 00:55 |
 | W2 | “Karena iman tidak membutuhkan pembuktian laboratorium.” | 01:52 |
-| B2 | “Setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut *maqasid syariah*.” | 00:13 |
+| B2 | “Dalam Islam, setiap aturan bukan sekadar larangan, tapi bagian dari sistem besar yang disebut *maqasid syariah*.” | 00:13 |
 | Q2 | Frasa “tidak selalu” di dalam kalimat klaim. | 01:49 |
 
 *Sumber: Transkrip video V1, olahan peneliti (2026).*
@@ -322,7 +322,7 @@ Angka pada kode menunjukkan urutan argumen. Klaim argumen pertama (C1) menjadi d
 Data dianalisis dengan model interaktif Miles dan Huberman yang terdiri atas tiga langkah.[^56] Pada tahap reduksi, peneliti memilah kalimat transkrip ke dalam lembar pengodean. Pada tahap penyajian, hasil pengodean disusun menjadi tabel dan skema argumen tiap video. Pada tahap penarikan kesimpulan, peneliti merumuskan pola argumen dan fungsi penyampaiannya.
 
 ### 8. Teknik Pemeriksaan Keabsahan Data
-Keabsahan data diperiksa dengan empat cara. Pertama, meningkatkan ketekunan pengamatan, yaitu mencocokkan transkrip dengan rekaman asli secara berulang.[^57] Kedua, triangulasi sumber, yaitu membandingkan isi video dengan keterangan Profesor Agustino Zulys dalam rekaman *podcast*. Ketiga, triangulasi teori, yaitu membaca bagian video yang sama dengan dua kerangka. Model Toulmin menandai fungsi kalimatnya, sedangkan retorika mencatat penekanan lisan dan visualnya.[^58]
+Keabsahan data diperiksa dengan empat cara. Pertama, meningkatkan ketekunan pengamatan, yaitu mencocokkan transkrip dengan rekaman asli secara berulang.[^57] Kedua, triangulasi sumber, yaitu membandingkan isi video dengan keterangan Profesor Agustino Zulys dalam rekaman *podcast*. Ketiga, triangulasi teori, yaitu membandingkan rumusan temuan dengan perspektif teori lain yang relevan. Hasil pengodean model Toulmin dibandingkan dengan pembacaan retorika atas bagian video yang sama.[^58]
 
 Keempat, pengodean ulang. Peneliti mengode ulang seluruh transkrip setelah jeda dua minggu tanpa melihat hasil pertama, lalu membandingkan keduanya. Kode yang berbeda diperiksa kembali dan didiskusikan dengan dosen pembimbing. Pemeriksaan ini hanya menyangkut ketepatan transkrip dan pengodean, bukan kebenaran isi sains atau tafsirnya.
 
@@ -415,11 +415,11 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^13]: Observasi peneliti pada kanal *YouTube* Prof. Agustino Zulys, `https://www.youtube.com/@agustinozulys730`, diakses 12 November 2026.
 [^14]: Observasi peneliti pada lima video *YouTube Shorts* Agustino Zulys, diakses 9–11 November 2026. Rincian dan tautan tiap video tercantum pada Tabel 1.1 dan Daftar Pustaka.
 [^15]: Dokumentasi peneliti atas komentar teratas video V3 (akun `@ari***`) dan V4 (akun `@ras***`), diakses 11 November 2026.
-[^16]: Agustino Zulys, “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?,” video *YouTube Shorts*, diunggah 7 April 2026, detik 00:13–01:02, `https://youtube.com/shorts/HcpfX82xOBQ`.
+[^16]: Agustino Zulys, “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?,” video *YouTube Shorts*, diunggah 7 April 2026, detik 00:13–01:43, `https://youtube.com/shorts/HcpfX82xOBQ`.
 [^17]: Dokumentasi peneliti atas komentar video V3 (akun `@Zlf***`), diakses 11 November 2026; YNTV, “Prof Zulys Bongkar Mitos Sains dan Agama,” menit 01:17:05–01:17:36.
 [^18]: Lihat, misalnya, Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024), hlm. 8; uraian lengkap pada bagian Tinjauan Kajian Terdahulu.
 [^19]: Stephen E. Toulmin, *The Uses of Argument*, Updated Edition (Cambridge: Cambridge University Press, 2003), hlm. 87–97.
-[^20]: Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube,” hlm. 8–10.
+[^20]: Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube,” hlm. iv.
 [^21]: Latifah Tamila, “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), hlm. v.
 [^22]: Aulia Gusma Hendra, “Retorika Dakwah Ustadzah Syifa Nurfadhilah melalui TikTok” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023), hlm. 6–8.
 [^23]: Muhammad Rayhan Ramadhan, “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025), hlm. 1–7.

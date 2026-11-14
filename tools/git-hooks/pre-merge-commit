@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bagian dari penjaga ruang kerja AI. Lihat penjaga.sh di folder yang sama.
+exec sh "$(dirname "$0")/penjaga.sh" pre-merge-commit "$@"

@@ -2,6 +2,7 @@
 setlocal EnableExtensions
 title Siapkan Git + GitHub untuk folder ini
 cd /d "%~dp0"
+set "AI_NAMA=dito"
 
 echo ============================================================
 echo   SIAPKAN GIT + GITHUB
