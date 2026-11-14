@@ -10,3 +10,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Folder kerja sementara Google Drive (bukan bagian dari skripsi)
+.tmp.driveupload/
+.tmp.drivedownload/

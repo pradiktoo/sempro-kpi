@@ -20,6 +20,26 @@ where git >nul 2>nul
 if errorlevel 1 goto :nogit
 if not exist ".git" goto :belumpasang
 
+if exist ".git\hooks\penjaga.sh" goto :penjagaada
+if not exist "tools\git-hooks\penjaga.sh" goto :penjagaada
+echo Memasang penjaga ruang kerja AI...
+copy /y "tools\git-hooks\*" ".git\hooks\" >nul
+if errorlevel 1 goto :gagal
+set "AI_NAMA=bukan-ai"
+git branch "kerja/uji-penjaga" >nul 2>nul
+if errorlevel 1 goto :penjagaaktif
+set "AI_NAMA=dito"
+git branch -D "kerja/uji-penjaga" >nul 2>nul
+echo [PERINGATAN] Penjaga sudah disalin tetapi tidak bereaksi saat diuji.
+echo Simpanan tetap dilanjutkan. Potret layar ini dan kirim ke Claude.
+echo.
+goto :penjagaada
+:penjagaaktif
+echo Penjaga terpasang dan lolos uji.
+echo.
+:penjagaada
+set "AI_NAMA=dito"
+
 set "CABANG="
 for /f "delims=" %%b in ('git symbolic-ref --short HEAD 2^>nul') do set "CABANG=%%b"
 if not defined CABANG goto :gagal
