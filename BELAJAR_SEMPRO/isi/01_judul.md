@@ -38,9 +38,9 @@ Hitung sendiri: Analisis (1) Struktur (2) Argumentasi (3) Pesan (4) Dakwah (5) P
 
 ### T: Kenapa kamu menyebutnya pesan dakwah? Beliau profesor kimia, bukan ustaz.
 
-Karena yang saya lihat isinya, bukan gelar penyampainya. Dakwah dalam naskah saya dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Kelima video membahas ajaran Islam: keharaman babi, Isra' Mi'raj, hadis tinggi Nabi Adam, mukjizat Bulan terbelah, dan hukum tape. Di dalamnya dipakai dalil dan konsep syariat, misalnya *maqasid syariah* di V1 dan hadis tentang khamar di V5. Dari enam unsur dakwah, yang saya teliti adalah *maddah*, yaitu pesannya.
+Karena yang saya lihat isinya, bukan gelar penyampainya. Dakwah dalam naskah saya dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Kelima video membahas ajaran Islam: keharaman babi, Isra' Mi'raj, hadis tinggi Nabi Adam, mukjizat Bulan terbelah, dan hukum tape. Di dalamnya dipakai dalil dan konsep syariat, misalnya *maqasid syariah* di V1 dan hadis tentang khamar di V5. Dari enam unsur dakwah menurut Wahyu Ilaihi, yang saya teliti adalah materi atau pesan dakwahnya (lazim disebut *maddah*).
 
-Dasar: H.2.a; Aziz (ck. 49) dan Ilaihi (ck. 50) {k}. Uraian per video adalah {l}; di naskah, H.2.a hanya memuat definisinya.
+Dasar: H.2.a; Aziz h. 6, 17–18 (ck. 49) dan Ilaihi h. 19–21 (ck. 50) {ok}. Uraian per video adalah {l}; di naskah, H.2.a hanya memuat definisinya.
 
 ### T: Kenapa kata “Profesor” ditulis di judul?
 

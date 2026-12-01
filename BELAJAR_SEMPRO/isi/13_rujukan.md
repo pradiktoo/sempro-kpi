@@ -5,22 +5,21 @@ kelompok: Pegangan
 nomor: Bagian 13 · Pegangan
 judul: Peta rujukan: siapa dipakai untuk apa
 sumber-naskah: Naskah: catatan kaki dan K
-bahan: 04 catatan kaki 1–60 dan Daftar Pustaka; berkas 21; berkas 24
+bahan: 04 catatan kaki 1–61 dan Daftar Pustaka; berkas 21; berkas 24; berkas 40
 ---
 
 > [!INTI]
-> Naskahmu memuat enam puluh catatan kaki dan empat puluh tujuh pustaka. Empat puluh enam catatan kaki sudah dicek ke sumbernya. Empat belas belum, karena bukunya belum dibuka. Itu menyangkut delapan buku. Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk delapan buku itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
+> Naskahmu memuat enam puluh satu catatan kaki dan empat puluh tujuh pustaka. Lima puluh empat catatan kaki sudah dicek ke sumbernya. Tujuh catatan kaki belum, menyangkut empat buku. Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk empat buku sisa itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
 
 ## Untuk idealita dan konsep dakwah
 
 | Rujukan | Dipakai untuk | Catatan kaki | Status |
 | --- | --- | --- | --- |
 | Munawwir, *Kamus Al-Munawwir* (1997) | Arti kata dakwah | 1 | {k} |
-| Aziz, *Ilmu Dakwah* | Definisi dakwah; *bil-hikmah* dan *mujadalah* | 2, 5, 49 | {k} |
+| Aziz, *Ilmu Dakwah* (2016) | Definisi dakwah (h. 19); seruan/ajakan (h. 6, 17–18); *bil-hikmah* dan *mujadalah* (h. 390, 392–393, 397) | 2, 5, 49 | {ok} |
 | *Qur'an Kemenag* | QS. An-Nahl 125 dan Al-Ahzab 70 | 3, 6 | {ok} |
 | Nasution & Musyarrofah (2021) | Tiga cara berdakwah | 4 | {ok} |
-| Arbi, *Psikologi Komunikasi dan Tabligh* (2012) | *Qaulan sadida*, *qaulan baligha* | 7, 46 | {k} |
-| Ilaihi, *Komunikasi Dakwah* (2010) | Enam unsur dakwah | 50 | {k} |
+| Ilaihi, *Komunikasi Dakwah* (2010) | *Qaulan baligha* (h. 172–173), *qaulan sadida* (h. 187–188); enam unsur dakwah (h. 19–21) | 7, 46, 50 | {ok} |
 
 ## Untuk realita
 
@@ -53,22 +52,19 @@ bahan: 04 catatan kaki 1–60 dan Daftar Pustaka; berkas 21; berkas 24
 
 | Rujukan | Dipakai untuk | Catatan kaki | Status |
 | --- | --- | --- | --- |
-| Jumroni (2006) | Paradigma konstruktivisme | 55 | {k} |
-| Abdussamad (2021) | Peneliti sebagai instrumen (hlm. 141); Miles dan Huberman (hlm. 176); ketekunan pengamatan (hlm. 189) | 56, 57, 58 | {ok} |
-| Susanto, Risnita & Jailani (2023) | Triangulasi (hlm. 56–57) | 59 | {ok} |
-| Buku Pedoman FDIKOM (2024) | Sistematika enam bab (hlm. 28) | 60 | {ok} |
+| Creswell & Creswell, *Research Design* ed. ke-6 (2023) | Paradigma konstruktivisme (*The Constructivist Worldview*, h. 9–10) | 55 | {ok} |
+| Sugiyono, *Metode Penelitian Kualitatif* (2022) | Observasi pasif/nonpartisipan (h. 106–107) dan pengumpulan data dengan dokumen (h. 124) | 56 | {ok} |
+| Abdussamad (2021) | Peneliti sebagai instrumen (h. 141); Miles dan Huberman (h. 176); ketekunan pengamatan (h. 189) | 57, 58, 59 | {ok} |
+| Susanto, Risnita & Jailani (2023) | Triangulasi (h. 56–57) | 60 | {ok} |
+| Buku Pedoman FDIKOM (2024) | Sistematika enam bab (h. 28) | 61 | {ok} |
 
-## Delapan buku yang harus kamu buka sendiri
+## Empat buku sisa yang harus kamu buka sendiri
 
-Letaknya menurut katalog perpustakaan yang dicek 14 November 2026. Katalog hanya membuktikan bukunya tercatat. Isi dan nomor halaman tetap harus dari buku yang kamu pegang.
+Empat buku lain (Aziz, Ilaihi, serta pengganti Arbi dan Jumroni lewat Creswell & Creswell 2023 dan Sugiyono 2022) sudah beres pada 1 Desember 2026 (log 40). Tinggal empat buku di bawah ini:
 
 | Buku | Yang dicari | Tempat menurut katalog |
 | --- | --- | --- |
-| *Ensiklopedia Teori Komunikasi* Jilid 1 | Halaman hak cipta; awal entri teori argumentasi sampai hlm. 54 | Perpustakaan FDIKOM (koleksi referensi) |
-| Munawwir, *Kamus Al-Munawwir* | Entri *da'a* | Perpustakaan FDIKOM |
-| Aziz, *Ilmu Dakwah* | Definisi dakwah; *bil-hikmah* dan *mujadalah* | Pusat Perpustakaan. Cocokkan edisi dan tahunnya. |
-| Arbi, *Psikologi Komunikasi dan Tabligh* | *Qaulan sadida*, *qaulan baligha* | Pusat Perpustakaan dan FDIKOM |
-| Aristoteles, *Retorika* (Basabasi) | Definisi retorika | Tidak ada di kedua perpustakaan. Calon pengganti ada di log 24. |
-| Hendrikus, *Retorika* | Definisi retorika dan *monologika*; teknik penyampaian | Pusat Perpustakaan dan FDIKOM. Cocokkan tahun cetaknya. |
-| Ilaihi, *Komunikasi Dakwah* | Enam unsur dakwah | Pusat Perpustakaan dan FDIKOM |
-| Jumroni, *Metode-Metode Penelitian Komunikasi* | Paradigma konstruktivisme | Pusat Perpustakaan dan FDIKOM |
+| *Ensiklopedia Teori Komunikasi* Jilid 1 | Halaman hak cipta; awal entri teori argumentasi sampai h. 54–55 (pustaka no. 34) | Perpustakaan FDIKOM (koleksi referensi: R302.203 ENS) |
+| Munawwir, *Kamus Al-Munawwir* | Entri *da'a* (h. 406) | Perpustakaan FDIKOM (R492.703 MUN k) |
+| Aristoteles, *Retorika* (Basabasi) | Definisi retorika | Tidak ada di Pusat/FDIKOM. Calon pengganti ada di log 24 (misalnya Rakhmat 2021 di Pusat: 808.51 RAK r). |
+| Hendrikus, *Retorika* | Definisi retorika dan *monologika* (h. 14–16); teknik penyampaian (h. 61–65) | Perpustakaan FDIKOM (808.5 HEN r) dan Pusat (808 HEN r). Cocokkan tahun cetaknya. |

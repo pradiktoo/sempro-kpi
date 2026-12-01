@@ -5,14 +5,14 @@ kelompok: Pegangan
 nomor: Bagian 14 · Pegangan
 judul: Yang masih terbuka
 sumber-naskah: Catatan di foldermu
-bahan: 16 bagian F dan G; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT; 31; 33; 34 bagian 5; 35 bagian 8; 38
+bahan: 16 bagian F, G, L; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT; 31; 33; 34 bagian 5; 35 bagian 8; 38; 40
 ---
 
 > [!INTI]
-> Menguasai proposal juga berarti tahu bagian mana yang belum beres. Daftar ini dikumpulkan dari catatan dan audit di foldermu, termasuk audit terbaru berkas 28. Kalau dosen menyentuh salah satunya, kamu sudah tahu jawabannya: akui, lalu sebut rencanamu.
+> Menguasai proposal juga berarti tahu bagian mana yang belum beres. Daftar ini dikumpulkan dari catatan dan audit di foldermu, termasuk audit terbaru berkas 28 dan pembaruan 1 Desember 2026 (log 40). Kalau dosen menyentuh salah satunya, kamu sudah tahu jawabannya: akui, lalu sebut rencanamu.
 
 > [!CEKLIS]
-> - [ ] Buka delapan buku dan tutup 15 penanda verifikasi. :: Naskah belum boleh dicetak untuk Sempro selama penanda itu masih ada.
+> - [ ] Buka empat buku sisa dan tutup 8 penanda verifikasi. :: Tujuh penanda sudah ditutup pada 1 Desember 2026 (log 40). Tinggal Ensiklopedia Teori Komunikasi, Kamus Al-Munawwir, Hendrikus, dan Aristoteles/penggantinya.
 > - [ ] Tonton V1 dan cocokkan Tabel 1.4 kalimat demi kalimat. :: Tabel sudah diganti menjadi tiga argumen (log 33) dan sudah dicocokkan dengan suara video oleh mesin. Tugasmu tinggal menonton sekali sambil memegang tabel.
 > - [ ] Dengarkan V1 detik 01:10–01:14. :: Transkrip otomatis menulis “98%”. Teks di layar video menulis “89-98% mirip”.
 > - [ ] Hitung jumlah seluruh video segmen #BehindTheScience per 9 November 2026. :: Supaya kriteria “tayangan tertinggi” bisa dibuktikan. Hendra (2023) menulis jumlah populasinya.
@@ -23,9 +23,8 @@ bahan: 16 bagian F dan G; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT; 31; 3
 > - [ ] Putuskan perlu tidaknya wawancara dengan Prof. Zulys atau timnya.
 > - [ ] Buka docx di Word. :: Cek nomor halaman, lambang ﷺ di Tabel 1.1, dan Daftar Isi.
 > - [ ] Siapkan hasil cek plagiarisme. :: Pedoman meminta hasilnya disertakan saat proposal diajukan, paling tinggi 30%.
-> - [ ] Tambah buku teks sampai sepuluh. :: Pedoman meminta minimal 10 rujukan buku teks. Di daftar pustaka baru ada delapan. Pilih terbitan lima tahun terakhir supaya porsi pustaka mutakhir tidak turun.
+> - [ ] Tambah dua buku teks lagi sampai sepuluh. :: Pedoman meminta minimal 10 rujukan buku teks. Di daftar pustaka sekarang tetap ada delapan buku teks (setelah Arbi dan Jumroni diganti Creswell & Creswell 2023 dan Sugiyono 2022; porsi mutakhir 2022–2026 sudah 76,6%).
 > - [ ] Lengkapi kelebihan dan kekurangan tiap kajian terdahulu. :: Pedoman memintanya. Naskah baru memuat persamaan dan perbedaan.
-> - [ ] Cek buku Aziz halaman 5. :: Dua rumusan dakwah yang berbeda di naskah sama-sama merujuk halaman itu (catatan kaki 2 dan 49).
 > - [ ] Bahas rumusan masalah ketiga dengan dosen. :: Istilah “penyampaian lisan” mencakup mimik dan gerak tubuh. Sejak 14 November 23.54 naskah menyatakannya di H.1.b: penyampaian lisan mencakup suara, jeda, mimik, dan gerak tubuh (log 38).
 > - [ ] Simpan dua PDF skripsi KPI yang kini dikutip ke folder referensi_fulltext. :: Hilyah Afifah (2022) dan Farah Gita Pramesti (2025), catatan kaki 19. Halamannya sudah dibuka di repositori, tetapi berkasnya belum ada di folder. Tiga skripsi lain (Nazhifa, Rika, Vicky) hanya perlu disimpan bila mau dikutip.
 > - [ ] Putuskan catatan kaki 42: tetap Aristoteles atau pindah ke Rakhmat. :: Hasil cek katalog perpustakaan ada di berkas 24.

@@ -115,3 +115,9 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 5. `DRAF3_GAYA_KPI_LANDASAN_TEORI.md` boleh dipindah ke arsip. Agen di sesi chat tidak bisa memindah berkas; berkasnya masih di folder utama.
 6. Satu halaman jawaban "kenapa Toulmin" untuk Pak Fanshoby boleh dibuat, **tetapi tidak dimasukkan ke proposal**.
 7. Nomor catatan kaki bergeser sejak log `38`: nomor lama 19–59 menjadi 20–60. Angka catatan kaki di Bagian G, H, dan log lama mengikuti penomoran saat ditulis.
+
+## L. Arahan 1 Desember 2026, 12.53–15.00 WIB
+
+1. Dito memotret sampul, kolofon, dan daftar isi empat buku di Perpustakaan Utama UIN Jakarta serta memindai 41 halaman isinya ke `FOTO BUKU REFERENSI\`, lalu membagikan folder Google Drive `Ebook Metopen!` untuk dipakai melengkapi referensi metodologi.
+2. Atas ACC Dito (14.30 WIB), tujuh penanda `[PERLU VERIFIKASI]` ditutup: `[^2], [^5], [^49]` merujuk Aziz (cet. ke-5, 2016) h. 19, h. 390/392–393/397, dan h. 6/17–18; `[^7], [^46], [^50]` merujuk Ilaihi (2010) h. 172–173/187–188 dan h. 19–21 (kalimat enam unsur dakwah disesuaikan dengan istilah di buku Ilaihi); `[^55]` merujuk Creswell & Creswell (ed. ke-6, 2023) h. 9–10. Pada J.5 ditambahkan satu catatan kaki baru `[^56]` merujuk Sugiyono (2022) h. 106–107, 124. Arbi (2012) dan Jumroni (2006) dikeluarkan dari Daftar Pustaka karena tidak memuat istilah yang dirujuk.
+3. Nomor catatan kaki lama 56–60 kini menjadi 57–61 (total 61 catatan kaki); Schuetz di Daftar Pustaka bergeser dari no. 35 menjadi no. 34; penanda `[PERLU VERIFIKASI]` tersisa 8 (7 catatan kaki: `1, 36, 37, 39, 42, 43, 47` + pustaka no. 34). Berkas catatan dan `BELAJAR_SEMPRO\` ikut diselaraskan (log `40`).

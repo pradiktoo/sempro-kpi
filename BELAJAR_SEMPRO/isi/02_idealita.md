@@ -21,10 +21,10 @@ tugas: Menurut proposalmu, dakwah yang ideal itu seperti apa? Sebut dua ayatnya 
 ## Rantai idealita di naskahmu, empat langkah
 
 > [!LANGKAH]
-> 1. **Dakwah berarti mengajak.** Kata dakwah berasal dari bahasa Arab *da'a, yad'u, da'watan*: menyeru, memanggil, mengajak. Moh. Ali Aziz mendefinisikannya sebagai kegiatan peningkatan iman menurut syariat Islam. Keberhasilannya banyak ditentukan oleh cara *da'i* menyampaikan pesan. {k} ((ck. 1 Munawwir, ck. 2 Aziz))
-> 2. **Al-Qur'an memberi tiga cara.** *Bil-hikmah* (dengan hikmah), *al-mau'izhah al-hasanah* (nasihat yang baik), *al-mujadalah* (berdebat dengan cara yang lebih baik). Cara pertama menuntut ilmu yang sahih. Cara ketiga menuntut kemampuan berargumentasi secara logis dan santun. {ok} ((ck. 4 Nasution & Musyarrofah hlm. 133)) {k} ((ck. 5 Aziz hlm. 38))
+> 1. **Dakwah berarti mengajak.** Kata dakwah berasal dari bahasa Arab *da'a, yad'u, da'watan*: menyeru, memanggil, mengajak. Moh. Ali Aziz mendefinisikannya sebagai kegiatan peningkatan iman menurut syariat Islam. Keberhasilannya banyak ditentukan oleh cara *da'i* menyampaikan pesan. {k} ((ck. 1 Munawwir)) {ok} ((ck. 2 Aziz h. 19))
+> 2. **Al-Qur'an memberi tiga cara.** *Bil-hikmah* (dengan hikmah), *al-mau'izhah al-hasanah* (nasihat yang baik), *al-mujadalah* (berdebat dengan cara yang lebih baik). Cara pertama menuntut dalil dan pengetahuan yang benar. Cara ketiga menuntut argumen yang kuat serta disampaikan secara santun. {ok} ((ck. 4 Nasution & Musyarrofah h. 133; ck. 5 Aziz h. 390, 392–393, 397))
 > 3. **Pandai bicara harus disertai jujur.** *Qaulan sadida* berarti perkataan yang benar dan lurus. Pendakwah tidak dibenarkan memanipulasi fakta demi meraih simpati. {ok} ((ck. 6 Qur'an Kemenag))
-> 4. **Benar saja belum cukup, harus sampai.** *Qaulan baligha* berarti perkataan yang tepat sasaran dan mudah dicerna akal *mad'u*. {k} ((ck. 7 Arbi))
+> 4. **Benar saja belum cukup, harus sampai.** *Qaulan baligha* berarti perkataan yang fasih, jelas maknanya, dan tepat mengenai sasaran. {ok} ((ck. 7 Ilaihi h. 172–173, 187–188))
 
 ### QS. An-Nahl [16]: 125
 
@@ -67,22 +67,22 @@ Dasar: A, paragraf 1–4; ck. 3, 4, 6 {ok}.
 
 Karena ayat itu pedoman cara berdakwah, dan salah satu caranya adalah *al-mujadalah*, berdebat dengan cara yang lebih baik. Cara itu menuntut kemampuan berargumentasi, dan argumentasi adalah pokok penelitian saya.
 
-Dasar: ck. 4 Nasution & Musyarrofah hlm. 133 {ok}; ck. 5 Aziz {k}.
+Dasar: ck. 4 Nasution & Musyarrofah h. 133 {ok}; ck. 5 Aziz h. 390, 392–393, 397 {ok}.
 
 ### T: Apa hubungan *qaulan sadida* dengan model Toulmin?
 
 *Qaulan sadida* menuntut perkataan yang benar dan tidak memanipulasi fakta. Dalam model Toulmin, hal itu bisa diamati lewat modalitas dan sanggahan: apakah penutur menyatakan klaimnya sepasti buktinya, dan apakah ia menyebut pengecualiannya. Naskah saya menyebut ketepatan argumen sejalan dengan *qaulan sadida* dan *qaulan baligha*.
 
-Dasar: H.1.b; ck. 46 Arbi {k}. Penghubungan ke modalitas dan sanggahan adalah {l}.
+Dasar: H.1.b; ck. 46 Ilaihi h. 172–173, 187–188 {ok}. Penghubungan ke modalitas dan sanggahan adalah {l}.
 
 ### T: Tafsir ayatnya kamu ambil dari mana?
 
-Redaksi ayat dan terjemahannya dari Qur'an Kemenag. Rincian tiga cara berdakwah saya ambil dari artikel Nasution dan Musyarrofah serta buku Aziz. Saya belum merujuk kitab tafsir secara langsung. Kalau diminta, saya akan menambahkannya.
+Redaksi ayat dan terjemahannya dari Qur'an Kemenag. Rincian tiga cara berdakwah saya ambil dari artikel Nasution dan Musyarrofah serta buku Aziz (yang di dalamnya mengutip ulama tafsir seperti al-Zuhaili, al-Thabathaba'i, Hamka, dan Quraish Shihab).
 
-Dasar: ck. 3–6. Pengakuan soal kitab tafsir adalah {l}; kelemahan ini dicatat audit di foldermu.
+Dasar: ck. 3–6 {ok}.
 
 ### T: *Qaulan baligha* ada di ayat mana?
 
-QS. An-Nisa' ayat 63. Di naskah saya ayatnya tidak dicantumkan. Yang saya rujuk adalah penjelasan Arbi tentang prinsipnya.
+QS. An-Nisa' ayat 63. Di naskah saya ayatnya tidak dicantumkan langsung, tetapi ayat tersebut dimuat pada halaman buku Wahyu Ilaihi yang saya rujuk untuk menjelaskan prinsip *qaulan baligha*.
 
-Dasar: ck. 7 Arbi {k}. {l} Cek ayatnya sekali lagi di Qur'an Kemenag sebelum kamu mengucapkannya.
+Dasar: ck. 7 Ilaihi h. 172–173 {ok}.

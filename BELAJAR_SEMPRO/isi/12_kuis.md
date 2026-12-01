@@ -283,5 +283,9 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Pappas (2024) | Model Toulmin dipakai di kelas public speaking untuk melatih pidato argumentatif. |
 | Sharma (2023) | Pidato yang direkam dan diunggah ke YouTube disebut digital oratory. Baru abstrak yang terbaca. |
 | Guilfoyle dkk. (2023) | Siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya. Dasar dugaan warrant. |
-| Abdussamad (2021) | Peneliti sebagai instrumen hlm. 141; Miles dan Huberman hlm. 176; ketekunan pengamatan hlm. 189. |
-| Susanto dkk. (2023) | Triangulasi sumber dan teori, hlm. 56–57. |
+| Aziz (2016) | Ilmu Dakwah. Definisi dakwah h. 19; seruan/ajakan h. 6, 17–18; metode QS. An-Nahl 125 h. 390, 392–393, 397. |
+| Ilaihi (2010) | Komunikasi Dakwah. Enam unsur dakwah h. 19–21; qaulan baligha h. 172–173; qaulan sadida h. 187–188. |
+| Creswell & Creswell (2023) | Research Design ed. ke-6. The Constructivist Worldview h. 9–10 (paradigma konstruktivisme, catatan kaki 55). |
+| Sugiyono (2022) | Metode Penelitian Kualitatif. Observasi pasif/nonpartisipan h. 106–107 dan studi dokumen h. 124 (catatan kaki 56). |
+| Abdussamad (2021) | Peneliti sebagai instrumen h. 141; Miles dan Huberman h. 176; ketekunan pengamatan h. 189 (catatan kaki 57–59). |
+| Susanto dkk. (2023) | Triangulasi sumber dan teori, h. 56–57 (catatan kaki 60). |

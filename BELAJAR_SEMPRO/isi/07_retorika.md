@@ -26,7 +26,7 @@ tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut ena
 | Dori Wuwur Hendrikus | Retorika sebagai seni berbicara. *Monologika* adalah cabang yang membahas pidato tunggal di hadapan khalayak. | {k} ((ck. 43)) |
 | Wahidin Saputra (2025) | Ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Argumen di ceramah itu ditata dengan struktur yang logis dan persuasif. | {ok} ((ck. 44, hlm. 126)) |
 | Shannon Pappas (2024) | Model Toulmin dipakai di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif. | {ok} ((ck. 45)) |
-| Armawati Arbi | Prinsip *qaulan sadida* dan *qaulan baligha* dalam komunikasi Islam. | {k} ((ck. 46)) |
+| Wahyu Ilaihi (2010) | Prinsip *qaulan sadida* dan *qaulan baligha* dalam komunikasi dakwah. | {ok} ((ck. 46, h. 172–173, 187–188)) |
 | Hendrikus | *Pronuntiatio*: teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh. | {k} ((ck. 47)) |
 | Daneshwar Sharma (2023) | Pidato yang direkam dan diunggah ke *YouTube* disebut *digital oratory*. | {ok} ((ck. 48, baru abstraknya)) |
 
@@ -46,16 +46,16 @@ tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut ena
 
 ### a. Dakwah dan pesan dakwah
 
-Dakwah dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Wahyu Ilaihi menyebut enam unsur dakwah. {k} ((ck. 49 Aziz, ck. 50 Ilaihi))
+Dakwah dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Wahyu Ilaihi merinci enam unsur dakwah. {ok} ((ck. 49 Aziz h. 6, 17–18; ck. 50 Ilaihi h. 19–21))
 
-| Unsur | Artinya | Di penelitianmu |
+| Unsur di buku Ilaihi | Padanan istilah ilmu dakwah | Di penelitianmu |
 | --- | --- | --- |
 | *Da'i* | Penyampai dakwah | Prof. Agustino Zulys. Konteks. |
 | *Mad'u* | Penerima dakwah | Penonton. Konteks. |
-| ***Maddah*** | **Pesan atau materi dakwah** | **Inilah yang dibedah susunan argumennya.** |
-| *Wasilah* | Media dakwah | *YouTube Shorts*. Konteks. |
-| *Thariqah* | Metode dakwah | Konteks. |
-| *Atsar* | Efek dakwah | Tidak diteliti. |
+| **Materi atau pesan dakwah** | ***Maddah*** | **Inilah yang dibedah susunan argumennya.** |
+| Media dakwah | *Wasilah* | *YouTube Shorts*. Konteks. |
+| Efek dakwah | *Atsar* | Tidak diteliti. |
+| Metode dakwah | *Thariqah* | Konteks. |
 
 ### b. Integrasi sains dan Islam dalam pesan dakwah
 
@@ -99,9 +99,9 @@ Dasar: Pedoman hlm. 32 {ok}; H.1 dan H.2.
 
 ### T: Sebutkan unsur dakwah, dan mana yang kamu teliti.
 
-Enam menurut Wahyu Ilaihi: *da'i*, *mad'u*, *maddah*, *wasilah*, *thariqah*, dan *atsar*. Saya meneliti *maddah*, yaitu pesannya. Unsur lain hanya saya bahas sebagai konteks.
+Enam menurut Wahyu Ilaihi: *da'i*, *mad'u*, materi atau pesan dakwah, media dakwah, efek dakwah, dan metode dakwah. Saya meneliti materi atau pesan dakwahnya (dalam literatur dakwah juga lazim disebut *maddah*). Unsur lain hanya saya bahas sebagai konteks.
 
-Dasar: H.2.a; ck. 50 Ilaihi {k}.
+Dasar: H.2.a; ck. 50 Ilaihi h. 19–21 {ok}.
 
 ### T: Apa maksud integrasi sains dan Islam di proposalmu?
 

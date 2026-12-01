@@ -5,8 +5,8 @@ jenis: pembuka
 subjudul: Bahan belajar Dito untuk menguasai proposalnya sendiri
 judul: Ruang Belajar Sempro
 pengantar: Semua bagian proposalmu, dijelaskan dua kali: sekali dengan bahasa akademik, sekali dengan bahasa sehari-hari. Di tiap bagian ada pertanyaan yang mungkin diajukan dosen beserta kerangka jawabannya dan dasar rujukannya.
-versi: Mengikuti naskah 04 versi 14 November 2026, 23.54 WIB | 60 catatan kaki | 47 pustaka | 5 tabel
-penutup: Ruang Belajar Sempro disusun 14 November 2026 dari naskah `04_NASKAH_PROPOSAL_BARU.md` dan disesuaikan terakhir dengan versi 14 November 2026, 23.54 WIB (kalimat *logos* di Latar Belakang dan arti penyampaian lisan). Halaman ini bukan bagian naskah dan tidak mengubah naskah. Isinya ada di folder `isi` berupa berkas teks biasa, jadi bisa diubah oleh AI mana pun atau olehmu sendiri. Bila naskah direvisi, halaman ini perlu disesuaikan. Caranya ada di berkas `00_BACA_DULU_CARA_PAKAI_DAN_UPDATE.md` dalam folder `BELAJAR_SEMPRO`. Centang dan catatanmu tersimpan di peramban perangkat ini saja.
+versi: Mengikuti naskah 04 versi 1 Desember 2026 | 61 catatan kaki | 47 pustaka | 5 tabel
+penutup: Ruang Belajar Sempro disusun 14 November 2026 dari naskah `04_NASKAH_PROPOSAL_BARU.md` dan disesuaikan terakhir dengan versi 1 Desember 2026 (log 40: verifikasi buku Aziz, Ilaihi, Creswell & Creswell 2023, serta Sugiyono 2022; sisa 8 penanda). Halaman ini bukan bagian naskah dan tidak mengubah naskah. Isinya ada di folder `isi` berupa berkas teks biasa, jadi bisa diubah oleh AI mana pun atau olehmu sendiri. Bila naskah direvisi, halaman ini perlu disesuaikan. Caranya ada di berkas `00_BACA_DULU_CARA_PAKAI_DAN_UPDATE.md` dalam folder `BELAJAR_SEMPRO`. Centang dan catatanmu tersimpan di peramban perangkat ini saja.
 bahan: seluruh naskah 04; berkas 05 (ontologi, epistemologi, aksiologi); assets/panduan_7poin_*.jpg
 tugas: Tanpa melihat, ceritakan proposalmu dalam empat kalimat: masalahnya, yang diteliti, caranya, gunanya.
 ---
