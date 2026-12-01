@@ -28,7 +28,7 @@ Al-Qur'an memberi pedoman tentang cara berdakwah tersebut dalam Surah An-Nahl ay
 
 > *Artinya: “Serulah (manusia) ke jalan Tuhanmu dengan hikmah dan pengajaran yang baik serta debatlah mereka dengan cara yang lebih baik. Sesungguhnya Tuhanmu Dialah yang paling tahu siapa yang tersesat dari jalan-Nya dan Dia (pula) yang paling tahu siapa yang mendapat petunjuk.”* (QS. An-Nahl [16]: 125).[^3]
 
-Nasution dan Musyarrofah merinci tiga cara berdakwah dalam ayat tersebut, yaitu *bil-hikmah*, *al-mau'izhah al-hasanah*, dan *al-mujadalah*.[^4] Cara pertama menuntut ilmu yang sahih, sedangkan cara ketiga menuntut kemampuan berargumentasi secara logis dan santun.[^5] Oleh karena itu, seorang *da'i* perlu menguasai retorika dan *public speaking*, bukan hanya materi agama.
+Nasution dan Musyarrofah merinci tiga cara berdakwah dalam ayat tersebut, yaitu *bil-hikmah*, *al-mau'izhah al-hasanah*, dan *al-mujadalah*.[^4] Cara pertama menuntut dalil dan pengetahuan yang benar, sedangkan cara ketiga menuntut argumen yang kuat serta disampaikan secara santun.[^5] Oleh karena itu, seorang *da'i* perlu menguasai retorika dan *public speaking*, bukan hanya materi agama.
 
 Kepandaian berbicara itu harus disertai kejujuran. Al-Qur'an menetapkan prinsip *qaulan sadida* dalam Surah Al-Ahzab ayat 70:
 
@@ -36,7 +36,7 @@ Kepandaian berbicara itu harus disertai kejujuran. Al-Qur'an menetapkan prinsip 
 
 > *Artinya: “Wahai orang-orang yang beriman, bertakwalah kamu kepada Allah dan ucapkanlah perkataan yang benar.”* (QS. Al-Ahzab [33]: 70).[^6]
 
-Ayat ini menegaskan bahwa pesan dakwah harus disampaikan secara benar dan lurus. Seorang pendakwah tidak dibenarkan memanipulasi fakta demi meraih simpati pendengarnya. Dalam kajian komunikasi Islam, prinsip ini berdampingan dengan *qaulan baligha*, yaitu perkataan yang tepat sasaran dan mudah dicerna akal *mad'u*.[^7]
+Ayat ini menegaskan bahwa pesan dakwah harus disampaikan secara benar dan lurus. Seorang pendakwah tidak dibenarkan memanipulasi fakta demi meraih simpati pendengarnya. Dalam kajian komunikasi dakwah, prinsip ini berdampingan dengan *qaulan baligha*, yaitu perkataan yang fasih, jelas maknanya, dan tepat mengenai sasaran.[^7]
 
 Perkembangan teknologi informasi ikut mengubah mimbar dakwah. Pengajian tidak lagi terbatas di masjid atau majelis taklim, sebab pendakwah kini juga hadir di media sosial. Salah satu platform yang paling banyak digunakan masyarakat Indonesia adalah *YouTube*. Laporan *Digital 2026* mencatat jangkauan iklan *YouTube* di Indonesia mencapai 151 juta pengguna, setara 65,5 persen pengguna internet.[^8]
 
@@ -221,7 +221,7 @@ Adapun penyampaian ditelaah dengan konsep *pronuntiatio*, yaitu teknik penyampai
 ### 2. Kajian Konseptual
 
 #### a. Dakwah dan Pesan Dakwah
-Dakwah dalam penelitian ini dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam.[^49] Wahyu Ilaihi menyebut enam unsur dakwah, yaitu *da'i*, *mad'u*, *maddah*, *wasilah*, *thariqah*, dan *atsar*.[^50] Penelitian ini berpusat pada *maddah* atau pesan dakwah. Pesan itulah yang dibedah susunan argumennya, sedangkan unsur lain hanya dibahas sebagai konteks.
+Dakwah dalam penelitian ini dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam.[^49] Wahyu Ilaihi merinci enam unsur dakwah, yaitu *da'i*, *mad'u*, materi atau pesan dakwah, media dakwah, efek dakwah, dan metode dakwah.[^50] Penelitian ini berpusat pada materi atau pesan dakwah. Pesan itulah yang dibedah susunan argumennya, sedangkan unsur lain hanya dibahas sebagai konteks.
 
 #### b. Integrasi Sains dan Islam dalam Pesan Dakwah
 Dakwah bertema sains berangkat dari keyakinan bahwa wahyu dan alam tidak bertentangan. Namun, Bigliardi mengkritik wacana “keajaiban ilmiah Al-Qur'an” yang kerap bergeser menjadi *pseudoscience*.[^51] Khoiri dan Sulthoni menambahkan bahwa pengaitan ayat dengan temuan sains tetap berpeluang keliru bila ayatnya tidak memberi isyarat yang tegas.[^52] Karena itu, pesan dakwah bertema sains perlu jujur tentang batas bukti yang dimilikinya.
@@ -277,10 +277,10 @@ Penelitian dilakukan secara daring pada kanal *YouTube* tersebut. Pengumpulan da
 Data primer penelitian ini adalah rekaman dan transkrip lima video pada Tabel 1.1. Data sekunder meliputi buku *The Uses of Argument*, literatur retorika dan dakwah, artikel jurnal, serta rekaman *podcast* yang memuat keterangan Profesor Agustino Zulys tentang kontennya.
 
 ### 5. Teknik Pengumpulan Data
-Data dikumpulkan dengan dua teknik. Pertama, observasi nonpartisipan, yaitu menonton kelima video berulang kali sambil mencatat tuturan, suara, jeda, mimik, dan gerak tubuh penutur. Kedua, dokumentasi, yaitu mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan.
+Data dikumpulkan dengan dua teknik. Pertama, observasi nonpartisipan, yaitu menonton kelima video berulang kali sambil mencatat tuturan, suara, jeda, mimik, dan gerak tubuh penutur. Kedua, dokumentasi, yaitu mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan.[^56]
 
 ### 6. Instrumen Penelitian
-Instrumen utama penelitian kualitatif adalah peneliti sendiri.[^56] Sebagai alat bantu, peneliti memakai lembar pengodean. Lembar ini adalah tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Indikator setiap kode disajikan pada Tabel 1.3.
+Instrumen utama penelitian kualitatif adalah peneliti sendiri.[^57] Sebagai alat bantu, peneliti memakai lembar pengodean. Lembar ini adalah tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Indikator setiap kode disajikan pada Tabel 1.3.
 
 **Tabel 1.3 Lembar Pengodean Struktur Argumentasi Model Toulmin**
 
@@ -325,15 +325,15 @@ Sebagai uji coba, lembar ini diterapkan pada tiga argumen berantai dalam video V
 Angka pada kode menunjukkan urutan argumen. Argumen pertama adalah bantahan penutur terhadap alasan populer, sehingga dikode sebagai argumen tersendiri. Klaimnya (C1) menjadi data bagi argumen kedua (D2), dan klaim argumen kedua (C2) menjadi data bagi argumen ketiga (D3). Elemen *backing* dan *rebuttal* tidak ditemukan pada argumen pertama dan kedua, sedangkan pada argumen ketiga hanya *rebuttal* yang tidak ditemukan. Tabel ini hanya memuat kalimat inti ketiga argumen. Kalimat lain, seperti pembuka, perkenalan, dan sisipan tentang DNA, tidak ditampilkan. Susunan argumen yang utuh pada kelima video baru dipetakan pada tahap analisis. Kode penyampaian diisi dari pengamatan rekaman sehingga tidak dicontohkan di sini.
 
 ### 7. Teknik Analisis Data
-Data dianalisis dengan model interaktif Miles dan Huberman yang terdiri atas tiga langkah.[^57] Pada tahap reduksi, peneliti memilah kalimat transkrip ke dalam lembar pengodean. Pada tahap penyajian, hasil pengodean disusun menjadi tabel dan skema argumen tiap video. Pada tahap penarikan kesimpulan, peneliti merumuskan pola argumen dan fungsi penyampaiannya.
+Data dianalisis dengan model interaktif Miles dan Huberman yang terdiri atas tiga langkah.[^58] Pada tahap reduksi, peneliti memilah kalimat transkrip ke dalam lembar pengodean. Pada tahap penyajian, hasil pengodean disusun menjadi tabel dan skema argumen tiap video. Pada tahap penarikan kesimpulan, peneliti merumuskan pola argumen dan fungsi penyampaiannya.
 
 ### 8. Teknik Pemeriksaan Keabsahan Data
-Keabsahan data diperiksa dengan empat cara. Pertama, meningkatkan ketekunan pengamatan, yaitu mencocokkan transkrip dengan rekaman asli secara berulang.[^58] Kedua, triangulasi sumber, yaitu membandingkan isi video dengan keterangan Profesor Agustino Zulys dalam rekaman *podcast*. Ketiga, triangulasi teori, yaitu membandingkan rumusan temuan dengan perspektif teori lain yang relevan. Hasil pengodean model Toulmin dibandingkan dengan pembacaan retorika atas bagian video yang sama.[^59]
+Keabsahan data diperiksa dengan empat cara. Pertama, meningkatkan ketekunan pengamatan, yaitu mencocokkan transkrip dengan rekaman asli secara berulang.[^59] Kedua, triangulasi sumber, yaitu membandingkan isi video dengan keterangan Profesor Agustino Zulys dalam rekaman *podcast*. Ketiga, triangulasi teori, yaitu membandingkan rumusan temuan dengan perspektif teori lain yang relevan. Hasil pengodean model Toulmin dibandingkan dengan pembacaan retorika atas bagian video yang sama.[^60]
 
 Keempat, pengodean ulang. Peneliti mengode ulang seluruh transkrip setelah jeda dua minggu tanpa melihat hasil pertama, lalu membandingkan keduanya. Kode yang berbeda diperiksa kembali dan didiskusikan dengan dosen pembimbing. Pemeriksaan ini hanya menyangkut ketepatan transkrip dan pengodean, bukan kebenaran isi sains atau tafsirnya.
 
 ### 9. Sistematika Penulisan
-Skripsi ini akan disusun dalam enam bab.[^60] Bab I berisi pendahuluan, Bab II kajian pustaka, dan Bab III gambaran umum subjek serta objek penelitian. Bab IV memuat data dan temuan, Bab V pembahasan, dan Bab VI simpulan, implikasi, serta saran.
+Skripsi ini akan disusun dalam enam bab.[^61] Bab I berisi pendahuluan, Bab II kajian pustaka, dan Bab III gambaran umum subjek serta objek penelitian. Bab IV memuat data dan temuan, Bab V pembahasan, dan Bab VI simpulan, implikasi, serta saran.
 
 ### 10. Pedoman Penulisan
 Penulisan proposal ini mengacu pada *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah* FDIKOM UIN Syarif Hidayatullah Jakarta tahun 2024.
@@ -361,12 +361,12 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 2. Afifah, Hilyah. “Penerapan Retorika Aristoteles Ustadz Hanan Attaki dalam Youtube Shift Media Episode Ramadhan 1442 Hijriyah Bareng UHA.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2022. `https://repository.uinjkt.ac.id/dspace/handle/123456789/61729`.
 3. Aida, Nur, dan Devi Jezika Putri. “Teknik Argumentasi Dakwah Ustaz Sony Abi Kim dalam Video Podcast di YouTube.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 2 (2024): 437–456. `https://doi.org/10.55372/bilhikmahjkpi.v2i2.46`.
 4. Al-Farobi, Kotangenia. “Assessing Toulmin-Based Argumentation of Logical Sentence Construction in Undergraduate EFL Theses Discussions.” Skripsi, Fakultas Ilmu Tarbiyah dan Keguruan UIN Syarif Hidayatullah Jakarta, 2026. `https://repository.uinjkt.ac.id/dspace/handle/123456789/93402`.
-5. Arbi, Armawati. *Psikologi Komunikasi dan Tabligh*. Jakarta: Amzah, 2012.
-6. Aristoteles. *Retorika: Seni Berbicara*. Yogyakarta: Basabasi, 2018.
-7. Arkan, Falich. “Retorika Dakwah Gus Iqdam tentang Resep Urip Ayem di Akun Youtube Santri NU Chanel.” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2024. `https://digilib.uin-suka.ac.id/id/eprint/70059`.
-8. Aziz, Moh. Ali. *Ilmu Dakwah*. Edisi Revisi. Jakarta: Kencana, 2019.
-9. Băiaș, Cosmin-Constantin. “Analysis and Evaluation of Toulmin's Model of Practical Argumentation.” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 17–26.
-10. Bigliardi, Stefano. “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism.” *Zygon: Journal of Religion and Science* 52, no. 1 (2017): 146–171. `https://doi.org/10.1111/zygo.12321`.
+5. Aristoteles. *Retorika: Seni Berbicara*. Yogyakarta: Basabasi, 2018.
+6. Arkan, Falich. “Retorika Dakwah Gus Iqdam tentang Resep Urip Ayem di Akun Youtube Santri NU Chanel.” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2024. `https://digilib.uin-suka.ac.id/id/eprint/70059`.
+7. Aziz, Moh. Ali. *Ilmu Dakwah*. Edisi Revisi. Jakarta: Kencana, 2016.
+8. Băiaș, Cosmin-Constantin. “Analysis and Evaluation of Toulmin's Model of Practical Argumentation.” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 17–26.
+9. Bigliardi, Stefano. “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism.” *Zygon: Journal of Religion and Science* 52, no. 1 (2017): 146–171. `https://doi.org/10.1111/zygo.12321`.
+10. Creswell, John W., dan J. David Creswell. *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches*. Sixth Edition. Thousand Oaks, CA: SAGE Publications, 2023.
 11. Demirel Ucan, Ayse, dan J. Bryan Henderson. “A Critical Religious Education Perspective on Argumentation in Science and Religious Education.” *Science & Education* (2026): 1–29. `https://doi.org/10.1007/s11191-026-00765-1`.
 12. Dwiputra, Fajar Varizta. “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024. `https://repository.uinjkt.ac.id/dspace/handle/123456789/83193`.
 13. Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta. *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah*. Jakarta: FDIKOM UIN Syarif Hidayatullah Jakarta, 2024.
@@ -377,22 +377,22 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 18. Hendrikus, Dori Wuwur. *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi*. Yogyakarta: Kanisius, 2009.
 19. Humas FMIPA UI. “Professor at FMIPA UI Highlights Challenges of Hydrogen Energy and the Role of Advanced Materials.” Departemen Kimia FMIPA UI, 11 April 2026. `https://chem.ui.ac.id/?p=6689`. Diakses 14 November 2026.
 20. Ilaihi, Wahyu. *Komunikasi Dakwah*. Bandung: Remaja Rosdakarya, 2010.
-21. Jumroni. *Metode-Metode Penelitian Komunikasi*. Jakarta: UIN Jakarta Press, 2006.
-22. Kementerian Agama Republik Indonesia. *Qur'an Kemenag*. Jakarta: Lajnah Pentashihan Mushaf Al-Qur'an. `https://quran.kemenag.go.id`. Diakses 13 November 2026.
-23. Kemp, Simon. *Digital 2026: Indonesia*. DataReportal, 2025. `https://datareportal.com/reports/digital-2026-indonesia`.
-24. Khoiri, Shohib, dan Akhmad Sulthoni. “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains.” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024): 26–43. `https://doi.org/10.58438/alkarima.v8i1.195`.
-25. Marhamah, Khofifa Nur. “Retorika Dakwah Tretan Muslim di Youtube (Analisis Konten Tretan Muslim di Akun Youtube Deddy Corbuzier).” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2023. `https://digilib.uin-suka.ac.id/id/eprint/60117`.
-26. Marwantika, Asna Istya, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda. “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z.” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739. `https://doi.org/10.55324/iss.v5i2.1053`.
-27. Munawwir, Ahmad Warson. *Kamus Al-Munawwir Arab-Indonesia Terlengkap*. Surabaya: Pustaka Progresif, 1997.
-28. Nasution, Mutia El Ilmi Putri, dan Umi Musyarrofah. “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 128–143. `https://doi.org/10.15408/interaksi.v1i2.23889`.
-29. Pappas, Shannon. “Birds Are Not Real: Exploring the Toulmin Model of Argumentation.” *Communication Teacher* 38, no. 2 (2024): 105–110. `https://doi.org/10.1080/17404622.2023.2300702`.
-30. Pramesti, Farah Gita. “Retorika Dakwah Gus Muhammad Faiz Syukron Ma'mun pada Akun Media Sosial TikTok @gusfaizsm.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88911`.
-31. Prayogi, Azidin, dan Hendra Bagus Yulianto. “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228. `https://doi.org/10.55372/bilhikmahjkpi.v2i1.30`.
-32. Ramadhan, Muhammad Rayhan. “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88990`.
-33. Rosfiani, Okta, dkk. “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok.” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185. `https://doi.org/10.51878/educational.v6i1.8861`.
-34. Saputra, Wahidin. “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 115–129. `https://journal.uinjkt.ac.id/interaksi/article/view/49090`.
-35. Schuetz, Janice. “Argumentation Theories.” Dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, diterjemahkan oleh Tri Wibowo BS. [Kota terbit PERLU VERIFIKASI]: Kencana, 2016.
-36. Sharma, Daneshwar. “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube.” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166. `https://doi.org/10.1177/23294906221133066`.
+21. Kementerian Agama Republik Indonesia. *Qur'an Kemenag*. Jakarta: Lajnah Pentashihan Mushaf Al-Qur'an. `https://quran.kemenag.go.id`. Diakses 13 November 2026.
+22. Kemp, Simon. *Digital 2026: Indonesia*. DataReportal, 2025. `https://datareportal.com/reports/digital-2026-indonesia`.
+23. Khoiri, Shohib, dan Akhmad Sulthoni. “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains.” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024): 26–43. `https://doi.org/10.58438/alkarima.v8i1.195`.
+24. Marhamah, Khofifa Nur. “Retorika Dakwah Tretan Muslim di Youtube (Analisis Konten Tretan Muslim di Akun Youtube Deddy Corbuzier).” Skripsi, Fakultas Dakwah dan Komunikasi UIN Sunan Kalijaga Yogyakarta, 2023. `https://digilib.uin-suka.ac.id/id/eprint/60117`.
+25. Marwantika, Asna Istya, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda. “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z.” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739. `https://doi.org/10.55324/iss.v5i2.1053`.
+26. Munawwir, Ahmad Warson. *Kamus Al-Munawwir Arab-Indonesia Terlengkap*. Surabaya: Pustaka Progresif, 1997.
+27. Nasution, Mutia El Ilmi Putri, dan Umi Musyarrofah. “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 128–143. `https://doi.org/10.15408/interaksi.v1i2.23889`.
+28. Pappas, Shannon. “Birds Are Not Real: Exploring the Toulmin Model of Argumentation.” *Communication Teacher* 38, no. 2 (2024): 105–110. `https://doi.org/10.1080/17404622.2023.2300702`.
+29. Pramesti, Farah Gita. “Retorika Dakwah Gus Muhammad Faiz Syukron Ma'mun pada Akun Media Sosial TikTok @gusfaizsm.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88911`.
+30. Prayogi, Azidin, dan Hendra Bagus Yulianto. “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’.” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228. `https://doi.org/10.55372/bilhikmahjkpi.v2i1.30`.
+31. Ramadhan, Muhammad Rayhan. “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88990`.
+32. Rosfiani, Okta, dkk. “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok.” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185. `https://doi.org/10.51878/educational.v6i1.8861`.
+33. Saputra, Wahidin. “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 115–129. `https://journal.uinjkt.ac.id/interaksi/article/view/49090`.
+34. Schuetz, Janice. “Argumentation Theories.” Dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, diterjemahkan oleh Tri Wibowo BS. [Kota terbit PERLU VERIFIKASI]: Kencana, 2016.
+35. Sharma, Daneshwar. “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube.” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166. `https://doi.org/10.1177/23294906221133066`.
+36. Sugiyono. *Metode Penelitian Kualitatif*. Bandung: Alfabeta, 2022.
 37. Susanto, Dedi, Risnita, dan M. Syahran Jailani. “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah.” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 53–61. `https://doi.org/10.61104/jq.v1i1.60`.
 38. Syamaun, Syukri. “Analisis Struktur Argumentasi Pesan Komunikasi Dakwah dalam Khotbah Jumat di Kota Banda Aceh.” *Ittishal: Jurnal Komunikasi dan Media* 2, no. 2 (2025): 150–160. `https://ittishal.org/index.php/jkm/article/view/103`.
 39. Tamila, Latifah. “Retorika Dakwah Ning Sheila Hasina dalam Konten Suara Muslimah di Kanal YouTube NU Online.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2023. `https://repository.uinjkt.ac.id/dspace/handle/123456789/75104`.
@@ -410,12 +410,12 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 ### Catatan Kaki (*Footnotes*)
 
 [^1]: Ahmad Warson Munawwir, *Kamus Al-Munawwir Arab-Indonesia Terlengkap* (Surabaya: Pustaka Progresif, 1997), h. 406. [PERLU VERIFIKASI: halaman diambil dari skripsi lain, belum dicek di kamusnya]
-[^2]: Moh. Ali Aziz, *Ilmu Dakwah*, Edisi Revisi (Jakarta: Kencana, 2019), h. 5. [PERLU VERIFIKASI: buka bukunya]
+[^2]: Moh. Ali Aziz, *Ilmu Dakwah*, Edisi Revisi (Jakarta: Kencana, 2016), h. 19.
 [^3]: Kementerian Agama Republik Indonesia, *Qur'an Kemenag*, QS. An-Nahl [16]: 125, `https://quran.kemenag.go.id`, diakses 13 November 2026.
 [^4]: Mutia El Ilmi Putri Nasution dan Umi Musyarrofah, “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 133.
-[^5]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 38. [PERLU VERIFIKASI: buka bukunya]
+[^5]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 390, 392–393, 397.
 [^6]: Kementerian Agama Republik Indonesia, *Qur'an Kemenag*, QS. Al-Ahzab [33]: 70.
-[^7]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh* (Jakarta: Amzah, 2012), h. [PERLU VERIFIKASI: buka buku fisiknya; PDF di repositori hanya lima halaman pindaian].
+[^7]: Wahyu Ilaihi, *Komunikasi Dakwah* (Bandung: Remaja Rosdakarya, 2010), h. 172–173, 187–188.
 [^8]: Simon Kemp, *Digital 2026: Indonesia* (DataReportal, 2025), `https://datareportal.com/reports/digital-2026-indonesia`.
 [^9]: Asna Istya Marwantika, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda, “Short-Form Videos Da'wah: Innovative Strategies to Foster Religious Moderation among Generation Z,” *Interdisciplinary Social Studies* 5, no. 2 (2026): 721–739, abstrak.
 [^10]: Okta Rosfiani dkk., “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok,” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185.
@@ -454,18 +454,19 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^43]: Dori Wuwur Hendrikus, *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi* (Yogyakarta: Kanisius, 2009), h. 14–16. [PERLU VERIFIKASI: buka bukunya]
 [^44]: Wahidin Saputra, “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 126.
 [^45]: Shannon Pappas, “Birds Are Not Real: Exploring the Toulmin Model of Argumentation,” *Communication Teacher* 38, no. 2 (2024): 105–110.
-[^46]: Armawati Arbi, *Psikologi Komunikasi dan Tabligh*, h. [PERLU VERIFIKASI].
+[^46]: Wahyu Ilaihi, *Komunikasi Dakwah*, h. 172–173, 187–188.
 [^47]: Dori Wuwur Hendrikus, *Retorika*, h. 61–65. [PERLU VERIFIKASI: buka bukunya]
 [^48]: Daneshwar Sharma, “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube,” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166, abstrak.
-[^49]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 5. [PERLU VERIFIKASI: buka bukunya]
-[^50]: Wahyu Ilaihi, *Komunikasi Dakwah* (Bandung: Remaja Rosdakarya, 2010), h. 19–20. [PERLU VERIFIKASI: buka bukunya]
+[^49]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 6, 17–18.
+[^50]: Wahyu Ilaihi, *Komunikasi Dakwah*, h. 19–21.
 [^51]: Stefano Bigliardi, “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism,” h. 146–171.
 [^52]: Shohib Khoiri dan Akhmad Sulthoni, “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains,” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024), abstrak.
 [^53]: Asna Istya Marwantika, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda, “Short-Form Videos Da'wah,” abstrak.
 [^54]: Kotangenia Al-Farobi, “Assessing Toulmin-Based Argumentation,” abstrak; Liam Guilfoyle, Judith Hillier, dan Nigel Fancourt, “Students' Argumentation in the Contexts of Science, Religious Education, and Interdisciplinary Science-Religious Education Scenarios,” *Research in Science & Technological Education* 41, no. 2 (2023): 759–776, abstrak.
-[^55]: Jumroni, *Metode-Metode Penelitian Komunikasi* (Jakarta: UIN Jakarta Press, 2006), h. 28. [PERLU VERIFIKASI: buka bukunya]
-[^56]: Zuchri Abdussamad, *Metode Penelitian Kualitatif* (Makassar: Syakir Media Press, 2021), h. 141.
-[^57]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 176.
-[^58]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 189.
-[^59]: Dedi Susanto, Risnita, dan M. Syahran Jailani, “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah,” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 56–57.
-[^60]: Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah* (Jakarta: FDIKOM UIN Syarif Hidayatullah Jakarta, 2024), h. 28.
+[^55]: John W. Creswell dan J. David Creswell, *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches*, ed. ke-6 (Thousand Oaks, CA: SAGE Publications, 2023), h. 9–10.
+[^56]: Sugiyono, *Metode Penelitian Kualitatif* (Bandung: Alfabeta, 2022), h. 106–107, 124.
+[^57]: Zuchri Abdussamad, *Metode Penelitian Kualitatif* (Makassar: Syakir Media Press, 2021), h. 141.
+[^58]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 176.
+[^59]: Zuchri Abdussamad, *Metode Penelitian Kualitatif*, h. 189.
+[^60]: Dedi Susanto, Risnita, dan M. Syahran Jailani, “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah,” *QOSIM: Jurnal Pendidikan, Sosial & Humaniora* 1, no. 1 (2023): 56–57.
+[^61]: Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, *Buku Pedoman Penulisan Skripsi dan Artikel Ilmiah* (Jakarta: FDIKOM UIN Syarif Hidayatullah Jakarta, 2024), h. 28.

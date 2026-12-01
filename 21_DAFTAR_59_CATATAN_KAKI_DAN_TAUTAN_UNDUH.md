@@ -1,25 +1,25 @@
-# 21 — Daftar 60 Catatan Kaki: Status dan Tautan Unduh (diperbarui 14 November 2026, 23.54 WIB)
+# 21 — Daftar 61 Catatan Kaki: Status dan Tautan Unduh (diperbarui 1 Desember 2026, 14.40 WIB)
 
 Versi PDF untuk ditandai sendiri: `21_DAFTAR_59_CATATAN_KAKI_DAN_TAUTAN_UNDUH.pdf`. Sejak 14 November 21.18 PDF itu dibangun dari berkas ini dengan `python tools/buat_pdf_daftar_21.py`, jadi isinya sama. Di PDF, Bagian B (yang perlu Dito verifikasi) ditaruh paling depan.
 
-Hitungan: **46 beres, 14 belum**. Penanda `[PERLU VERIFIKASI]` di naskah ada 15: 14 catatan kaki itu ditambah satu di pustaka no. 35 (Schuetz). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 14 November 23.54: 60 catatan kaki, 47 pustaka, 15 penanda.
+Hitungan: **54 beres, 7 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tinggal **8**: 7 catatan kaki itu (`1, 36, 37, 39, 42, 43, 47`) ditambah satu di pustaka no. 34 (Schuetz). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 1 Desember 2026 (log `40`): 61 catatan kaki, 47 pustaka, 8 penanda.
 
-**Nomor bergeser sejak 14 November 23.54 (log `38`).** Ada satu catatan kaki baru bernomor 19, jadi nomor lama 19–59 kini menjadi 20–60. Nomor 1–18 tetap. Nomor di log lama (`17`–`37`) masih memakai penomoran lama. Nama berkas ini tetap memakai angka 59 supaya tautan di berkas lain tidak putus. Singkatan halaman mengikuti naskah, yaitu "h.".
+**Nomor bergeser dua kali:** pertama pada 14 November 23.54 (log `38`, tambah ck. 19 sehingga 19–59 menjadi 20–60), kedua pada 1 Desember 2026 (log `40`, tambah ck. 56 Sugiyono 2022 di J.5 sehingga nomor lama 56–60 menjadi 57–61; nomor 1–55 tetap). Nama berkas ini tetap memakai angka 59 supaya tautan di berkas lain tidak putus. Singkatan halaman mengikuti naskah, yaitu "h.".
 
-- **Beres** = dicek ke sumbernya (sesi 17–18 atau 13 Nov).
+- **Beres** = dicek ke sumbernya (sesi 17–18, 13 Nov, 14 Nov, atau 1 Des).
 - **BELUM** = masih bertanda; butuh foto buku.
 
-## A. Catatan kaki 1–60
+## A. Catatan kaki 1–61
 
 | No | Sumber | Status | Tautan | Catatan |
 |---|---|---|---|---|
 | 1 | Munawwir, Kamus Al-Munawwir (1997), h. 406 | **BELUM** | – | Buku cetak: perlu foto entri da'a |
-| 2 | Aziz, Ilmu Dakwah (2019), h. 5 | **BELUM** | – | Buku cetak: perlu foto definisi dakwah |
+| 2 | Aziz, Ilmu Dakwah (2016), h. 19 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_130132.pdf |
 | 3 | Qur'an Kemenag, QS. An-Nahl 125 | Beres | https://quran.kemenag.go.id | – |
 | 4 | Nasution & Musyarrofah (2021), h. 133 | Beres | https://doi.org/10.15408/interaksi.v1i2.23889 | PDF dibaca 13 Nov |
-| 5 | Aziz, Ilmu Dakwah, h. 38 | **BELUM** | – | Buku cetak: perlu foto bil-hikmah dan mujadalah |
+| 5 | Aziz, Ilmu Dakwah, h. 390, 392–393, 397 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_130709.pdf |
 | 6 | Qur'an Kemenag, QS. Al-Ahzab 70 | Beres | https://quran.kemenag.go.id | – |
-| 7 | Arbi, Psikologi Komunikasi dan Tabligh (2012) | **BELUM** | – | Buku cetak: perlu foto qaulan sadida, qaulan baligha |
+| 7 | Ilaihi, Komunikasi Dakwah (2010), h. 172–173, 187–188 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_131243.pdf |
 | 8 | Kemp, Digital 2026: Indonesia | Beres | https://datareportal.com/reports/digital-2026-indonesia | Angka dibaca 13 Nov |
 | 9 | Marwantika dkk. (2026), abstrak | Beres | https://doi.org/10.55324/iss.v5i2.1053 | Abstrak dibaca 13 Nov |
 | 10 | Rosfiani dkk. (2026) | Beres | https://doi.org/10.51878/educational.v6i1.8861 | Abstrak dibaca 13 Nov |
@@ -58,38 +58,35 @@ Hitungan: **46 beres, 14 belum**. Penanda `[PERLU VERIFIKASI]` di naskah ada 15:
 | 43 | Hendrikus, Retorika (2009), h. 14–16 | **BELUM** | – | Buku cetak: perlu foto definisi retorika, monologika |
 | 44 | Saputra (2025), h. 126 | Beres | https://journal.uinjkt.ac.id/interaksi/article/view/49090 | PDF dibaca 13 Nov |
 | 45 | Pappas (2024) | Beres | https://doi.org/10.1080/17404622.2023.2300702 | Berbayar. PDF di referensi_fulltext/Pappas_2024_CommunicationTeacher.pdf |
-| 46 | Arbi, h. ? | **BELUM** | – | Buku cetak: perlu foto |
+| 46 | Ilaihi, Komunikasi Dakwah, h. 172–173, 187–188 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_131243.pdf |
 | 47 | Hendrikus, h. 61–65 | **BELUM** | – | Buku cetak: perlu foto teknik penyampaian |
 | 48 | Sharma (2023), abstrak | Beres | https://doi.org/10.1177/23294906221133066 | Berbayar; hanya abstrak yang terbaca |
-| 49 | Aziz, h. 5 | **BELUM** | – | Buku cetak: perlu foto |
-| 50 | Ilaihi, Komunikasi Dakwah (2010), h. 19–20 | **BELUM** | – | Buku cetak: perlu foto enam unsur dakwah |
+| 49 | Aziz, h. 6, 17–18 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/ (130301 & 130132) |
+| 50 | Ilaihi, Komunikasi Dakwah, h. 19–21 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_131243.pdf |
 | 51 | Bigliardi, h. 146–171 | Beres | https://doi.org/10.1111/zygo.12321 | – |
 | 52 | Khoiri & Sulthoni (2024), abstrak | Beres | https://doi.org/10.58438/alkarima.v8i1.195 | Abstrak dibaca 13 Nov |
 | 53 | Marwantika dkk., abstrak | Beres | https://doi.org/10.55324/iss.v5i2.1053 | – |
 | 54 | Al-Farobi, abstrak; Guilfoyle dkk. (2023), abstrak | Beres | https://repository.uinjkt.ac.id/dspace/handle/123456789/93402 · https://ora.ox.ac.uk/objects/uuid:f6d787da-117d-4ba9-9ffe-3d9c1c27078b | Guilfoyle gratis. PDF di referensi_fulltext/Guilfoyle_Hillier_Fancourt_2021_RSTE.pdf |
-| 55 | Jumroni (2006), h. 28 | **BELUM** | – | Buku cetak: perlu foto paradigma konstruktivisme |
-| 56 | Abdussamad (2021), h. 141 | Beres | https://doi.org/10.31219/osf.io/juwxn | Gratis. PDF di referensi_fulltext/Abdussamad_2021_Metode_Penelitian_Kualitatif_OSF.pdf |
-| 57 | Abdussamad, h. 176 | Beres | https://doi.org/10.31219/osf.io/juwxn | sama |
-| 58 | Abdussamad, h. 189 | Beres | https://doi.org/10.31219/osf.io/juwxn | sama |
-| 59 | Susanto, Risnita & Jailani (2023), h. 56–57 | Beres | https://doi.org/10.61104/jq.v1i1.60 | PDF di referensi_fulltext/Susanto_Risnita_Jailani_2023_QOSIM.pdf |
-| 60 | Pedoman FDIKOM 2024, h. 28 | Beres | – | Di folder: buku-pedoman-skripsi-1.md |
+| 55 | Creswell & Creswell, Research Design, ed. ke-6 (2023), h. 9–10 | Beres | – | PDF di referensi_fulltext/Creswell_Creswell_2023_Research_Design_6ed.pdf |
+| 56 | Sugiyono, Metode Penelitian Kualitatif (2022), h. 106–107, 124 | Beres | – | Baru (log 40). PDF di referensi_fulltext/Sugiyono_2022_Metode_Penelitian_Kualitatif.pdf |
+| 57 | Abdussamad (2021), h. 141 | Beres | https://doi.org/10.31219/osf.io/juwxn | Gratis. PDF di referensi_fulltext/Abdussamad_2021_Metode_Penelitian_Kualitatif_OSF.pdf |
+| 58 | Abdussamad, h. 176 | Beres | https://doi.org/10.31219/osf.io/juwxn | sama |
+| 59 | Abdussamad, h. 189 | Beres | https://doi.org/10.31219/osf.io/juwxn | sama |
+| 60 | Susanto, Risnita & Jailani (2023), h. 56–57 | Beres | https://doi.org/10.61104/jq.v1i1.60 | PDF di referensi_fulltext/Susanto_Risnita_Jailani_2023_QOSIM.pdf |
+| 61 | Pedoman FDIKOM 2024, h. 28 | Beres | – | Di folder: buku-pedoman-skripsi-1.md |
 
 ## B. Yang perlu Dito verifikasi
 
-### B.1 Foto buku untuk 15 penanda
+### B.1 Foto buku untuk 8 penanda yang tersisa
 
-Setiap buku difoto dua kali: halaman hak cipta, dan halaman isi dengan nomor halaman terlihat. Letak buku berasal dari katalog (`24`), dibaca 14 November sekitar pukul 16.00; ketersediaan di rak dipastikan di tempat. Kode "R" berarti koleksi referensi, dibaca di tempat.
+Empat buku lain (Aziz, Ilaihi, serta pengganti Arbi dan Jumroni lewat Ilaihi, Creswell & Creswell 2023, dan Sugiyono 2022) sudah tuntas pada 1 Desember 2026 (log `40`). Tinggal empat buku di bawah ini (ketiga buku pertama ada di **Perpustakaan FDIKOM**):
 
 | Buku | Yang difoto | Menutup | Tempat dan nomor panggil | Cocokkan di halaman hak cipta |
 |---|---|---|---|---|
-| Ensiklopedia Teori Komunikasi Jilid 1 (Kencana, 2016) | Halaman hak cipta; awal entri "Argumentation Theories" sampai h. 54–55 | 36, 37, 39, pustaka no. 35 | FDIKOM: R302.203 ENS, 5 eksemplar. Pusat: tidak ada | Kota terbit (katalog: Jakarta), ISBN, jumlah halaman romawi |
+| Ensiklopedia Teori Komunikasi Jilid 1 (Kencana, 2016) | Halaman hak cipta; awal entri "Argumentation Theories" sampai h. 54–55 | 36, 37, 39, pustaka no. 34 | FDIKOM: R302.203 ENS, 5 eksemplar. Pusat: tidak ada | Kota terbit (katalog: Jakarta), ISBN, jumlah halaman romawi |
 | Munawwir, Kamus Al-Munawwir (1997) | Entri da'a (naskah: h. 406) | 1 | FDIKOM: R492.703 MUN k, 2 eksemplar. Pusat: tidak ada | Nama penerbit: naskah "Pustaka Progresif", katalog "Pustaka Progresia" |
-| Aziz, Ilmu Dakwah (Ed. Revisi) | Definisi dakwah (naskah: h. 5); bil-hikmah dan mujadalah (naskah: h. 38) | 2, 5, 49 | Pusat: 2X7.2 AZI i (tercatat Kencana 2009, 518 halaman). FDIKOM: 2X7.2 AZI i (tercatat 2004, 246 halaman) | Tahun dan edisi: naskah menulis "Edisi Revisi, 2019". Tahun dan halaman mengikuti eksemplar yang difoto |
-| Arbi, Psikologi Komunikasi dan Tabligh (Amzah, 2012) | Qaulan sadida, qaulan baligha; catat nomor halamannya (di naskah masih kosong) | 7, 46 | FDIKOM: 2X7.2 ARB p. Pusat: 2X7.201 9 ARM p | – |
-| Aristoteles, Retorika: Seni Berbicara (Basabasi, 2018) | Definisi retorika (naskah: h. 17) | 42 | Tidak ada di Pusat dan FDIKOM. Tercatat di Perpusnas. Edisi lain (Anak Hebat Indonesia, 2024) di Perpustakaan FAH: 808 ARI r | Keputusan Dito dulu: tetap Aristoteles atau pindah ke buku pengganti (`24` Bagian 8.3) |
+| Aristoteles, Retorika: Seni Berbicara (Basabasi, 2018) | Definisi retorika (naskah: h. 17) | 42 | Tidak ada di Pusat dan FDIKOM. Tercatat di Perpusnas. Edisi lain (Anak Hebat Indonesia, 2024) di Perpustakaan FAH: 808 ARI r | Keputusan Dito dulu: tetap Aristoteles atau pindah ke buku pengganti (`24` Bagian 8.3, misalnya Rakhmat 2021 di Pusat: 808.51 RAK r) |
 | Hendrikus, Retorika (Kanisius) | Definisi retorika dan monologika (naskah: h. 14–16); teknik penyampaian (naskah: h. 61–65) | 43, 47 | FDIKOM: 808.5 HEN r (tercatat 2005). Pusat: 808 HEN r (tercatat 1991) | Tahun: naskah menulis 2009. Tahun dan halaman mengikuti eksemplar yang difoto |
-| Ilaihi, Komunikasi Dakwah (Remaja Rosdakarya, 2010) | Enam unsur dakwah (naskah: h. 19–20) | 50 | FDIKOM: 2X7.26 ILA k. Pusat: 2X7.2 WAH k | – |
-| Jumroni, Metode-Metode Penelitian Komunikasi (2006) | Paradigma konstruktivisme (naskah: h. 28) | 55 | Pusat: 302.207 2 JUM m. FDIKOM: tidak ada eksemplar | Penerbit: naskah "UIN Jakarta Press", katalog FDIKOM "UMM Press" |
 
 ### B.2 Yang dicek sendiri, bukan buku
 
