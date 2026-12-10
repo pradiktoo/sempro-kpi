@@ -5,7 +5,7 @@ kelompok: Kerangka utama
 nomor: Bagian 3 · Kerangka utama
 judul: Realita dan celahnya
 sumber-naskah: Naskah: A, paragraf 5 sampai akhir
-bahan: 04 bagian A paragraf 5–akhir, catatan kaki 8–20; Tabel 1.1; J.8 kalimat terakhir
+bahan: 04 bagian A paragraf 5–akhir, catatan kaki 8–22; Tabel 1.1; J.8 kalimat terakhir
 tugas: Ceritakan realitanya dari dua sisi (konten dan penonton), lalu sebut celahnya dalam satu kalimat.
 ---
 
@@ -33,12 +33,12 @@ tugas: Ceritakan realitanya dari dua sisi (konten dan penonton), lalu sebut cela
 
 > [!LANGKAH]
 > 1. **Mimbar dakwah pindah ke media sosial.** Pengajian tidak lagi terbatas di masjid. *YouTube* termasuk platform yang paling banyak dipakai di Indonesia.
-> 2. **Video pendek mempercepat penyebaran.** Marwantika dkk. mencatat minat dan produksi video pendek bertema moderasi beragama di kalangan Generasi Z meningkat sepanjang 2019–2024. Rosfiani dkk. menemukan sebagian Generasi Z meragukan kedalaman dakwah yang terlalu ringkas. Akibatnya pendakwah harus memadatkan argumen tanpa mengorbankan ketepatan isi. {ok} ((ck. 9, 10 (abstrak)))
-> 3. **Pada tema sains, tuntutannya lebih berat.** Sebagian konten membuktikan ajaran agama dengan klaim “keajaiban ilmiah”, yang oleh Bigliardi digolongkan *pseudoscience*. Di Indonesia gejala ini populer disebut cocokologi. Contohnya klaim bahwa emas haram bagi laki-laki karena partikelnya larut lewat keringat. Prof. Zulys menilai klaim itu keliru secara kimia. {ok} ((ck. 11 Bigliardi, ck. 12 podcast YNTV 10:50–12:22))
+> 2. **Video pendek mempercepat penyebaran, tetapi rawan dangkal.** *YouTube Shorts* dibatasi hingga tiga menit sejak Oktober 2024. Marwantika dkk. mencatat minat dan produksi video pendek bertema moderasi beragama di kalangan Generasi Z meningkat sepanjang 2019–2024. Sebaliknya, Rosfiani dkk. menemukan sebagian Generasi Z meragukan kedalaman dakwah yang terlalu ringkas. Durasi singkat dan pola konsumsi penonton yang cepat berpindah tayangan menuntut pendakwah memadatkan argumen tanpa mengorbankan ketepatan isi. {ok} ((ck. 9 Sherman/YouTube Blog 2024; ck. 10, 11 (abstrak)))
+> 3. **Kesenjangan idealitas–realitas makin tampak pada tema sains.** Sebagian konten membuktikan ajaran agama dengan klaim “keajaiban ilmiah” yang oleh Bigliardi digolongkan *pseudoscience* atau cocokologi. Di Indonesia, foto permukaan Bulan yang dikaitkan dengan NASA beredar di *YouTube* sebagai bukti terbelahnya Bulan hingga dinyatakan hoaks oleh pemeriksa fakta Kompas.com (2022). Contoh lain: klaim emas haram bagi laki-laki karena partikelnya larut lewat keringat, yang dinilai Prof. Zulys keliru secara kimia. {ok} ((ck. 12 Bigliardi; ck. 13 Kompas.com Cek Fakta 2022; ck. 14 podcast YNTV 10:50–12:22))
 > 4. **Ada kanal yang mengangkat persoalan itu.** Pemiliknya Guru Besar Ilmu Kimia FMIPA UI. Lewat segmen `#BehindTheScience` ia menyampaikan monolog singkat tentang titik temu sains dan ajaran Islam.
-> 5. **Kolom komentar memperlihatkan dua hal.** Penonton memang menimbang ajaran agama dengan nalar sains, misalnya komentar bahwa penjelasan beliau menjawab pertanyaan “sedari SD”. Penonton juga menghargai kejujuran ilmiah, misalnya komentar bahwa iman yang kuat tidak perlu dibela dengan “hoax science”. Nama akun disamarkan. {ok} ((ck. 15))
-> 6. **Video babi menjadi gambaran cara beliau berargumen.** Keharaman diletakkan dalam kerangka *maqasid syariah*. Alasan cacing pita dinilai “tidak sepenuhnya kuat secara ilmiah”. Ketika ditanya adakah alasan ilmiah yang konkret, jawabannya “belum ada”, dan kata “belum” ditekankan. Riset DNA diangkat sebagai “pemantik” dan ujungnya disebut pertanyaan yang belum terjawab. {ok} ((ck. 16, V1 detik 00:13–01:43))
-> 7. **Penelitian KPI umumnya memakai Aristoteles.** Sebagian sudah menguraikan *logos* lebih jauh, misalnya ke penalaran deduktif dan induktif atau entimem dan contoh. Uraian itu menggolongkan jenis penalaran, tetapi belum memetakan fungsi setiap pernyataan di dalam satu argumen. Untuk itu dipakai model Toulmin. {ok} ((ck. 18 Dwiputra; ck. 19 Afifah h. 88–99 dan Pramesti h. 90–94; ck. 20 Toulmin hlm. 87–97))
+> 5. **Kolom komentar memperlihatkan dua hal.** Penonton memang menimbang ajaran agama dengan nalar sains, misalnya komentar bahwa penjelasan beliau menjawab pertanyaan “sedari SD”. Penonton juga menghargai kejujuran ilmiah, misalnya komentar bahwa iman yang kuat tidak perlu dibela dengan “hoax science”. Nama akun disamarkan. {ok} ((ck. 17))
+> 6. **Video babi menjadi gambaran cara beliau berargumen.** Keharaman diletakkan dalam kerangka *maqasid syariah*. Alasan cacing pita dinilai “tidak sepenuhnya kuat secara ilmiah”. Ketika ditanya adakah alasan ilmiah yang konkret, jawabannya “belum ada”, dan kata “belum” ditekankan. Riset DNA diangkat sebagai “pemantik” dan ujungnya disebut pertanyaan yang belum terjawab. {ok} ((ck. 18, V1 detik 00:13–01:43))
+> 7. **Penelitian KPI umumnya memakai Aristoteles.** Sebagian sudah menguraikan *logos* lebih jauh, misalnya ke penalaran deduktif dan induktif atau entimem dan contoh. Uraian itu menggolongkan jenis penalaran, tetapi belum memetakan fungsi setiap pernyataan di dalam satu argumen. Untuk itu dipakai model Toulmin. {ok} ((ck. 20 Dwiputra; ck. 21 Afifah h. 88–99 dan Pramesti h. 90–94; ck. 22 Toulmin hlm. 87–97))
 
 ## Lima video yang diteliti
 
@@ -83,7 +83,7 @@ Dari celah itu muncul pertanyaan: bagaimana sebuah pesan dakwah sains-Islam yang
 
 Ada dua sisi. Di sisi konten, sebagian dakwah bertema sains memuat klaim “keajaiban ilmiah” yang oleh Bigliardi digolongkan *pseudoscience*. Di sisi penonton, komentar pada lima video memperlihatkan mereka menimbang ajaran agama dengan nalar sains. Semuanya berlangsung di *YouTube Shorts* yang durasinya singkat.
 
-Dasar: A; B butir 1–3; ck. 11, 15 {ok}.
+Dasar: A; B butir 1–3; ck. 12, 17 {ok}.
 
 ### T: Masalahmu cocokologi, tetapi kamu tidak menguji benar-salahnya sains. Nyambungnya di mana?
 
@@ -95,7 +95,7 @@ Dasar: J.8 kalimat terakhir; H.1.a paragraf *backing*. Rangkaian jawabannya {l}.
 
 Dari pengamatan awal, kanalnya mengangkat persoalan sains dan Islam lewat segmen khusus, #BehindTheScience. Pemiliknya Guru Besar Ilmu Kimia FMIPA UI. Kanalnya memiliki sekitar 191 ribu *subscriber* per 12 November 2026, dan lima videonya ditonton lebih dari 15,7 juta kali. Susunan argumennya belum dikaji secara ilmiah.
 
-Dasar: A; B butir 4; ck. 13, 14 {ok}.
+Dasar: A; B butir 4; ck. 15, 16 {ok}.
 
 ### T: Angka 151 juta itu jumlah pengguna *YouTube*?
 
@@ -107,19 +107,19 @@ Dasar: ck. 8 Kemp {ok}.
 
 Saya tidak menilai benar-salahnya. Di naskah, bagian itu saya tulis sebagai isi tuturan beliau: riset DNA ia angkat sebagai “pemantik”, dan ujungnya ia sebut pertanyaan yang belum terjawab sepenuhnya oleh sains. Yang saya catat adalah fungsi kalimat itu dalam argumennya.
 
-Dasar: A, paragraf video babi; ck. 16 {ok}; J.8. Angka persennya berbeda antara transkrip otomatis dan teks di layar. Dengarkan ulang videonya.
+Dasar: A, paragraf video babi; ck. 18 {ok}; J.8. Angka persennya berbeda antara transkrip otomatis dan teks di layar. Dengarkan ulang videonya.
 
 ### T: Rosfiani meneliti *TikTok*. Kenapa dipakai untuk *YouTube Shorts*?
 
 Saya memakainya untuk gejala yang sama, yaitu dakwah berformat video pendek di kalangan Generasi Z. Platformnya memang berbeda, dan saya mengakuinya.
 
-Dasar: ck. 10 {ok} (abstrak). Jawaban ini {l}.
+Dasar: ck. 11 {ok} (abstrak). Jawaban ini {l}.
 
 ### T: Komentar penonton kamu jadikan data penelitian?
 
 Tidak. Komentar hanya bukti pengamatan awal bahwa topik ini memang ditimbang penonton dengan nalar sains. Dampak pada penonton tidak saya teliti. Nama akunnya saya samarkan.
 
-Dasar: A; C; ck. 15 {ok}.
+Dasar: A; C; ck. 17 {ok}.
 
 ### T: V2 menjelaskan Isra' Mi'raj dengan dimensi lebih tinggi dan *wormhole*. Apa bedanya dengan cocokologi?
 

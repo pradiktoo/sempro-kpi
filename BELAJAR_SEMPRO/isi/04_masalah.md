@@ -25,10 +25,10 @@ tugas: Sebutkan tiga rumusan masalah minormu tanpa melihat. Lalu jelaskan kenapa
 
 | No | Bunyi di naskah | Bahasa sederhana |
 | --- | --- | --- |
-| 1 | Sebagian konten dakwah bertema sains di media sosial masih memuat klaim cocokologi atau *pseudoscience*. | Masalah di kontennya. |
-| 2 | Penonton menimbang mukjizat dan hukum syariat dengan ukuran sains modern. | Masalah di sisi penonton. |
-| 3 | Format *YouTube Shorts* menuntut pemadatan argumen lisan dalam durasi singkat. | Masalah di medianya. |
-| 4 | Susunan argumen pesan dakwah Profesor Agustino Zulys dan cara penyampaiannya belum dikaji secara ilmiah. | Masalah di sisi ilmu. Ini yang kamu pilih. |
+| 1 | Sebagian konten dakwah bertema sains di media sosial masih memuat klaim cocokologi atau *pseudoscience* yang menyimpang dari prinsip kejujuran pesan dakwah. | Masalah di kontennya (bentrok dengan idealita *qaulan sadida*). |
+| 2 | Sebagian penonton di ruang digital menimbang mukjizat dan hukum syariat dengan ukuran sains modern sehingga muncul ketegangan antara bukti empiris dan dalil keimanan. | Masalah di sisi penonton. |
+| 3 | Batas durasi maksimal tiga menit dan perilaku penonton yang mudah menggeser tayangan di *YouTube Shorts* menuntut pendakwah memadatkan argumen lisan secara ringkas. | Masalah di medianya (siapa yang menuntut: batas durasi platform + pola konsumsi penonton). |
+| 4 | Tingginya penerimaan publik terhadap monolog Profesor Agustino Zulys belum diikuti pemetaan ilmiah atas cara argumen dan penyampaian lisannya menata bukti sains serta dalil syariat. | Masalah di sisi ilmu (kenapa perlu dibedah secara kritis, bukan cuma karena gelar atau karena belum ada). Ini yang kamu pilih. |
 
 > [!CATATAN]
 > Pedoman menyebut identifikasi masalah sebagai sejumlah potensi masalah yang dapat diangkat sebelum memilih masalah spesifik. Jadi wajar bila tidak semuanya dijawab rumusan masalah. {ok} ((Pedoman hlm. 12))
@@ -85,7 +85,7 @@ Inilah tabel yang paling berguna saat sidang. Tiap rumusan masalah punya alatnya
 | --- | --- | --- |
 | **Teoretis** | Memperkaya kajian *public speaking* dakwah di Prodi KPI lewat pemakaian model Toulmin untuk membaca unsur *logos*. | Menambah satu cara baru membaca dakwah di prodi kita. |
 | **Metodologis** | Menyediakan contoh penerapan analisis argumen Toulmin pada transkrip video pendek. Lembar pengodeannya dapat dipakai peneliti lain. | Alat kerjaku bisa dipinjam orang. |
-| **Praktis** | Bagi *da'i* dan kreator konten: gambaran menyusun argumen dakwah yang jujur terhadap batas pengetahuan. Bagi mahasiswa dan masyarakat: membantu menilai konten keagamaan bertema sains secara lebih kritis. | Pendakwah dapat contoh. Penonton jadi lebih jeli. |
+| **Praktis** | Bagi *da'i* dan kreator konten: gambaran pemetaan argumen dakwah bertema sains yang terstruktur dan proporsional. Bagi mahasiswa dan masyarakat: membantu menilai konten keagamaan bertema sains secara lebih kritis. | Pendakwah dapat contoh pemetaan argumen. Penonton jadi lebih jeli. |
 
 > [!CATATAN]
 > Pedoman menyebut manfaat teoretis, praktis, dan metodologis. {ok} ((Pedoman hlm. 13))
@@ -96,19 +96,19 @@ Inilah tabel yang paling berguna saat sidang. Tiap rumusan masalah punya alatnya
 
 Mengikuti cara Toulmin membangun polanya. Klaim, data, dan pembenaran adalah kerangka dasar. Tiga berikutnya berfungsi sebagai penguat dan pembatas. RM 1 menanyakan kerangka dasarnya. RM 2 menanyakan bagaimana bukti sains dan dalil syariat diposisikan lewat dukungan, modalitas, dan sanggahan.
 
-Dasar: H.1.a; ck. 40 Toulmin hlm. 90–97 {ok}.
+Dasar: H.1.a; ck. 42 Toulmin hlm. 90–97 {ok}.
 
 ### T: Apa maksud “memosisikan bukti sains dan dalil syariat” di RM 2?
 
 Melihat klaim mana yang didukung sains dan klaim mana yang didukung syariat, serta seberapa pasti masing-masing dinyatakan. Toulmin menulis bahwa jenis dukungan berbeda antarbidang. Dalam dakwah sains-Islam, bidangnya dua.
 
-Dasar: H.1.a paragraf terakhir; ck. 41 Toulmin hlm. 96 {ok}. Frasa itu tidak didefinisikan tersendiri di naskah, jadi penjelasannya {l}.
+Dasar: H.1.a paragraf terakhir; ck. 43 Toulmin hlm. 96 {ok}. Frasa itu tidak didefinisikan tersendiri di naskah, jadi penjelasannya {l}.
 
 ### T: Videonya penuh *meme* dan teks layar. Kenapa tidak dianalisis?
 
 Karena suntingan visual dikerjakan oleh tim penyunting, sedangkan yang saya teliti adalah cara penutur menyusun dan menyampaikan argumennya secara lisan. Batas ini tertulis di fokus penelitian.
 
-Dasar: C; ck. 17 {ok} (keterangan tentang tim penyunting di *podcast*).
+Dasar: C; ck. 19 {ok} (keterangan tentang tim penyunting di *podcast*).
 
 ### T: Lima video saja cukup?
 

@@ -5,7 +5,7 @@ kelompok: Epistemologi: teori dan metode
 nomor: Bagian 6 · Epistemologi
 judul: Teori utama: Model Argumentasi Toulmin
 sumber-naskah: Naskah: H.1.a
-bahan: 04 bagian H.1.a, Gambar 1.2, catatan kaki 34–41; berkas 11; riset_toulmin/; 16 E.1–E.3; berkas 35 (logos, analisis wacana, lima skripsi KPI)
+bahan: 04 bagian H.1.a, Gambar 1.2, catatan kaki 36–43; berkas 11; riset_toulmin/; 16 E.1–E.3; berkas 35 (logos, analisis wacana, lima skripsi KPI)
 tugas: Buat satu argumen dari hidupmu sendiri (misalnya kenapa kamu memilih topik ini), lalu tunjukkan mana C, D, W, B, Q, dan R-nya.
 ---
 
@@ -21,9 +21,9 @@ tugas: Buat satu argumen dari hidupmu sendiri (misalnya kenapa kamu memilih topi
 ## Dari mana model ini datang
 
 > [!LANGKAH]
-> 1. **Kritik terhadap silogisme.** Silogisme hanya mengenal premis dan kesimpulan. Toulmin menilainya terlalu sederhana untuk menilai argumen sehari-hari. {ok} ((ck. 34, Toulmin hlm. 1–2, 87–89))
-> 2. **Meminjam cara kerja hukum.** Di pengadilan, sebuah klaim dipertahankan di hadapan pihak lain melalui bukti, alasan, dan dukungan, dengan batas dan pengecualian tertentu. {ok} ((ck. 35, Toulmin hlm. 7–8))
-> 3. **Enam elemen.** Tiga yang pertama adalah kerangka dasar. Tiga berikutnya berfungsi sebagai penguat dan pembatas. {ok} ((ck. 40, Toulmin hlm. 90–97))
+> 1. **Kritik terhadap silogisme.** Silogisme hanya mengenal premis dan kesimpulan. Toulmin menilainya terlalu sederhana untuk menilai argumen sehari-hari. {ok} ((ck. 36, Toulmin hlm. 1–2, 87–89))
+> 2. **Meminjam cara kerja hukum.** Di pengadilan, sebuah klaim dipertahankan di hadapan pihak lain melalui bukti, alasan, dan dukungan, dengan batas dan pengecualian tertentu. {ok} ((ck. 37, Toulmin hlm. 7–8))
+> 3. **Enam elemen.** Tiga yang pertama adalah kerangka dasar. Tiga berikutnya berfungsi sebagai penguat dan pembatas. {ok} ((ck. 42, Toulmin hlm. 90–97))
 
 ## Enam elemen, lihat bekerja pada contoh
 
@@ -74,7 +74,7 @@ Sebelum istilahnya, pakai dulu satu kalimat biasa: “Langit mendung gelap, jadi
 
 ## Dukungan dari dua bidang
 
-Toulmin menulis bahwa jenis *backing* berbeda antara satu bidang dan bidang lain. Dalam dakwah sains-Islam, dukungan dapat datang dari dua bidang. {ok} ((ck. 41, Toulmin hlm. 96))
+Toulmin menulis bahwa jenis *backing* berbeda antara satu bidang dan bidang lain. Dalam dakwah sains-Islam, dukungan dapat datang dari dua bidang. {ok} ((ck. 43, Toulmin hlm. 96))
 
 > [!BANDING] dan
 > **Dukungan sains**
@@ -93,10 +93,10 @@ Ini bagian yang diminta Pak Fans untuk dipastikan. Pelajari rantainya sampai kam
 
 > [!LANGKAH]
 > 1. Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari **teori argumentasi**.
-> 2. Janice Schuetz menulis entri teori argumentasi dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss. Menurutnya, teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika, dan menjelaskan sentralitas penalaran bagi teori komunikasi. {k} ((ck. 36, hlm. 54; kota terbit belum dicek))
-> 3. Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi. {k} ((ck. 37))
-> 4. Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. {ok} ((ck. 38, Toulmin hlm. vii–viii))
-> 5. Model ini punya batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya. Karena itu, dalam penelitianmu model ini dipakai untuk memetakan susunan argumen dalam monolog singkat. {k} ((ck. 39 bagian Schuetz)) {ok} ((Băiaș hlm. 23–25))
+> 2. Janice Schuetz menulis entri teori argumentasi dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss. Menurutnya, teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika, dan menjelaskan sentralitas penalaran bagi teori komunikasi. {k} ((ck. 38, hlm. 54; kota terbit belum dicek))
+> 3. Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi. {k} ((ck. 39))
+> 4. Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. {ok} ((ck. 40, Toulmin hlm. vii–viii))
+> 5. Model ini punya batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya. Karena itu, dalam penelitianmu model ini dipakai untuk memetakan susunan argumen dalam monolog singkat. {k} ((ck. 41 bagian Schuetz)) {ok} ((Băiaș hlm. 23–25))
 
 > [!KARTU] Kalimat yang jujur untuk diucapkan
 > “Toulmin menulis bukunya sebagai filsuf. Namun, sebutan ‘model Toulmin’ lahir di kalangan sarjana komunikasi, dan itu Toulmin sendiri yang mencatatnya di prakata edisi 2003. Dalam *Ensiklopedia Teori Komunikasi*, model ini dibahas di entri teori argumentasi. Jadi saya menempatkannya sebagai pisau analisis, dalam payung teori argumentasi dan retorika.”
@@ -144,25 +144,25 @@ Dasar: G butir Ramadhan (2025) {ok}. Rumusan jawaban ini {l}, dari berkas 35. Ke
 
 Skripsi semacam itu menggolongkan **jenis** penalaran: deduktif, induktif, sebab-akibat. Penelitian saya memetakan **tugas** tiap kalimat di dalam satu argumen: mana klaim, mana bukti, mana jembatannya. Kata seperti “belum” dan “kecuali” tidak punya tempat dalam penggolongan jenis penalaran, sedangkan pada Profesor Zulys kata-kata itu penting.
 
-Dasar: {l}, dari berkas 35 Bagian 7 (bacaan atas skripsi Hilyah Afifah 2022 dan Farah Gita Pramesti 2025). Sejak 14 November 23.54 keduanya dirujuk di Latar Belakang (ck. 19: Afifah h. 88–99; Pramesti h. 90–94) {ok}, dan halamannya sudah dibuka di repositori UIN Jakarta. Berkas PDF-nya belum ada di foldermu.
+Dasar: {l}, dari berkas 35 Bagian 7 (bacaan atas skripsi Hilyah Afifah 2022 dan Farah Gita Pramesti 2025). Sejak 14 November 23.54 keduanya dirujuk di Latar Belakang (ck. 21: Afifah h. 88–99; Pramesti h. 90–94) {ok}, dan halamannya sudah dibuka di repositori UIN Jakarta. Berkas PDF-nya belum ada di foldermu.
 
 ### T: Toulmin itu filsuf. Kenapa teorinya dipakai di penelitian komunikasi?
 
 Benar, Toulmin menulis bukunya sebagai filsuf. Namun, ia sendiri mencatat di prakata edisi 2003 bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. Dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss, model ini dibahas dalam entri teori argumentasi yang ditulis Janice Schuetz. Menurut Schuetz, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi. Karena itu saya menempatkannya sebagai pisau analisis dalam payung teori argumentasi dan retorika.
 
-Dasar: H.1.a paragraf 2; ck. 38 Toulmin hlm. vii–viii {ok}; ck. 36–37 Schuetz {k}.
+Dasar: H.1.a paragraf 2; ck. 40 Toulmin hlm. vii–viii {ok}; ck. 38–39 Schuetz {k}.
 
 ### T: Kenapa Toulmin, bukan Aristoteles seperti skripsi KPI lain?
 
 Ada tiga alasan. Pertama, rumusan masalah saya menanyakan susunan argumen, dan Toulmin merinci fungsi setiap pernyataan dalam satu argumen. Kedua, objek saya memadukan sains dan syariat, dan Toulmin menyediakan gagasan bahwa dukungan berbeda antarbidang. Ketiga, retorika dakwah di KPI umumnya sudah dikaji dengan Aristoteles. Retorika tidak saya tinggalkan: Toulmin memperdalam unsur *logos*, dan penyampaian tetap saya telaah dengan *pronuntiatio*.
 
-Dasar: A paragraf penutup; H.1.b; ck. 41 {ok}. Susunan tiga alasan ini {l}, dari laporan riset berkas 11.
+Dasar: A paragraf penutup; H.1.b; ck. 43 {ok}. Susunan tiga alasan ini {l}, dari laporan riset berkas 11.
 
 ### T: Aristoteles juga punya entimem. Bukankah itu sudah membahas penalaran?
 
 Betul, dan saya tidak bermaksud mengatakan Aristoteles tidak membahas penalaran. Entimem menunjukkan bahwa sebagian premis tidak diucapkan, dan itu sejalan dengan *warrant* yang tersirat. Yang saya butuhkan dari Toulmin adalah enam fungsi yang bisa dipakai untuk mengode kalimat demi kalimat.
 
-Dasar: {l}. Kalimat di naskah sekarang berbunyi: sebagian penelitian KPI sudah menguraikan *logos* lebih jauh, tetapi belum memetakan fungsi setiap pernyataan di dalam satu argumen (A paragraf penutup, ck. 19 {ok}). Kalimat lama “belum merinci” sudah diganti pada 14 November 23.54.
+Dasar: {l}. Kalimat di naskah sekarang berbunyi: sebagian penelitian KPI sudah menguraikan *logos* lebih jauh, tetapi belum memetakan fungsi setiap pernyataan di dalam satu argumen (A paragraf penutup, ck. 21 {ok}). Kalimat lama “belum merinci” sudah diganti pada 14 November 23.54.
 
 ### T: *Rebuttal* itu bantahan, kan? Beliau banyak membantah mitos. Itu *rebuttal*?
 
@@ -186,7 +186,7 @@ Dasar: J.6 aturan kedua.
 
 Dua yang saya tulis. *Ensiklopedia Teori Komunikasi* menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika. Karena itu saya memakainya untuk memetakan susunan argumen dalam monolog singkat, bukan untuk proses perdebatan.
 
-Dasar: H.1.a paragraf 3; ck. 39: Băiaș hlm. 23–25 {ok}, bagian Schuetz {k}.
+Dasar: H.1.a paragraf 3; ck. 41: Băiaș hlm. 23–25 {ok}, bagian Schuetz {k}.
 
 ### T: Apakah setiap video pasti memuat enam elemen?
 
@@ -222,7 +222,7 @@ Dasar: J.6 aturan ketiga; Toulmin hlm. 93–94 {ok}. Jawaban ini {l}.
 
 Itu sebabnya saya membedakan dukungan menurut bidangnya. Dukungan sains berupa hukum alam dan hasil riset. Dukungan syariat berupa Al-Qur'an, hadis, dan *maqasid syariah*. Saya tidak mengukur dalil dengan ukuran sains.
 
-Dasar: G butir 12; H.1.a paragraf terakhir; ck. 32, 41 {ok}.
+Dasar: G butir 12; H.1.a paragraf terakhir; ck. 34, 43 {ok}.
 
 ## Data: contoh diagram
 

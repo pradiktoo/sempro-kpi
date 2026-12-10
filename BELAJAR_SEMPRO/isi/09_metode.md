@@ -5,7 +5,7 @@ kelompok: Epistemologi: teori dan metode
 nomor: Bagian 9 · Epistemologi
 judul: Metode penelitian
 sumber-naskah: Naskah: J.1–J.11
-bahan: 04 bagian J.1–J.11, catatan kaki 55–61, Tabel 1.5; CATATAN_BELAJAR bagian 4
+bahan: 04 bagian J.1–J.11, catatan kaki 57–63, Tabel 1.5; CATATAN_BELAJAR bagian 4
 tugas: Ceritakan langkah kerjamu dari menonton video sampai menarik kesimpulan. Lalu sebut empat cara keabsahan data dan gunanya masing-masing.
 ---
 
@@ -16,7 +16,7 @@ tugas: Ceritakan langkah kerjamu dari menonton video sampai menarik kesimpulan. 
 
 | Lapis | Pilihanmu | Bahasa akademik | Bahasa sederhana |
 | --- | --- | --- | --- |
-| **Paradigma** | Konstruktivisme | Memandang realitas komunikasi sebagai hasil pemaknaan. Monolog dipandang sebagai pesan yang disusun secara sadar. {ok} ((ck. 55 Creswell & Creswell 2023 h. 9–10)) | Pesan itu dirakit orang dengan maksud tertentu. Tugasku membaca rakitannya. |
+| **Paradigma** | Konstruktivisme | Memandang realitas komunikasi sebagai hasil pemaknaan. Monolog dipandang sebagai pesan yang disusun secara sadar. {ok} ((ck. 57 Creswell & Creswell 2023 h. 9–10)) | Pesan itu dirakit orang dengan maksud tertentu. Tugasku membaca rakitannya. |
 | **Pendekatan** | Kualitatif | Data berupa kata dan makna. | Aku tidak menghitung, aku menguraikan. |
 | **Metode** | Analisis deskriptif | Data diuraikan apa adanya secara sistematis. | Kuceritakan apa yang kutemukan, dengan tertib. |
 | **Sifat** | Deskriptif | Data disajikan dalam bentuk uraian kata, bukan angka statistik. | Hasilnya paragraf dan tabel kata. |
@@ -39,11 +39,11 @@ tugas: Ceritakan langkah kerjamu dari menonton video sampai menarik kesimpulan. 
 | Data primer | Rekaman dan transkrip lima video. |
 | Data sekunder | Buku *The Uses of Argument*, literatur retorika dan dakwah, artikel jurnal, dan rekaman *podcast* yang memuat keterangan Prof. Zulys tentang kontennya. |
 | Observasi nonpartisipan | Menonton kelima video berulang kali sambil mencatat tuturan, suara, jeda, mimik, dan gerak tubuh penutur. Nonpartisipan berarti kamu tidak terlibat dalam pembuatan videonya. |
-| Dokumentasi | Mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan. {ok} ((ck. 56, Sugiyono 2022 h. 106–107, 124)) |
+| Dokumentasi | Mengunduh video, menyalin tuturannya menjadi transkrip berpenanda waktu, dan menyimpan tangkapan layar yang diperlukan. {ok} ((ck. 58, Sugiyono 2022 h. 106–107, 124)) |
 
 ## J.6 Instrumen
 
-Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lembar pengodean, yaitu tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Isi dan aturannya ada di [Latihan mengode](#mengode). {ok} ((ck. 57, Abdussamad h. 141))
+Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lembar pengodean, yaitu tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Isi dan aturannya ada di [Latihan mengode](#mengode). {ok} ((ck. 59, Abdussamad h. 141))
 
 ## J.7 Teknik analisis data: tiga langkah Miles dan Huberman
 
@@ -53,15 +53,15 @@ Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lem
 > 3. **Penarikan kesimpulan.** Merumuskan pola argumen dan fungsi penyampaiannya. Bahasa sederhana: mencari polanya.
 
 > [!CATATAN]
-> {ok} ((ck. 58, Abdussamad h. 176)) Tiga langkah ini kamu kutip lewat buku Abdussamad, bukan dari buku Miles dan Huberman langsung. Katakan begitu bila ditanya.
+> {ok} ((ck. 60, Abdussamad h. 176)) Tiga langkah ini kamu kutip lewat buku Abdussamad, bukan dari buku Miles dan Huberman langsung. Katakan begitu bila ditanya.
 
 ## J.8 Empat cara memeriksa keabsahan data
 
 | Cara | Yang kamu lakukan | Kalau ditanya “untuk apa?” | Dasar |
 | --- | --- | --- | --- |
-| **Ketekunan pengamatan** | Mencocokkan transkrip dengan rekaman asli secara berulang. | Supaya transkripnya tidak salah. | {ok} ((ck. 59, Abdussamad h. 189)) |
-| **Triangulasi sumber** | Membandingkan isi video dengan keterangan Prof. Zulys dalam rekaman *podcast*. | Supaya bacaanmu tidak hanya tafsiranmu sendiri. | {ok} ((ck. 60, Susanto dkk. h. 56–57)) |
-| **Triangulasi teori** | Membandingkan hasil pengodean Toulmin dengan pembacaan retorika atas bagian video yang sama. | Kalau penekanan suara jatuh di kalimat yang kamu kode klaim atau modalitas, kodemu punya penopang kedua. | {ok} ((ck. 60)) |
+| **Ketekunan pengamatan** | Mencocokkan transkrip dengan rekaman asli secara berulang. | Supaya transkripnya tidak salah. | {ok} ((ck. 61, Abdussamad h. 189)) |
+| **Triangulasi sumber** | Membandingkan isi video dengan keterangan Prof. Zulys dalam rekaman *podcast*. | Supaya bacaanmu tidak hanya tafsiranmu sendiri. | {ok} ((ck. 62, Susanto dkk. h. 56–57)) |
+| **Triangulasi teori** | Membandingkan hasil pengodean Toulmin dengan pembacaan retorika atas bagian video yang sama. | Kalau penekanan suara jatuh di kalimat yang kamu kode klaim atau modalitas, kodemu punya penopang kedua. | {ok} ((ck. 62)) |
 | **Pengodean ulang** | Mengode ulang seluruh transkrip setelah jeda dua minggu tanpa melihat hasil pertama, lalu membandingkan. Kode yang berbeda diperiksa kembali dan didiskusikan dengan dosen pembimbing. | Supaya kodemu konsisten, bukan kebetulan sesaat. | {l} ((jeda dua minggu belum punya sumber tertulis)) |
 
 > [!PERINGATAN]
@@ -69,7 +69,7 @@ Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lem
 
 ## J.9 sampai J.11 Sistematika, pedoman, jadwal
 
-Skripsi akan disusun enam bab: Bab I pendahuluan, Bab II kajian pustaka, Bab III gambaran umum subjek dan objek, Bab IV data dan temuan, Bab V pembahasan, Bab VI simpulan, implikasi, dan saran. Penulisan mengacu pada Buku Pedoman FDIKOM 2024. {ok} ((ck. 61, Pedoman h. 28))
+Skripsi akan disusun enam bab: Bab I pendahuluan, Bab II kajian pustaka, Bab III gambaran umum subjek dan objek, Bab IV data dan temuan, Bab V pembahasan, Bab VI simpulan, implikasi, dan saran. Penulisan mengacu pada Buku Pedoman FDIKOM 2024. {ok} ((ck. 63, Pedoman h. 28))
 
 | Kegiatan | Des 2026 | Jan 2027 | Feb 2027 | Mar 2027 |
 | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ Skripsi akan disusun enam bab: Bab I pendahuluan, Bab II kajian pustaka, Bab III
 
 Karena saya memandang monolog itu sebagai pesan yang disusun secara sadar oleh penuturnya. Konstruktivisme memandang realitas komunikasi sebagai hasil pemaknaan. Tugas saya membaca bagaimana pesan itu disusun.
 
-Dasar: J.1; ck. 55 Creswell & Creswell (2023) h. 9–10 {ok}.
+Dasar: J.1; ck. 57 Creswell & Creswell (2023) h. 9–10 {ok}.
 
 ### T: Kamu mengode dengan kategori yang sudah ditetapkan. Itu masih konstruktivis?
 
@@ -133,7 +133,7 @@ Dasar: J.6; J.8.
 
 Saya mengutipnya melalui buku Abdussamad, halaman 176.
 
-Dasar: ck. 58 {ok}.
+Dasar: ck. 60 {ok}.
 
 ### T: Kamu menilai apakah dalil atau sainsnya benar?
 
@@ -145,7 +145,7 @@ Dasar: J.8, kalimat terakhir.
 
 Membandingkan rumusan temuan dengan perspektif teori lain yang relevan. Hasil pengodean model Toulmin saya bandingkan dengan pembacaan retorika atas bagian video yang sama.
 
-Dasar: J.8; ck. 60 Susanto dkk. h. 56–57 {ok}. Masih perlu ditanyakan ke dosen apakah perbandingan ini tepat disebut triangulasi teori.
+Dasar: J.8; ck. 62 Susanto dkk. h. 56–57 {ok}. Masih perlu ditanyakan ke dosen apakah perbandingan ini tepat disebut triangulasi teori.
 
 ### T: Transkripmu dibuat bagaimana?
 

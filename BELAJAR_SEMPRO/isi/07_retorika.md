@@ -5,7 +5,7 @@ kelompok: Epistemologi: teori dan metode
 nomor: Bagian 7 · Epistemologi
 judul: Retorika dan kajian konseptual
 sumber-naskah: Naskah: H.1.b, H.2
-bahan: 04 bagian H.1.b dan H.2, catatan kaki 42–53
+bahan: 04 bagian H.1.b dan H.2, catatan kaki 44–55
 tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut enam unsur dakwah dan tunjuk mana yang kamu teliti.
 ---
 
@@ -22,13 +22,13 @@ tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut ena
 
 | Rujukan | Dipakai untuk | Status |
 | --- | --- | --- |
-| Aristoteles | Retorika adalah kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi. | {k} ((ck. 42)) |
-| Dori Wuwur Hendrikus | Retorika sebagai seni berbicara. *Monologika* adalah cabang yang membahas pidato tunggal di hadapan khalayak. | {k} ((ck. 43)) |
-| Wahidin Saputra (2025) | Ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Argumen di ceramah itu ditata dengan struktur yang logis dan persuasif. | {ok} ((ck. 44, hlm. 126)) |
-| Shannon Pappas (2024) | Model Toulmin dipakai di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif. | {ok} ((ck. 45)) |
-| Wahyu Ilaihi (2010) | Prinsip *qaulan sadida* dan *qaulan baligha* dalam komunikasi dakwah. | {ok} ((ck. 46, h. 172–173, 187–188)) |
-| Hendrikus | *Pronuntiatio*: teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh. | {k} ((ck. 47)) |
-| Daneshwar Sharma (2023) | Pidato yang direkam dan diunggah ke *YouTube* disebut *digital oratory*. | {ok} ((ck. 48, baru abstraknya)) |
+| Aristoteles | Retorika adalah kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi. | {k} ((ck. 44)) |
+| Dori Wuwur Hendrikus | Retorika sebagai seni berbicara. *Monologika* adalah cabang yang membahas pidato tunggal di hadapan khalayak. | {k} ((ck. 45)) |
+| Wahidin Saputra (2025) | Ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Argumen di ceramah itu ditata dengan struktur yang logis dan persuasif. | {ok} ((ck. 46, hlm. 126)) |
+| Shannon Pappas (2024) | Model Toulmin dipakai di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif. | {ok} ((ck. 47)) |
+| Wahyu Ilaihi (2010) | Prinsip *qaulan sadida* dan *qaulan baligha* dalam komunikasi dakwah. | {ok} ((ck. 48, h. 172–173, 187–188)) |
+| Hendrikus | *Pronuntiatio*: teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh. | {k} ((ck. 49)) |
+| Daneshwar Sharma (2023) | Pidato yang direkam dan diunggah ke *YouTube* disebut *digital oratory*. | {ok} ((ck. 50, baru abstraknya)) |
 
 ## Bekal istilah retorika
 
@@ -46,7 +46,7 @@ tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut ena
 
 ### a. Dakwah dan pesan dakwah
 
-Dakwah dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Wahyu Ilaihi merinci enam unsur dakwah. {ok} ((ck. 49 Aziz h. 6, 17–18; ck. 50 Ilaihi h. 19–21))
+Dakwah dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Wahyu Ilaihi merinci enam unsur dakwah. {ok} ((ck. 51 Aziz h. 6, 17–18; ck. 52 Ilaihi h. 19–21))
 
 | Unsur di buku Ilaihi | Padanan istilah ilmu dakwah | Di penelitianmu |
 | --- | --- | --- |
@@ -59,11 +59,11 @@ Dakwah dipahami sebagai kegiatan menyeru manusia kepada ajaran Islam. Wahyu Ilai
 
 ### b. Integrasi sains dan Islam dalam pesan dakwah
 
-Dakwah bertema sains berangkat dari keyakinan bahwa wahyu dan alam tidak bertentangan. Bigliardi mengkritik wacana “keajaiban ilmiah Al-Qur'an” yang kerap bergeser menjadi *pseudoscience*. Khoiri dan Sulthoni menambahkan bahwa pengaitan ayat dengan temuan sains tetap berpeluang keliru bila ayatnya tidak memberi isyarat yang tegas. Kesimpulan naskah: pesan dakwah bertema sains perlu jujur tentang batas bukti yang dimilikinya. {ok} ((ck. 51, ck. 52 (abstrak)))
+Dakwah bertema sains berangkat dari keyakinan bahwa wahyu dan alam tidak bertentangan. Bigliardi mengkritik wacana “keajaiban ilmiah Al-Qur'an” yang kerap bergeser menjadi *pseudoscience*. Khoiri dan Sulthoni menambahkan bahwa pengaitan ayat dengan temuan sains tetap berpeluang keliru bila ayatnya tidak memberi isyarat yang tegas. Kesimpulan naskah: pesan dakwah bertema sains perlu jujur tentang batas bukti yang dimilikinya. {ok} ((ck. 53, ck. 54 (abstrak)))
 
 ### c. *YouTube Shorts* sebagai media dakwah
 
-Fitur video vertikal berdurasi singkat di *YouTube*. Marwantika dkk. menunjukkan video pendek dapat meningkatkan keterlibatan Generasi Z dengan pesan moderasi beragama bila dirancang dengan baik. Bagi pendakwah, format ini menuntut argumen yang padat. {ok} ((ck. 53 (abstrak)))
+Fitur video vertikal berdurasi singkat di *YouTube*. Marwantika dkk. menunjukkan video pendek dapat meningkatkan keterlibatan Generasi Z dengan pesan moderasi beragama bila dirancang dengan baik. Bagi pendakwah, format ini menuntut argumen yang padat. {ok} ((ck. 55 (abstrak)))
 
 > [!AKADEMIK] Beda landasan teori dan kajian konseptual
 > Landasan teori adalah teori utama yang digunakan peneliti sebagai pisau analisis. Kajian konseptual berisi konsep pendukung dan dikaitkan dengan ilmu dakwah dan komunikasi. {ok} ((Pedoman hlm. 32))
@@ -83,7 +83,7 @@ Dasar: H.1.b; H.3.
 
 *Pronuntiatio* adalah teknik penyampaian yang mencakup suara, jeda, mimik, dan gerak tubuh. Saya mencatat suara, jeda, mimik, dan gerak tubuh per penanda waktu, lalu melihat elemen argumen mana yang ditegaskan oleh penyampaian itu.
 
-Dasar: H.1.b; ck. 47 Hendrikus {k}; Tabel 1.3 baris Penyampaian.
+Dasar: H.1.b; ck. 49 Hendrikus {k}; Tabel 1.3 baris Penyampaian.
 
 ### T: Jadi penyampaian lisan itu elemen ketujuh?
 
@@ -101,13 +101,13 @@ Dasar: Pedoman hlm. 32 {ok}; H.1 dan H.2.
 
 Enam menurut Wahyu Ilaihi: *da'i*, *mad'u*, materi atau pesan dakwah, media dakwah, efek dakwah, dan metode dakwah. Saya meneliti materi atau pesan dakwahnya (dalam literatur dakwah juga lazim disebut *maddah*). Unsur lain hanya saya bahas sebagai konteks.
 
-Dasar: H.2.a; ck. 50 Ilaihi h. 19–21 {ok}.
+Dasar: H.2.a; ck. 52 Ilaihi h. 19–21 {ok}.
 
 ### T: Apa maksud integrasi sains dan Islam di proposalmu?
 
 Dakwah bertema sains berangkat dari keyakinan bahwa wahyu dan alam tidak bertentangan. Namun, Bigliardi mengkritik wacana “keajaiban ilmiah” yang bergeser menjadi *pseudoscience*. Khoiri dan Sulthoni mengingatkan bahwa pengaitan ayat dengan temuan sains berpeluang keliru bila ayatnya tidak memberi isyarat yang tegas. Jadi pesan dakwah bertema sains perlu jujur tentang batas buktinya.
 
-Dasar: H.2.b; ck. 51, 52 {ok}.
+Dasar: H.2.b; ck. 53, 54 {ok}.
 
 ### T: Mimik dan gerak tubuh itu bukan lisan. Kenapa kamu menyebutnya penyampaian lisan?
 

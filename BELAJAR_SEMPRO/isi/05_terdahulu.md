@@ -5,7 +5,7 @@ kelompok: Kerangka utama
 nomor: Bagian 5 · Kerangka utama
 judul: Tinjauan kajian terdahulu
 sumber-naskah: Naskah: G
-bahan: 04 bagian G, Tabel 1.2, catatan kaki 21–33; Pedoman hlm. 13
+bahan: 04 bagian G, Tabel 1.2, catatan kaki 23–35; Pedoman hlm. 13
 tugas: Sebutkan tiga kelompok kajian terdahulu dan satu nama dari tiap kelompok. Lalu ucapkan kebaruanmu dalam satu kalimat.
 ---
 
@@ -46,7 +46,7 @@ tugas: Sebutkan tiga kelompok kajian terdahulu dan satu nama dari tiap kelompok.
 | 12 | Demirel Ucan & Henderson (2026), *Science & Education* | Menyesuaikan model Toulmin untuk kelas pendidikan agama, karena cara pembuktian agama berbeda dari sains. | Gagasan pembuktian sains dan agama | Kerangka pengajaran, bukan analisis pesan dakwah |
 
 > [!CATATAN]
-> Nomor mengikuti urutan di naskah. Dua kajian lain yang juga memakai Toulmin pada siniar dakwah hanya disebut di catatan kaki 33: Prayogi & Yulianto (2024) dan Aida & Putri (2024). {ok} ((ck. 21–33; sebagian baru dibaca abstraknya))
+> Nomor mengikuti urutan di naskah. Dua kajian lain yang juga memakai Toulmin pada siniar dakwah hanya disebut di catatan kaki 35: Prayogi & Yulianto (2024) dan Aida & Putri (2024). {ok} ((ck. 23–35; sebagian baru dibaca abstraknya))
 
 ## Kalimat kebaruan di naskahmu
 
@@ -63,13 +63,13 @@ tugas: Sebutkan tiga kelompok kajian terdahulu dan satu nama dari tiap kelompok.
 
 Sejauh penelusuran saya, model Toulmin belum diterapkan pada monolog sains-Islam di *YouTube Shorts*. Sebelumnya model ini dipakai untuk tulisan dakwah, ceramah panjang, khutbah Jumat, dan siniar. Objek saya juga memungkinkan melihat dukungan dari dua bidang sekaligus, yaitu sains dan syariat.
 
-Dasar: G paragraf penutup; ck. 33 {ok}; H.1.a. Kalimat terakhir adalah penguat {l}.
+Dasar: G paragraf penutup; ck. 35 {ok}; H.1.a. Kalimat terakhir adalah penguat {l}.
 
 ### T: Hatta sudah menemukan enam elemen pada ceramah Quraish Shihab. Apa bedanya denganmu?
 
 Objek Hatta ceramah panjang. Objek saya monolog satu setengah sampai dua menit bertema sains. Argumennya sangat dipadatkan, dan dukungannya datang dari dua bidang. Saya juga menelaah penyampaian lisan sebagai penopang argumen.
 
-Dasar: G butir 8; ck. 28 {ok}.
+Dasar: G butir 8; ck. 30 {ok}.
 
 ### T: Penelitian mana yang paling dekat dengan penelitianmu?
 
@@ -81,7 +81,7 @@ Dasar: G butir 8.
 
 Karena memakai model yang sama, dan temuannya menjadi pijakan dugaan saya: klaim dan data paling dominan, sedangkan *warrant* dan *qualifier* lebih jarang muncul.
 
-Dasar: G butir 5; I; ck. 25, 54 {ok} (abstrak).
+Dasar: G butir 5; I; ck. 27, 56 {ok} (abstrak).
 
 ### T: Berapa kajian terdahulu yang kamu pakai, dan apa saja jenisnya?
 
@@ -99,4 +99,4 @@ Dasar: Pedoman Bab III memang menyebut kelebihan dan kekurangan {ok}. Jawaban in
 
 Karya dosen FDIKOM saya rujuk di bagian lain, misalnya artikel Wahidin Saputra (2025) di landasan teori. Di daftar dua belas kajian terdahulu memang belum ada. Bila diminta, artikel itu bisa saya pindahkan atau tambahkan ke daftar.
 
-Dasar: H.1.b; ck. 44 {ok}; Pedoman hlm. 13 {ok}. Jawaban ini {l}.
+Dasar: H.1.b; ck. 46 {ok}; Pedoman hlm. 13 {ok}. Jawaban ini {l}.

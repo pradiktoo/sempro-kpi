@@ -29,14 +29,14 @@ tugas: Menurut proposalmu, dakwah yang ideal itu seperti apa? Sebut dua ayatnya 
 ### QS. An-Nahl [16]: 125
 
 > [!AYAT]
-> اُدْعُ اِلٰى سَبِيْلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِيْ هِيَ اَحْسَنُ
+> اُدْعُ إِلَى سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِي هِيَ أَحْسَنُ
 
 **Pokok isinya:** ajaklah manusia ke jalan Tuhan dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan cara yang lebih baik. Terjemahan lengkap versi Kemenag ada di naskahmu.
 
 ### QS. Al-Ahzab [33]: 70
 
 > [!AYAT]
-> يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اتَّقُوا اللّٰهَ وَقُوْلُوْا قَوْلًا سَدِيْدًا
+> يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا
 
 **Pokok isinya:** orang beriman diperintah bertakwa dan mengucapkan perkataan yang benar.
 
@@ -73,7 +73,7 @@ Dasar: ck. 4 Nasution & Musyarrofah h. 133 {ok}; ck. 5 Aziz h. 390, 392–393, 3
 
 *Qaulan sadida* menuntut perkataan yang benar dan tidak memanipulasi fakta. Dalam model Toulmin, hal itu bisa diamati lewat modalitas dan sanggahan: apakah penutur menyatakan klaimnya sepasti buktinya, dan apakah ia menyebut pengecualiannya. Naskah saya menyebut ketepatan argumen sejalan dengan *qaulan sadida* dan *qaulan baligha*.
 
-Dasar: H.1.b; ck. 46 Ilaihi h. 172–173, 187–188 {ok}. Penghubungan ke modalitas dan sanggahan adalah {l}.
+Dasar: H.1.b; ck. 48 Ilaihi h. 172–173, 187–188 {ok}. Penghubungan ke modalitas dan sanggahan adalah {l}.
 
 ### T: Tafsir ayatnya kamu ambil dari mana?
 

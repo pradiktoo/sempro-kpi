@@ -55,7 +55,7 @@ if os.path.exists(TOC_PAGES_PATH):
     with open(TOC_PAGES_PATH, "r", encoding="utf-8") as f:
         page_lookup.update(json.load(f))
 
-def parse_inline_runs(text, font_size_half_pts=24, force_bold=False, force_italic=False, font_name="Times New Roman"):
+def parse_inline_runs(text, font_size_half_pts=24, force_bold=False, force_italic=False, font_name="Times New Roman", rtl=False):
     # tanda * di dalam `...` (mis. nama akun yang disamarkan) dijaga agar tidak terbaca sebagai tebal/miring
     text = re.sub(r"`([^`]+)`", lambda m: "*" + m.group(1).replace("*", "\ue000") + "*", text)
     fn_split_re = re.compile(r"(\[\^\d+\])")
@@ -66,7 +66,22 @@ def parse_inline_runs(text, font_size_half_pts=24, force_bold=False, force_itali
         if not txt:
             return ""
         txt = txt.replace("\ue000", "*")
+        # Pastikan simbol salawat (U+FDFA) dalam teks Latin memakai font Arab agar tidak menjadi kotak
+        if not rtl and "\ufdfa" in txt:
+            parts = re.split(r"(\ufdfa)", txt)
+            out = []
+            for p in parts:
+                if not p:
+                    continue
+                if p == "\ufdfa":
+                    rpr_ar = f'<w:rFonts w:ascii="Traditional Arabic" w:hAnsi="Traditional Arabic" w:cs="Traditional Arabic"/><w:sz w:val="{font_size_half_pts}"/><w:szCs w:val="{font_size_half_pts}"/><w:rtl/><w:lang w:bidi="ar-SA"/>'
+                    out.append(f'<w:r><w:rPr>{rpr_ar}</w:rPr><w:t xml:space="preserve">{escape(p)}</w:t></w:r>')
+                else:
+                    out.append(emit_run(p, is_b, is_i))
+            return "".join(out)
         rpr = f'<w:rFonts w:ascii="{font_name}" w:hAnsi="{font_name}" w:cs="{font_name}"/><w:sz w:val="{font_size_half_pts}"/><w:szCs w:val="{font_size_half_pts}"/>'
+        if rtl:
+            rpr += '<w:rtl/><w:lang w:bidi="ar-SA"/>'
         if is_b:
             rpr += "<w:b/><w:bCs/>"
         if is_i:
@@ -422,7 +437,7 @@ for raw_line in main_lines:
     elif line.startswith("*Sumber:"):
         main_body_elements.append(make_p(parse_inline_runs(line, 20, False, True), align="center", line_spacing=240, space_before=60, space_after=160))
     elif re.search(r"[\u0600-\u06FF]", line):
-        main_body_elements.append(make_p(parse_inline_runs(line.strip(), 32, False, False, "Traditional Arabic"), align="right", line_spacing=360, space_before=140, space_after=120, left=360, right=120))
+        main_body_elements.append(make_p(parse_inline_runs(line.strip(), 32, False, False, "Traditional Arabic", rtl=True), align="start", line_spacing=360, space_before=140, space_after=120, left=120, right=120, extra_ppr="<w:bidi/>"))
     elif line.startswith("> "):
         q_txt = line[2:].strip()
         main_body_elements.append(make_p(parse_inline_runs(q_txt, 22), align="both", line_spacing=240, space_before=60, space_after=140, left=720, right=360))

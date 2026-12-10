@@ -272,10 +272,10 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | --- | --- |
 | Nasution & Musyarrofah (2021) | Merinci tiga cara berdakwah dalam QS. An-Nahl 125. Catatan kaki 4. |
 | Kemp, Digital 2026 | Jangkauan iklan YouTube di Indonesia 151 juta, 65,5% pengguna internet. Catatan kaki 8. |
-| Marwantika dkk. (2026) | Minat dan produksi video pendek moderasi beragama di kalangan Gen Z meningkat 2019–2024. Catatan kaki 9. |
-| Rosfiani dkk. (2026) | Sebagian Gen Z meragukan kedalaman dakwah yang terlalu ringkas. Penelitiannya tentang TikTok. Catatan kaki 10. |
-| Bigliardi (2017) | Klaim “keajaiban ilmiah” digolongkan pseudoscience. Catatan kaki 11 dan 51. |
-| Khoiri & Sulthoni (2024) | Pengaitan ayat dengan sains berpeluang keliru bila ayat tidak memberi isyarat tegas. Catatan kaki 52. |
+| Marwantika dkk. (2026) | Minat dan produksi video pendek moderasi beragama di kalangan Gen Z meningkat 2019–2024. Catatan kaki 10. |
+| Rosfiani dkk. (2026) | Sebagian Gen Z meragukan kedalaman dakwah yang terlalu ringkas. Penelitiannya tentang TikTok. Catatan kaki 11. |
+| Bigliardi (2017) | Klaim “keajaiban ilmiah” digolongkan pseudoscience. Catatan kaki 12 dan 53. |
+| Khoiri & Sulthoni (2024) | Pengaitan ayat dengan sains berpeluang keliru bila ayat tidak memberi isyarat tegas. Catatan kaki 54. |
 | Toulmin (2003) | The Uses of Argument. Enam elemen hlm. 90–97; backing antarbidang hlm. 96; asal sebutan “model Toulmin” hlm. vii–viii. |
 | Schuetz | Entri teori argumentasi di Ensiklopedia Teori Komunikasi. Sentralitas penalaran bagi teori komunikasi. Halaman belum dicek ke buku. |
 | Băiaș (2025) | Menelaah keterbatasan model Toulmin dalam kajian retorika, hlm. 23–25. |
@@ -285,7 +285,7 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Guilfoyle dkk. (2023) | Siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya. Dasar dugaan warrant. |
 | Aziz (2016) | Ilmu Dakwah. Definisi dakwah h. 19; seruan/ajakan h. 6, 17–18; metode QS. An-Nahl 125 h. 390, 392–393, 397. |
 | Ilaihi (2010) | Komunikasi Dakwah. Enam unsur dakwah h. 19–21; qaulan baligha h. 172–173; qaulan sadida h. 187–188. |
-| Creswell & Creswell (2023) | Research Design ed. ke-6. The Constructivist Worldview h. 9–10 (paradigma konstruktivisme, catatan kaki 55). |
-| Sugiyono (2022) | Metode Penelitian Kualitatif. Observasi pasif/nonpartisipan h. 106–107 dan studi dokumen h. 124 (catatan kaki 56). |
-| Abdussamad (2021) | Peneliti sebagai instrumen h. 141; Miles dan Huberman h. 176; ketekunan pengamatan h. 189 (catatan kaki 57–59). |
-| Susanto dkk. (2023) | Triangulasi sumber dan teori, h. 56–57 (catatan kaki 60). |
+| Creswell & Creswell (2023) | Research Design ed. ke-6. The Constructivist Worldview h. 9–10 (paradigma konstruktivisme, catatan kaki 57). |
+| Sugiyono (2022) | Metode Penelitian Kualitatif. Observasi pasif/nonpartisipan h. 106–107 dan studi dokumen h. 124 (catatan kaki 58). |
+| Abdussamad (2021) | Peneliti sebagai instrumen h. 141; Miles dan Huberman h. 176; ketekunan pengamatan h. 189 (catatan kaki 59–61). |
+| Susanto dkk. (2023) | Triangulasi sumber dan teori, h. 56–57 (catatan kaki 62). |
