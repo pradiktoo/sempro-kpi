@@ -22,7 +22,7 @@ tugas: Jelaskan hubungan Aristoteles dan Toulmin di penelitianmu. Lalu sebut ena
 
 | Rujukan | Dipakai untuk | Status |
 | --- | --- | --- |
-| Aristoteles | Retorika adalah kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi. | {k} ((ck. 44)) |
+| Aristoteles | Retorika adalah kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi. | {ok} ((ck. 44, h. 19)) |
 | Dori Wuwur Hendrikus | Retorika sebagai seni berbicara. *Monologika* adalah cabang yang membahas pidato tunggal di hadapan khalayak. | {k} ((ck. 45)) |
 | Wahidin Saputra (2025) | Ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Argumen di ceramah itu ditata dengan struktur yang logis dan persuasif. | {ok} ((ck. 46, hlm. 126)) |
 | Shannon Pappas (2024) | Model Toulmin dipakai di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif. | {ok} ((ck. 47)) |

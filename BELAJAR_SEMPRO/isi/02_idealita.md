@@ -21,7 +21,7 @@ tugas: Menurut proposalmu, dakwah yang ideal itu seperti apa? Sebut dua ayatnya 
 ## Rantai idealita di naskahmu, empat langkah
 
 > [!LANGKAH]
-> 1. **Dakwah berarti mengajak.** Kata dakwah berasal dari bahasa Arab *da'a, yad'u, da'watan*: menyeru, memanggil, mengajak. Moh. Ali Aziz mendefinisikannya sebagai kegiatan peningkatan iman menurut syariat Islam. Keberhasilannya banyak ditentukan oleh cara *da'i* menyampaikan pesan. {k} ((ck. 1 Munawwir)) {ok} ((ck. 2 Aziz h. 19))
+> 1. **Dakwah berarti mengajak.** Kata dakwah berasal dari bahasa Arab *da'a, yad'u, da'watan*: menyeru, memanggil, mengajak. Moh. Ali Aziz mendefinisikannya sebagai kegiatan peningkatan iman menurut syariat Islam. Keberhasilannya banyak ditentukan oleh cara *da'i* menyampaikan pesan. {ok} ((ck. 1 Munawwir h. 406–407)) {ok} ((ck. 2 Aziz h. 19))
 > 2. **Al-Qur'an memberi tiga cara.** *Bil-hikmah* (dengan hikmah), *al-mau'izhah al-hasanah* (nasihat yang baik), *al-mujadalah* (berdebat dengan cara yang lebih baik). Cara pertama menuntut dalil dan pengetahuan yang benar. Cara ketiga menuntut argumen yang kuat serta disampaikan secara santun. {ok} ((ck. 4 Nasution & Musyarrofah h. 133; ck. 5 Aziz h. 390, 392–393, 397))
 > 3. **Pandai bicara harus disertai jujur.** *Qaulan sadida* berarti perkataan yang benar dan lurus. Pendakwah tidak dibenarkan memanipulasi fakta demi meraih simpati. {ok} ((ck. 6 Qur'an Kemenag))
 > 4. **Benar saja belum cukup, harus sampai.** *Qaulan baligha* berarti perkataan yang fasih, jelas maknanya, dan tepat mengenai sasaran. {ok} ((ck. 7 Ilaihi h. 172–173, 187–188))

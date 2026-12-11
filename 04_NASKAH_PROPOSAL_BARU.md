@@ -413,7 +413,7 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 
 ### Catatan Kaki (*Footnotes*)
 
-[^1]: Ahmad Warson Munawwir, *Kamus Al-Munawwir Arab-Indonesia Terlengkap* (Surabaya: Pustaka Progresif, 1997), h. 406. [PERLU VERIFIKASI: halaman diambil dari skripsi lain, belum dicek di kamusnya]
+[^1]: Ahmad Warson Munawwir, *Kamus Al-Munawwir Arab-Indonesia Terlengkap* (Surabaya: Pustaka Progresif, 1997), h. 406–407.
 [^2]: Moh. Ali Aziz, *Ilmu Dakwah*, Edisi Revisi (Jakarta: Kencana, 2016), h. 19.
 [^3]: Kementerian Agama Republik Indonesia, *Qur'an Kemenag*, QS. An-Nahl [16]: 125, `https://quran.kemenag.go.id`, diakses 13 November 2026.
 [^4]: Mutia El Ilmi Putri Nasution dan Umi Musyarrofah, “Metode Dakwah Para Da'i pada Program ‘Cahaya Hati Indonesia’ di iNews TV,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 1, no. 2 (2021): 133.
@@ -456,7 +456,7 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^41]: Janice Schuetz, “Argumentation Theories,” h. 41; Cosmin-Constantin Băiaș, “Analysis and Evaluation of Toulmin's Model of Practical Argumentation,” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 23–25.
 [^42]: Stephen E. Toulmin, *The Uses of Argument*, h. 90–97.
 [^43]: Stephen E. Toulmin, *The Uses of Argument*, h. 96.
-[^44]: Aristoteles, *Retorika: Seni Berbicara* (Yogyakarta: Basabasi, 2018), h. 17. [PERLU VERIFIKASI: buka bukunya]
+[^44]: Aristoteles, *Retorika: Seni Berbicara* (Yogyakarta: Basabasi, 2018), h. 19.
 [^45]: Dori Wuwur Hendrikus, *Retorika: Terampil Berpidato, Berdiskusi, Berargumentasi, Bernegosiasi* (Yogyakarta: Kanisius, 2009), h. 14–16. [PERLU VERIFIKASI: buka bukunya]
 [^46]: Wahidin Saputra, “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric,” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 126.
 [^47]: Shannon Pappas, “Birds Are Not Real: Exploring the Toulmin Model of Argumentation,” *Communication Teacher* 38, no. 2 (2024): 105–110.

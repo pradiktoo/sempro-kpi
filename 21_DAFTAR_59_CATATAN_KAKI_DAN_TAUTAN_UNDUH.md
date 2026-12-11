@@ -2,7 +2,7 @@
 
 Versi PDF untuk ditandai sendiri: `21_DAFTAR_59_CATATAN_KAKI_DAN_TAUTAN_UNDUH.pdf`. Sejak 14 November 21.18 PDF itu dibangun dari berkas ini dengan `python tools/buat_pdf_daftar_21.py`, jadi isinya sama. Di PDF, Bagian B (yang perlu Dito verifikasi) ditaruh paling depan.
 
-Hitungan: **59 beres, 4 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tinggal **4**: 4 catatan kaki itu (`1, 44, 45, 49`) pada 3 buku fisik. Empat penanda Schuetz (`38, 39, 41`, dan pustaka no. 35) resmi ditutup pada 11 Desember 2026 (log `42`) dengan verifikasi visual langsung atas PDF edisi asli bahasa Inggris (*Encyclopedia of Communication Theory*, Vol. 1, SAGE Publications, 2009). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 11 Desember 2026 (log `42`): 63 catatan kaki, 49 pustaka, 4 penanda.
+Hitungan: **61 beres, 2 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tinggal **2**: 2 catatan kaki itu (`45, 49`) pada **1 buku fisik saja** (Hendrikus, *Retorika*). Empat penanda Schuetz (`38, 39, 41`, dan pustaka no. 35) ditutup pada 11 Desember 2026 (log `42`), diikuti penutupan `1` (Munawwir, `h. 406–407`) dan `44` (Aristoteles Basabasi, `h. 19`) lewat verifikasi visual PDF pindaian di `referensi_fulltext\` pada hari yang sama (log `43`). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 11 Desember 2026 (log `43`): 63 catatan kaki, 49 pustaka, 2 penanda.
 
 **Nomor bergeser tiga kali:** (1) 14 November 23.54 (log `38`, tambah ck. Afifah/Pramesti), (2) 1 Desember 2026 (log `40`, tambah ck. Sugiyono 2022), (3) 10 Desember 2026 (log `41`, tambah ck. 9 Sherman/YouTube Official Blog 2024 dan ck. 13 Tim Cek Fakta Kompas.com 2022 sehingga nomor lama 9–11 menjadi 10–12 dan nomor lama 12–61 menjadi 14–63). Log `42` (11 Desember 2026) tidak menggeser nomor catatan kaki. Nama berkas ini tetap memakai angka 59 supaya tautan di berkas lain tidak putus. Singkatan halaman mengikuti naskah, yaitu "h.".
 
@@ -13,7 +13,7 @@ Hitungan: **59 beres, 4 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tin
 
 | No | Sumber | Status | Tautan | Catatan |
 |---|---|---|---|---|
-| 1 | Munawwir, Kamus Al-Munawwir (1997), h. 406 | **BELUM** | – | Buku cetak: perlu foto entri da'a |
+| 1 | Munawwir, Kamus Al-Munawwir (1997), h. 406–407 | Beres | https://archive.org/details/kamus-al-munawwir-ahmad-alfajri_202008 | Log 43: dicek visual h. 406–407 (entri da'a & da'wah) di referensi_fulltext/Munawwir_1997_Kamus_Al_Munawwir.pdf (pindaian tanpa kolofon) |
 | 2 | Aziz, Ilmu Dakwah (2016), h. 19 | Beres | – | Pindaian buku di FOTO BUKU REFERENSI/Pindai dokumen20261201_130132.pdf |
 | 3 | Qur'an Kemenag, QS. An-Nahl 125 | Beres | https://quran.kemenag.go.id | Teks Arab diperbaiki log 41 |
 | 4 | Nasution & Musyarrofah (2021), h. 133 | Beres | https://doi.org/10.15408/interaksi.v1i2.23889 | PDF dibaca 13 Nov |
@@ -56,7 +56,7 @@ Hitungan: **59 beres, 4 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tin
 | 41 | Schuetz, h. 41; Băiaș (2025), h. 23–25 | Beres | https://sc.upt.ro/attachments/article/854/01_02_Baias%20.pdf | Keduanya beres (Log 42: Schuetz h. 41 dicek visual di PDF; Băiaș h. 23–25) |
 | 42 | Toulmin, h. 90–97 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
 | 43 | Toulmin, h. 96 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
-| 44 | Aristoteles, Retorika (Basabasi 2018), h. 17 | **BELUM** | – | Buku cetak: perlu foto definisi retorika |
+| 44 | Aristoteles, Retorika (Basabasi 2018), h. 19 | Beres | https://archive.org/details/retorika-seni-berbicara-aristoteles-sfile.-mobi | Log 43: koreksi dari h. 17 ke h. 19, dicek visual di referensi_fulltext/Aristoteles_2018_Retorika_Seni_Berbicara_Basabasi.pdf (pindaian tanpa kolofon) |
 | 45 | Hendrikus, Retorika (2009), h. 14–16 | **BELUM** | – | Buku cetak: perlu foto definisi retorika, monologika |
 | 46 | Saputra (2025), h. 126 | Beres | https://journal.uinjkt.ac.id/interaksi/article/view/49090 | PDF dibaca 13 Nov |
 | 47 | Pappas (2024) | Beres | https://doi.org/10.1080/17404622.2023.2300702 | Berbayar. PDF di referensi_fulltext/Pappas_2024_CommunicationTeacher.pdf |
@@ -79,14 +79,12 @@ Hitungan: **59 beres, 4 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tin
 
 ## B. Yang perlu Dito verifikasi
 
-### B.1 Foto buku untuk 4 penanda yang tersisa
+### B.1 Foto buku untuk 2 penanda yang tersisa
 
-Lima buku lain sudah tuntas: Aziz, Ilaihi, pengganti Arbi/Jumroni lewat Creswell & Creswell (2023) dan Sugiyono (2022) pada 1 Desember 2026 (log `40`), serta Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log `42`). Tinggal **tiga buku fisik** di bawah ini:
+Tujuh buku lain sudah tuntas: Aziz, Ilaihi, Creswell & Creswell (2023), dan Sugiyono (2022) pada 1 Desember 2026 (log `40`), Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log `42`), serta Munawwir (1997, h. 406–407) dan Aristoteles (Basabasi, 2018, h. 19) pada 11 Desember 2026 (log `43`). Tinggal **satu buku fisik** di bawah ini:
 
 | Buku | Yang difoto | Menutup | Tempat dan nomor panggil | Cocokkan di halaman hak cipta |
 |---|---|---|---|---|
-| Munawwir, Kamus Al-Munawwir (1997) | Entri da'a (naskah: h. 406) | 1 | FDIKOM: R492.703 MUN k, 2 eksemplar. Pusat: tidak ada | Nama penerbit: naskah "Pustaka Progresif", katalog "Pustaka Progresia" |
-| Aristoteles, Retorika: Seni Berbicara (Basabasi, 2018) | Definisi retorika (naskah: h. 17) | 44 | Tidak ada di Pusat dan FDIKOM. Tercatat di Perpusnas. Edisi lain (Anak Hebat Indonesia, 2024) di Perpustakaan FAH: 808 ARI r | Keputusan Dito dulu: tetap Aristoteles atau pindah ke buku pengganti (`24` Bagian 8.3, misalnya Rakhmat 2021 di Pusat: 808.51 RAK r) |
 | Hendrikus, Retorika (Kanisius) | Definisi retorika dan monologika (naskah: h. 14–16); teknik penyampaian (naskah: h. 61–65) | 45, 49 | FDIKOM: 808.5 HEN r (tercatat 2005). Pusat: 808 HEN r (tercatat 1991) | Tahun: naskah menulis 2009. Tahun dan halaman mengikuti eksemplar yang difoto |
 
 ### B.2 Yang dicek sendiri, bukan buku

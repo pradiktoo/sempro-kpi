@@ -5,17 +5,17 @@ kelompok: Pegangan
 nomor: Bagian 13 · Pegangan
 judul: Peta rujukan: siapa dipakai untuk apa
 sumber-naskah: Naskah: catatan kaki dan K
-bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 40; berkas 41; berkas 42
+bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 40; berkas 41; berkas 42; berkas 43
 ---
 
 > [!INTI]
-> Naskahmu memuat enam puluh tiga catatan kaki dan empat puluh sembilan pustaka. Lima puluh sembilan catatan kaki sudah dicek ke sumbernya. Empat catatan kaki belum, menyangkut tiga buku. Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk tiga buku sisa itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
+> Naskahmu memuat enam puluh tiga catatan kaki dan empat puluh sembilan pustaka. Enam puluh satu catatan kaki sudah dicek ke sumbernya. Tinggal dua catatan kaki yang belum, keduanya dari satu buku saja (Hendrikus). Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk buku Hendrikus itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
 
 ## Untuk idealita dan konsep dakwah
 
 | Rujukan | Dipakai untuk | Catatan kaki | Status |
 | --- | --- | --- | --- |
-| Munawwir, *Kamus Al-Munawwir* (1997) | Arti kata dakwah | 1 | {k} |
+| Munawwir, *Kamus Al-Munawwir* (1997) | Arti kata dakwah (h. 406–407) | 1 | {ok} |
 | Aziz, *Ilmu Dakwah* (2016) | Definisi dakwah (h. 19); seruan/ajakan (h. 6, 17–18); *bil-hikmah* dan *mujadalah* (h. 390, 392–393, 397) | 2, 5, 51 | {ok} |
 | *Qur'an Kemenag* | QS. An-Nahl 125 dan Al-Ahzab 70 | 3, 6 | {ok} |
 | Nasution & Musyarrofah (2021) | Tiga cara berdakwah | 4 | {ok} |
@@ -43,7 +43,7 @@ bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 4
 | Toulmin, *The Uses of Argument* (2003) | Seluruh model: kritik silogisme, analogi hukum, enam elemen, *backing* antarbidang, asal sebutan “model Toulmin” | 22, 36, 37, 40, 42, 43 | {ok} |
 | Schuetz, dalam *Encyclopedia of Communication Theory* (2009) | Posisi teori argumentasi dalam ilmu komunikasi (h. 44–45); adaptasi & batas diagram Toulmin (h. 41); daftar bacaan Toulmin (h. 45) | 38, 39, 41 | {ok} |
 | Băiaș (2025) | Keterbatasan model Toulmin | 41 | {ok} |
-| Aristoteles, *Retorika* (Basabasi, 2018) | Definisi retorika | 44 | {k} |
+| Aristoteles, *Retorika* (Basabasi, 2018) | Definisi retorika (h. 19) | 44 | {ok} |
 | Hendrikus, *Retorika* | Seni berbicara, *monologika*, *pronuntiatio* | 45, 49 | {k} |
 | Saputra (2025) | Lima kanon pada ceramah KH. Zainuddin MZ | 46 | {ok} |
 | Pappas (2024) | Toulmin di kelas *public speaking* | 47 | {ok} |
@@ -60,12 +60,10 @@ bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 4
 | Susanto, Risnita & Jailani (2023) | Triangulasi (h. 56–57) | 62 | {ok} |
 | Buku Pedoman FDIKOM (2024) | Sistematika enam bab (h. 28) | 63 | {ok} |
 
-## Tiga buku sisa yang harus kamu buka sendiri
+## Satu buku sisa yang harus kamu buka sendiri
 
-Lima buku lain sudah beres: Aziz, Ilaihi, pengganti Arbi/Jumroni lewat Creswell & Creswell (2023) dan Sugiyono (2022) pada 1 Desember 2026 (log 40), serta Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log 42). Tinggal tiga buku di bawah ini:
+Tujuh buku lain sudah beres: Aziz, Ilaihi, Creswell & Creswell (2023), dan Sugiyono (2022) pada 1 Desember 2026 (log 40); Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log 42); serta Munawwir (1997, h. 406–407) dan Aristoteles (Basabasi, 2018, h. 19) pada 11 Desember 2026 (log 43). Tinggal satu buku di bawah ini:
 
 | Buku | Yang dicari | Tempat menurut katalog |
 | --- | --- | --- |
-| Munawwir, *Kamus Al-Munawwir* | Entri *da'a* (h. 406) | Perpustakaan FDIKOM (R492.703 MUN k) |
-| Aristoteles, *Retorika* (Basabasi) | Definisi retorika | Tidak ada di Pusat/FDIKOM. Calon pengganti ada di log 24 (misalnya Rakhmat 2021 di Pusat: 808.51 RAK r). |
 | Hendrikus, *Retorika* | Definisi retorika dan *monologika* (h. 14–16); teknik penyampaian (h. 61–65) | Perpustakaan FDIKOM (808.5 HEN r) dan Pusat (808 HEN r). Cocokkan tahun cetaknya. |
