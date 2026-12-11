@@ -139,3 +139,15 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 1. Atas arahan dan ACC Dito (10.59 WIB), dua penanda tambahan ditutup lewat verifikasi visual PDF pindaian Internet Archive yang kini diarsipkan di `referensi_fulltext\` (log `43`): (a) `[^1]` Ahmad Warson Munawwir (*Kamus Al-Munawwir*, 1997) dikoreksi ke **`h. 406–407`** (`Munawwir_1997_Kamus_Al_Munawwir.pdf`); (b) `[^44]` Aristoteles (*Retorika: Seni Berbicara*, Basabasi 2018 — Opsi B pilihan Dito) dikoreksi dari `h. 17` ke **`h. 19`** (`Aristoteles_2018_Retorika_Seni_Berbicara_Basabasi.pdf`). Kedua pindaian tidak menyertakan halaman kolofon.
 2. Untuk `[^45]` dan `[^49]` (Dori Wuwur Hendrikus, *Retorika*), Dito memilih **Jalur 3**: keduanya tetap dipertahankan tanpa diubah dulu menunggu foto fisik di Perpustakaan FDIKOM (`808.5 HEN r`) atau Pusat (`808 HEN r`).
 3. Angka naskah terkini: **63 catatan kaki, 49 pustaka (77,6%–79,6% terbit 2022–2026; 8 buku teks), 5 tabel, 3 gambar, sisa hanya 2 penanda `[PERLU VERIFIKASI]` pada 1 buku fisik** (`[^45]` & `[^49]` Hendrikus). Berkas `21`, `BELAJAR_SEMPRO\`, `00`, dan `.docx` ikut diselaraskan.
+
+## P. Arahan 11 Desember 2026, 11.47 WIB (Audit Seluruh Skill dan Perbaikan Kecil)
+
+1. Dito meminta folder dicek ulang dan seluruh proposal diaudit dengan skill yang terdaftar; hal kecil di naskah boleh langsung dirapikan, asalkan dilaporkan apa yang perlu diubah dan apa yang diubah.
+2. Empat perbaikan kecil diterapkan Claude (log `44`): G butir 6 "ia" → "Arkan"; G butir 8 "Kajian ini" → "Kajian Hatta"; H.1.b "KH." → "K.H." (judul artikel Saputra di pustaka dan `[^46]` tetap "KH."); `[^54]` diberi halaman 26–43. Isi lain tidak berubah.
+3. Angka naskah tetap: **63 catatan kaki, 49 pustaka, 5 tabel, 3 gambar, 44 halaman B5, 2 penanda `[PERLU VERIFIKASI]`** (Hendrikus `[^45]` dan `[^49]`).
+
+## Q. Arahan 11 Desember 2026, 12.06 WIB (Tampilan dan Estetika)
+
+1. Dito meminta tampilan proposal dirapikan, kata yang tidak perlu dibuang (termasuk di catatan kaki), lalu dilaporkan dan dibuatkan PDF.
+2. Diterapkan Claude (log `45`): sampul dipenggal rapi; kepala kolom Tabel 1.1 menjadi "Judul Video"; keterangan berulang di `[^16]` dan `[^20]` dibuang; "bertagar" ditambahkan di C; tinggi baris ayat dikunci 28 pt di `tools/build_docx.py`.
+3. Huruf Traditional Arabic tidak terpasang di laptop Dito. Disarankan memasang *Arabic Supplemental Fonts* Windows dan memperbarui daftar isi di Word (Ctrl+A, F9) sebelum mencetak atau mengekspor PDF resmi.

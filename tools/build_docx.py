@@ -120,7 +120,7 @@ def parse_inline_runs(text, font_size_half_pts=24, force_bold=False, force_itali
                 xml_runs.append(emit_run(leaf, is_b, is_i))
     return "".join(xml_runs)
 
-def make_p(runs_xml, align="both", line_spacing=360, space_before=0, space_after=120, first_line=0, left=0, right=0, hanging=0, page_break_before=False, keep_next=False, p_style=None, outline_lvl=None, extra_ppr=""):
+def make_p(runs_xml, align="both", line_spacing=360, space_before=0, space_after=120, first_line=0, left=0, right=0, hanging=0, page_break_before=False, keep_next=False, p_style=None, outline_lvl=None, extra_ppr="", line_rule="auto"):
     ppr = []
     if p_style:
         ppr.append(f'<w:pStyle w:val="{p_style}"/>')
@@ -132,7 +132,7 @@ def make_p(runs_xml, align="both", line_spacing=360, space_before=0, space_after
         ppr.append(f'<w:outlineLvl w:val="{outline_lvl}"/>')
     if extra_ppr:
         ppr.append(extra_ppr)
-    ppr.append(f'<w:spacing w:before="{space_before}" w:after="{space_after}" w:line="{line_spacing}" w:lineRule="auto"/>')
+    ppr.append(f'<w:spacing w:before="{space_before}" w:after="{space_after}" w:line="{line_spacing}" w:lineRule="{line_rule}"/>')
     ind = []
     if left:
         ind.append(f'w:left="{left}"')
@@ -437,7 +437,7 @@ for raw_line in main_lines:
     elif line.startswith("*Sumber:"):
         main_body_elements.append(make_p(parse_inline_runs(line, 20, False, True), align="center", line_spacing=240, space_before=60, space_after=160))
     elif re.search(r"[\u0600-\u06FF]", line):
-        main_body_elements.append(make_p(parse_inline_runs(line.strip(), 32, False, False, "Traditional Arabic", rtl=True), align="start", line_spacing=360, space_before=140, space_after=120, left=120, right=120, extra_ppr="<w:bidi/>"))
+        main_body_elements.append(make_p(parse_inline_runs(line.strip(), 32, False, False, "Traditional Arabic", rtl=True), align="start", line_spacing=560, line_rule="exact", space_before=140, space_after=120, left=120, right=120, extra_ppr="<w:bidi/>"))  # tinggi baris ayat dikunci 28 pt agar halaman tidak bergeser bila huruf Arab di komputer lain berbeda (log 45)
     elif line.startswith("> "):
         q_txt = line[2:].strip()
         main_body_elements.append(make_p(parse_inline_runs(q_txt, 22), align="both", line_spacing=240, space_before=60, space_after=140, left=720, right=360))
@@ -473,7 +473,8 @@ def _c(txt, bold=False, before=0, after=0):
     return make_p(parse_inline_runs(txt, 24, bold), align="center", line_spacing=240, space_before=before, space_after=after)
 front_elements.append(make_p(wrap_bookmark(parse_inline_runs("ANALISIS STRUKTUR ARGUMENTASI PESAN DAKWAH PROFESOR AGUSTINO ZULYS TENTANG SAINS DAN ISLAM DI *YOUTUBE SHORTS*", 24, True), 1, "_TocCover"), align="center", line_spacing=240, space_before=240, space_after=480))
 front_elements.append(_c("PROPOSAL SKRIPSI", True, 0, 240))
-front_elements.append(_c("Diajukan untuk Memenuhi Salah Satu Syarat Seminar Proposal Skripsi", False, 0, 600))
+front_elements.append(_c("Diajukan untuk Memenuhi Salah Satu Syarat", False, 0, 0))
+front_elements.append(_c("Seminar Proposal Skripsi", False, 0, 600))
 front_elements.append(make_p(make_drawing_inline("rIdLogo", 101, "Logo UIN Jakarta", 1250000, 1210000), align="center", line_spacing=240, space_before=0, space_after=600))
 front_elements.append(_c("Dosen Pembimbing:", False, 0, 0))
 front_elements.append(_c(DOSEN_PEMBIMBING, True, 0, 480))
@@ -481,9 +482,11 @@ front_elements.append(_c("Disusun Oleh:", False, 0, 0))
 front_elements.append(_c("MOCH. PRADIKTO SATRIA RAMADHAN", True, 0, 0))
 front_elements.append(_c("NIM: 11230510000108", True, 0, 900))
 front_elements.append(_c("PEMINATAN *PUBLIC SPEAKING*", True, 0, 0))
-front_elements.append(_c("PROGRAM STUDI KOMUNIKASI DAN PENYIARAN ISLAM", True, 0, 0))
+front_elements.append(_c("PROGRAM STUDI", True, 0, 0))
+front_elements.append(_c("KOMUNIKASI DAN PENYIARAN ISLAM", True, 0, 0))
 front_elements.append(_c("FAKULTAS DAKWAH DAN ILMU KOMUNIKASI", True, 0, 0))
-front_elements.append(_c("UNIVERSITAS ISLAM NEGERI SYARIF HIDAYATULLAH JAKARTA", True, 0, 0))
+front_elements.append(_c("UNIVERSITAS ISLAM NEGERI", True, 0, 0))
+front_elements.append(_c("SYARIF HIDAYATULLAH JAKARTA", True, 0, 0))
 front_elements.append(_c("1448 H / 2026 M", True, 0, 0))
 
 # DAFTAR ISI (Native Word Table of Contents SDT + TOC field + dot leaders)

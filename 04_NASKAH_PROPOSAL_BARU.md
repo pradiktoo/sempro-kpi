@@ -80,11 +80,11 @@ Berdasarkan latar belakang di atas, peneliti mengidentifikasi beberapa masalah s
 
 Penelitian ini difokuskan pada struktur argumentasi pesan dakwah Profesor Agustino Zulys di *YouTube Shorts*. Analisis diarahkan pada enam elemen model Toulmin, yaitu *claim*, *data*, *warrant*, *backing*, *qualifier*, dan *rebuttal*. Penelitian ini juga mengamati penyampaian lisan sejauh menopang argumen. Suntingan visual, seperti teks layar, ilustrasi, dan sisipan *meme*, tidak dianalisis karena dikerjakan oleh tim penyunting. Dampak video terhadap keimanan atau sikap penonton juga tidak diteliti.
 
-Objek penelitian dibatasi pada lima video `#BehindTheScience` di kanal `@agustinozulys730`. Kelima video dipilih secara *purposive* per 9 November 2026 dengan tiga kriteria. Video harus membahas persinggungan sains dan ajaran Islam, memiliki tayangan tertinggi pada segmen itu, serta memuat monolog argumentatif yang utuh. Rincian kelima video disajikan pada Tabel 1.1.
+Objek penelitian dibatasi pada lima video bertagar `#BehindTheScience` di kanal `@agustinozulys730`. Kelima video dipilih secara *purposive* per 9 November 2026 dengan tiga kriteria. Video harus membahas persinggungan sains dan ajaran Islam, memiliki tayangan tertinggi pada segmen itu, serta memuat monolog argumentatif yang utuh. Rincian kelima video disajikan pada Tabel 1.1.
 
 **Tabel 1.1 Daftar Konten *YouTube Shorts* Profesor Agustino Zulys yang Akan Diteliti**
 
-| Kode | Judul Video *YouTube Shorts* (`@agustinozulys730`) | Tanggal Unggah | Durasi | Tayangan | *Likes* | Komentar |
+| Kode | Judul Video | Tanggal Unggah | Durasi | Tayangan | *Likes* | Komentar |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **V1** | *Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?* | 7 Apr 2026 | 02:06 | 5.548.106 | 95.895 | 5,2 rb |
 | **V2** | *Secara Sains Modern, Isra' Mi'raj Memang Terdengar Mustahil* | 20 Jun 2026 | 02:10 | 3.246.730 | 184.799 | 8,2 rb |
@@ -149,11 +149,11 @@ Peneliti menelaah dua belas kajian terdahulu untuk menemukan persamaan, perbedaa
 
 5. **Kelima**, skripsi Kotangenia Al-Farobi (FITK UIN Jakarta, 2026) yang menilai argumentasi berbasis Toulmin pada bagian pembahasan dua puluh satu skripsi berbahasa Inggris.[^27] Ia menemukan *claim* dan *data* paling dominan, sedangkan *warrant* dan *qualifier* lebih jarang muncul. Persamaannya terletak pada model yang dipakai. Perbedaannya, Al-Farobi mengkaji tulisan akademik, sedangkan penelitian ini mengkaji tuturan dakwah.
 
-6. **Keenam**, skripsi Falich Arkan (KPI UIN Sunan Kalijaga, 2024) tentang retorika dakwah Gus Iqdam di *YouTube*.[^28] Dengan analisis isi dan semiotika Saussure, ia menguraikan gaya bahasa, suara, dan gerak tubuh sang pendakwah. Persamaannya terletak pada perhatian terhadap penyampaian lisan di *YouTube*. Perbedaannya, penelitian ini menempatkan penyampaian sebagai penopang argumen.
+6. **Keenam**, skripsi Falich Arkan (KPI UIN Sunan Kalijaga, 2024) tentang retorika dakwah Gus Iqdam di *YouTube*.[^28] Dengan analisis isi dan semiotika Saussure, Arkan menguraikan gaya bahasa, suara, dan gerak tubuh sang pendakwah. Persamaannya terletak pada perhatian terhadap penyampaian lisan di *YouTube*. Perbedaannya, penelitian ini menempatkan penyampaian sebagai penopang argumen.
 
 7. **Ketujuh**, skripsi Khofifa Nur Marhamah (KPI UIN Sunan Kalijaga, 2023) tentang retorika dakwah Tretan Muslim di *YouTube*.[^29] Ia memakai lima hukum retorika Aristoteles, dari *inventio* hingga *pronuntiatio*. Keduanya mengkaji dakwah di ruang digital. Bedanya, penelitian ini berpusat pada susunan penalaran, bukan pada tahap-tahap berpidato.
 
-8. **Kedelapan**, artikel Fatiha Ardi Hatta (2025) tentang struktur argumentasi dakwah Quraish Shihab di *YouTube*.[^30] Ia menemukan keenam elemen Toulmin dalam ceramah itu, walau tidak selalu lengkap. Kajian ini paling dekat dengan penelitian ini karena model dan medianya sama. Perbedaannya, objek Hatta berupa ceramah panjang, bukan monolog *Shorts* bertema sains.
+8. **Kedelapan**, artikel Fatiha Ardi Hatta (2025) tentang struktur argumentasi dakwah Quraish Shihab di *YouTube*.[^30] Ia menemukan keenam elemen Toulmin dalam ceramah itu, walau tidak selalu lengkap. Kajian Hatta paling dekat dengan penelitian ini karena model dan medianya sama. Perbedaannya, objek Hatta berupa ceramah panjang, bukan monolog *Shorts* bertema sains.
 
 9. **Kesembilan**, artikel Syukri Syamaun (2025) tentang struktur argumentasi sepuluh khutbah Jumat di Banda Aceh.[^31] Ia memadukan retorika Aristoteles dengan lima elemen Toulmin dan menemukan dominasi *logos* melalui dalil naqli. Persamaannya terletak pada pemakaian elemen Toulmin untuk pesan dakwah lisan. Perbedaannya terletak pada media, yakni mimbar tatap muka dan video pendek.
 
@@ -214,7 +214,7 @@ Sebagaimana tampak pada Gambar 1.2, Toulmin membagi argumen ke dalam enam elemen
 Toulmin menambahkan bahwa jenis *backing* berbeda antara satu bidang dan bidang lain.[^43] Dalam dakwah sains-Islam, dukungan itu dapat berasal dari dua bidang, yaitu sains dan syariat. Dukungan pertama berupa hukum alam dan hasil riset. Dukungan kedua berupa Al-Qur'an, hadis, dan *maqasid syariah*.
 
 #### b. Retorika dan *Public Speaking* dalam Komunikasi Dakwah
-Sebagai teori pendukung, penelitian ini merujuk pada retorika. Aristoteles mendefinisikan retorika sebagai kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi.[^44] Dori Wuwur Hendrikus memaknainya sebagai seni berbicara, dengan *monologika* sebagai cabang yang membahas pidato tunggal di hadapan khalayak.[^45] Dalam kajian dakwah, Wahidin Saputra menelaah ceramah KH. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Ia menemukan bahwa argumen dalam ceramah itu ditata dengan struktur yang logis dan persuasif.[^46]
+Sebagai teori pendukung, penelitian ini merujuk pada retorika. Aristoteles mendefinisikan retorika sebagai kemampuan menemukan sarana persuasi yang tersedia pada setiap situasi.[^44] Dori Wuwur Hendrikus memaknainya sebagai seni berbicara, dengan *monologika* sebagai cabang yang membahas pidato tunggal di hadapan khalayak.[^45] Dalam kajian dakwah, Wahidin Saputra menelaah ceramah K.H. Zainuddin MZ di *YouTube* dengan lima kanon retorika. Ia menemukan bahwa argumen dalam ceramah itu ditata dengan struktur yang logis dan persuasif.[^46]
 
 Model Toulmin dipakai untuk memperdalam unsur *logos*, yaitu dengan merinci fungsi setiap pernyataan di dalam satu argumen. Pappas, misalnya, memakai model ini di kelas *public speaking* untuk melatih mahasiswa menyusun pidato argumentatif.[^47] Dalam komunikasi Islam, ketepatan argumen itu sejalan dengan prinsip *qaulan sadida* dan *qaulan baligha*.[^48]
 
@@ -428,11 +428,11 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^13]: Tim Cek Fakta Kompas.com, “[HOAKS] Foto NASA Membuktikan Bulan Terbelah Dua,” *Kompas.com*, 10 Mei 2022, `https://www.kompas.com/cekfakta/read/2022/05/10/161457382/hoaks-foto-nasa-membuktikan-bulan-terbelah-dua`, diakses 8 Desember 2026.
 [^14]: YNTV, “Prof Zulys Bongkar Mitos Sains dan Agama,” video *YouTube*, diunggah 17 September 2026, menit 10:50–12:22, `https://youtu.be/z07M-QFMV04`.
 [^15]: Observasi peneliti pada kanal *YouTube* Prof. Agustino Zulys, `https://www.youtube.com/@agustinozulys730`, diakses 12 November 2026. Tentang jabatan guru besarnya, lihat Humas FMIPA UI, “Professor at FMIPA UI Highlights Challenges of Hydrogen Energy and the Role of Advanced Materials,” Departemen Kimia FMIPA UI, 11 April 2026, `https://chem.ui.ac.id/?p=6689`, diakses 14 November 2026.
-[^16]: Observasi peneliti pada lima video *YouTube Shorts* Agustino Zulys, diakses 9–11 November 2026. Rincian dan tautan tiap video tercantum pada Tabel 1.1 dan Daftar Pustaka.
+[^16]: Observasi peneliti pada lima video *YouTube Shorts* Agustino Zulys, diakses 9–11 November 2026. Rincian tiap video tercantum pada Tabel 1.1.
 [^17]: Dokumentasi peneliti atas komentar teratas kelima video, diakses 11 November 2026. Kutipan diambil dari video V3 (akun `@ari***`) dan V4 (akun `@ras***`).
 [^18]: Agustino Zulys, “Alasan Babi Haram Tidak Seperti yang Selama ini Dipikirkan?,” video *YouTube Shorts*, diunggah 7 April 2026, detik 00:13–01:43, `https://youtube.com/shorts/HcpfX82xOBQ`.
 [^19]: Dokumentasi peneliti atas komentar video V3 (akun `@Zlf***`), diakses 11 November 2026; YNTV, “Prof Zulys Bongkar Mitos Sains dan Agama,” menit 01:17:05–01:17:36.
-[^20]: Lihat, misalnya, Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024), h. 8; uraian lengkap pada bagian Tinjauan Kajian Terdahulu.
+[^20]: Lihat, misalnya, Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2024), h. 8.
 [^21]: Hilyah Afifah, “Penerapan Retorika Aristoteles Ustadz Hanan Attaki dalam Youtube Shift Media Episode Ramadhan 1442 Hijriyah Bareng UHA” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2022), h. 88–99; Farah Gita Pramesti, “Retorika Dakwah Gus Muhammad Faiz Syukron Ma'mun pada Akun Media Sosial TikTok @gusfaizsm” (Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025), h. 90–94.
 [^22]: Stephen E. Toulmin, *The Uses of Argument*, Updated Edition (Cambridge: Cambridge University Press, 2003), h. 87–97.
 [^23]: Fajar Varizta Dwiputra, “Tinjauan Perbandingan Retorika Dakwah Ustadz Adi Hidayat dan Husein Jafar Al Hadar melalui Media YouTube,” h. iv.
@@ -466,7 +466,7 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^51]: Moh. Ali Aziz, *Ilmu Dakwah*, h. 6, 17–18.
 [^52]: Wahyu Ilaihi, *Komunikasi Dakwah*, h. 19–21.
 [^53]: Stefano Bigliardi, “The ‘Scientific Miracle of the Qur'an,’ Pseudoscience, and Conspiracism,” h. 146–171.
-[^54]: Shohib Khoiri dan Akhmad Sulthoni, “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains,” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024), abstrak.
+[^54]: Shohib Khoiri dan Akhmad Sulthoni, “Quo Vadis I'jaz 'Ilmi: Karakteristik dan Persinggungannya dengan Fakta Sains,” *Al Karima: Jurnal Studi Ilmu Al Quran dan Tafsir* 8, no. 1 (2024): 26–43, abstrak.
 [^55]: Asna Istya Marwantika, Rizqi Akbarani, dan Kazeem Oluwaseun Dauda, “Short-Form Videos Da'wah,” abstrak.
 [^56]: Kotangenia Al-Farobi, “Assessing Toulmin-Based Argumentation,” abstrak; Liam Guilfoyle, Judith Hillier, dan Nigel Fancourt, “Students' Argumentation in the Contexts of Science, Religious Education, and Interdisciplinary Science-Religious Education Scenarios,” *Research in Science & Technological Education* 41, no. 2 (2023): 759–776, abstrak.
 [^57]: John W. Creswell dan J. David Creswell, *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches*, ed. ke-6 (Thousand Oaks, CA: SAGE Publications, 2023), h. 9–10.
