@@ -129,7 +129,7 @@ Penjelasan: Modalitas (Q): penanda derajat kepastian klaim.
 
 Penjelasan: 1958. Yang kamu rujuk adalah edisi 2003.
 
-### S: Siapa penulis entri teori argumentasi di *Ensiklopedia Teori Komunikasi*?
+### S: Siapa penulis entri teori argumentasi di *Encyclopedia of Communication Theory*?
 
 - [ ] Stephen Littlejohn
 - [ ] Karen Foss
@@ -277,7 +277,7 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Bigliardi (2017) | Klaim “keajaiban ilmiah” digolongkan pseudoscience. Catatan kaki 12 dan 53. |
 | Khoiri & Sulthoni (2024) | Pengaitan ayat dengan sains berpeluang keliru bila ayat tidak memberi isyarat tegas. Catatan kaki 54. |
 | Toulmin (2003) | The Uses of Argument. Enam elemen hlm. 90–97; backing antarbidang hlm. 96; asal sebutan “model Toulmin” hlm. vii–viii. |
-| Schuetz | Entri teori argumentasi di Ensiklopedia Teori Komunikasi. Sentralitas penalaran bagi teori komunikasi. Halaman belum dicek ke buku. |
+| Schuetz (2009) | Entri “Argumentation Theories” di Encyclopedia of Communication Theory (Vol. 1, SAGE, h. 40–45). Adaptasi Toulmin & batas diagram h. 41; tradisi logika–retorika–dialektika & sentralitas penalaran h. 44–45; daftar bacaan Toulmin h. 45. |
 | Băiaș (2025) | Menelaah keterbatasan model Toulmin dalam kajian retorika, hlm. 23–25. |
 | Saputra (2025) | Lima kanon retorika pada ceramah KH. Zainuddin MZ di YouTube, hlm. 126. |
 | Pappas (2024) | Model Toulmin dipakai di kelas public speaking untuk melatih pidato argumentatif. |

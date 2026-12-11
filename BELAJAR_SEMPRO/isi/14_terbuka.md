@@ -5,14 +5,14 @@ kelompok: Pegangan
 nomor: Bagian 14 · Pegangan
 judul: Yang masih terbuka
 sumber-naskah: Catatan di foldermu
-bahan: 16 bagian F, G, L, M; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT; 31; 33; 34 bagian 5; 35 bagian 8; 38; 40; 41
+bahan: 16 bagian F, G, L, M, N; 23 bagian 7; 26 bagian 7; 27 bagian 5; 22_AUDIT; 31; 33; 34 bagian 5; 35 bagian 8; 38; 40; 41; 42
 ---
 
 > [!INTI]
-> Menguasai proposal juga berarti tahu bagian mana yang belum beres. Daftar ini dikumpulkan dari catatan dan audit di foldermu, termasuk pembaruan 10 Desember 2026 (log 41). Kalau dosen menyentuh salah satunya, kamu sudah tahu jawabannya: akui, lalu sebut rencanamu.
+> Menguasai proposal juga berarti tahu bagian mana yang belum beres. Daftar ini dikumpulkan dari catatan dan audit di foldermu, termasuk pembaruan 11 Desember 2026 (log 42). Kalau dosen menyentuh salah satunya, kamu sudah tahu jawabannya: akui, lalu sebut rencanamu.
 
 > [!CEKLIS]
-> - [ ] Buka empat buku sisa dan tutup 8 penanda verifikasi. :: Tujuh penanda sudah ditutup pada 1 Desember 2026 (log 40). Tinggal Ensiklopedia Teori Komunikasi, Kamus Al-Munawwir, Hendrikus, dan Aristoteles/penggantinya.
+> - [ ] Buka tiga buku sisa dan tutup 4 penanda verifikasi. :: Tujuh penanda ditutup 1 Desember 2026 (log 40) dan empat penanda Schuetz ditutup 11 Desember 2026 lewat PDF asli *Encyclopedia of Communication Theory* SAGE 2009 (log 42). Tinggal Kamus Al-Munawwir (`[^1]`), Aristoteles/penggantinya (`[^44]`), dan Hendrikus (`[^45]`, `[^49]`).
 > - [ ] Tonton V1 dan cocokkan Tabel 1.4 kalimat demi kalimat. :: Tabel sudah diganti menjadi tiga argumen (log 33) dan sudah dicocokkan dengan suara video oleh mesin. Tugasmu tinggal menonton sekali sambil memegang tabel.
 > - [ ] Dengarkan V1 detik 01:10–01:14. :: Transkrip otomatis menulis “98%”. Teks di layar video menulis “89-98% mirip”.
 > - [ ] Hitung jumlah seluruh video segmen #BehindTheScience per 9 November 2026. :: Supaya kriteria “tayangan tertinggi” bisa dibuktikan. Hendra (2023) menulis jumlah populasinya.

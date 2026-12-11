@@ -2,7 +2,7 @@
 
 Berkas ini mengumpulkan semua arahan Dito agar tidak perlu diulang. Bila ada arahan baru, **tambahkan di sini** dengan tanggalnya. Bila dua arahan bertentangan, yang bertanggal lebih baru yang berlaku.
 
-Terakhir diperbarui: 14 November 2026, 23.54 WIB.
+Terakhir diperbarui: 11 Desember 2026.
 
 ## A. Lingkup dan cara kerja
 
@@ -127,3 +127,9 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 1. Hasil bimbingan Pak Muhammad Fanshoby, M.Sos.: proposal secara umum dinilai sudah bagus (teori Toulmin dan kerangka aman), dengan dua catatan perbaikan pada Latar Belakang Masalah: (a) idealita dan realita diperjelas agar tidak terlalu implisit, dan (b) kesalahan tampilan huruf Arab diperbaiki.
 2. Atas persetujuan Dito (10 Des 2026, 13.07 WIB), perbaikan diterapkan ke `04_NASKAH_PROPOSAL_BARU.md` dan `tools/build_docx.py` (log `41`): (a) dua ayat Al-Qur'an diperbaiki ke ejaan standar berhamzah penuh + `<w:bidi/>` / `<w:rtl/>` / `align="start"` serta font Arab untuk simbol `ﷺ`; (b) idealita–realita dipertegas secara eksplisit dengan 2 rujukan terverifikasi (`[^9]` Todd Sherman / *YouTube Official Blog* 2024; `[^13]` Tim Cek Fakta *Kompas.com* 2022) dan pronomina `beliau` dinetralkan; (c) Identifikasi Masalah 1–4 diperjelas (khususnya siapa/mekanisme yang menuntut di butir 3 dan urgensi non-bias di butir 4) serta F.3 Manfaat Praktis dinetralkan; (d) dua koma `, sehingga` diperbaiki.
 3. Angka naskah terkini: **63 catatan kaki, 49 pustaka (77,6%–79,6% terbit 2022–2026; 8 buku teks), 44 halaman B5, sisa 8 penanda `[PERLU VERIFIKASI]`** (`1, 38, 39, 41, 44, 45, 49` + pustaka no. `35` Schuetz). Berkas `21`, `BELAJAR_SEMPRO\`, dan `00` ikut diselaraskan.
+
+## N. Arahan 11 Desember 2026 (Verifikasi Edisi Asli Inggris *Encyclopedia of Communication Theory*)
+
+1. Dito menyetujui penggunaan edisi asli bahasa Inggris ***Encyclopedia of Communication Theory*, Vol. 1, ed. Stephen W. Littlejohn & Karen A. Foss (Thousand Oaks, CA: SAGE Publications, 2009)** untuk entri Janice Schuetz ("Argumentation Theories", h. 40–45) setelah PDF lengkapnya (1.174 hlm.) diunduh dan halaman cetaknya diverifikasi visual langsung (log `42`). PDF arsip disimpan di `referensi_fulltext\Littlejohn_Foss_2009_Encyclopedia_of_Communication_Theory.pdf`.
+2. Empat penanda `[PERLU VERIFIKASI]` resmi ditutup (`[^38]` h. 44–45; `[^39]` h. 41, 45; `[^41]` h. 41; Daftar Pustaka no. `35` h. 40–45, Thousand Oaks, CA: SAGE Publications, 2009), dan judul di badan teks H.1.a disesuaikan menjadi *Encyclopedia of Communication Theory*.
+3. Angka naskah terkini: **63 catatan kaki, 49 pustaka (77,6%–79,6% terbit 2022–2026; 8 buku teks), 5 tabel, 3 gambar, sisa 4 penanda `[PERLU VERIFIKASI]`** pada 3 buku fisik (`[^1]` Munawwir, `[^44]` Aristoteles, `[^45]` & `[^49]` Hendrikus). Berkas `21`, `BELAJAR_SEMPRO\`, `00`, dan `.docx` ikut diselaraskan.

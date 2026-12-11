@@ -5,11 +5,11 @@ kelompok: Pegangan
 nomor: Bagian 13 · Pegangan
 judul: Peta rujukan: siapa dipakai untuk apa
 sumber-naskah: Naskah: catatan kaki dan K
-bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 40; berkas 41
+bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 40; berkas 41; berkas 42
 ---
 
 > [!INTI]
-> Naskahmu memuat enam puluh tiga catatan kaki dan empat puluh sembilan pustaka. Lima puluh enam catatan kaki sudah dicek ke sumbernya. Tujuh catatan kaki belum, menyangkut empat buku. Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk empat buku sisa itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
+> Naskahmu memuat enam puluh tiga catatan kaki dan empat puluh sembilan pustaka. Lima puluh sembilan catatan kaki sudah dicek ke sumbernya. Empat catatan kaki belum, menyangkut tiga buku. Aturan sederhananya: argumenmu sah kalau kamu bisa menunjuk sumbernya. Jadi untuk tiga buku sisa itu, jangan mengaku sudah membaca halamannya sebelum kamu benar-benar membukanya.
 
 ## Untuk idealita dan konsep dakwah
 
@@ -41,7 +41,7 @@ bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 4
 | Rujukan | Dipakai untuk | Catatan kaki | Status |
 | --- | --- | --- | --- |
 | Toulmin, *The Uses of Argument* (2003) | Seluruh model: kritik silogisme, analogi hukum, enam elemen, *backing* antarbidang, asal sebutan “model Toulmin” | 22, 36, 37, 40, 42, 43 | {ok} |
-| Schuetz, dalam *Ensiklopedia Teori Komunikasi* (2016) | Posisi teori argumentasi dalam ilmu komunikasi; batas diagram Toulmin | 38, 39, 41 | {k} |
+| Schuetz, dalam *Encyclopedia of Communication Theory* (2009) | Posisi teori argumentasi dalam ilmu komunikasi (h. 44–45); adaptasi & batas diagram Toulmin (h. 41); daftar bacaan Toulmin (h. 45) | 38, 39, 41 | {ok} |
 | Băiaș (2025) | Keterbatasan model Toulmin | 41 | {ok} |
 | Aristoteles, *Retorika* (Basabasi, 2018) | Definisi retorika | 44 | {k} |
 | Hendrikus, *Retorika* | Seni berbicara, *monologika*, *pronuntiatio* | 45, 49 | {k} |
@@ -60,13 +60,12 @@ bahan: 04 catatan kaki 1–63 dan Daftar Pustaka; berkas 21; berkas 24; berkas 4
 | Susanto, Risnita & Jailani (2023) | Triangulasi (h. 56–57) | 62 | {ok} |
 | Buku Pedoman FDIKOM (2024) | Sistematika enam bab (h. 28) | 63 | {ok} |
 
-## Empat buku sisa yang harus kamu buka sendiri
+## Tiga buku sisa yang harus kamu buka sendiri
 
-Empat buku lain (Aziz, Ilaihi, serta pengganti Arbi dan Jumroni lewat Creswell & Creswell 2023 dan Sugiyono 2022) sudah beres pada 1 Desember 2026 (log 40). Tinggal empat buku di bawah ini:
+Lima buku lain sudah beres: Aziz, Ilaihi, pengganti Arbi/Jumroni lewat Creswell & Creswell (2023) dan Sugiyono (2022) pada 1 Desember 2026 (log 40), serta Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log 42). Tinggal tiga buku di bawah ini:
 
 | Buku | Yang dicari | Tempat menurut katalog |
 | --- | --- | --- |
-| *Ensiklopedia Teori Komunikasi* Jilid 1 | Halaman hak cipta; awal entri teori argumentasi sampai h. 54–55 (pustaka no. 35) | Perpustakaan FDIKOM (koleksi referensi: R302.203 ENS) |
 | Munawwir, *Kamus Al-Munawwir* | Entri *da'a* (h. 406) | Perpustakaan FDIKOM (R492.703 MUN k) |
 | Aristoteles, *Retorika* (Basabasi) | Definisi retorika | Tidak ada di Pusat/FDIKOM. Calon pengganti ada di log 24 (misalnya Rakhmat 2021 di Pusat: 808.51 RAK r). |
 | Hendrikus, *Retorika* | Definisi retorika dan *monologika* (h. 14–16); teknik penyampaian (h. 61–65) | Perpustakaan FDIKOM (808.5 HEN r) dan Pusat (808 HEN r). Cocokkan tahun cetaknya. |

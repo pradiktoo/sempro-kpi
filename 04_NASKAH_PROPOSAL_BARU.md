@@ -195,7 +195,7 @@ Telaah di atas menunjukkan bahwa retorika dakwah di *YouTube* sudah banyak ditel
 #### a. Model Argumentasi Stephen E. Toulmin
 Model argumentasi Toulmin dikemukakan oleh Stephen Edelston Toulmin dalam bukunya *The Uses of Argument* yang terbit pertama kali tahun 1958. Toulmin menilai pola silogisme, yang hanya mengenal premis dan kesimpulan, terlalu sederhana untuk menilai argumen sehari-hari.[^36] Sebagai gantinya, ia meminjam cara kerja hukum sebagai perbandingan. Sebuah klaim dipertahankan di hadapan pihak lain melalui bukti, alasan, dan dukungan, dengan batas dan pengecualian tertentu.[^37]
 
-Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari teori argumentasi. Janice Schuetz, dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss, menjelaskan bahwa teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika. Menurutnya, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi.[^38] Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi.[^39] Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi.[^40]
+Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari teori argumentasi. Janice Schuetz, dalam *Encyclopedia of Communication Theory* suntingan Littlejohn dan Foss, menjelaskan bahwa teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika. Menurutnya, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi.[^38] Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi.[^39] Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi.[^40]
 
 Model ini juga memiliki batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika.[^41] Oleh karena itu, model Toulmin dalam penelitian ini dipakai untuk memetakan susunan argumen dalam monolog singkat.
 
@@ -393,7 +393,7 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 32. Ramadhan, Muhammad Rayhan. “Wacana Pesan Dakwah ‘Kisah Taubat Penganut Satanisme’ pada Konten YouTube Kasisolusi.” Skripsi, Fakultas Dakwah dan Ilmu Komunikasi UIN Syarif Hidayatullah Jakarta, 2025. `https://repository.uinjkt.ac.id/dspace/handle/123456789/88990`.
 33. Rosfiani, Okta, dkk. “Persepsi Generasi Z terhadap Nilai-Nilai Moderasi Beragama dari Dakwah Media Sosial TikTok.” *Educational: Jurnal Inovasi Pendidikan & Pengajaran* 6, no. 1 (2026): 175–185. `https://doi.org/10.51878/educational.v6i1.8861`.
 34. Saputra, Wahidin. “Konstruksi Retorika Dakwah KH. Zainuddin MZ di Media Sosial dalam Bingkai The Five Canons of Rhetoric.” *Interaksi Peradaban: Jurnal Komunikasi dan Penyiaran Islam* 5, no. 2 (2025): 115–129. `https://journal.uinjkt.ac.id/interaksi/article/view/49090`.
-35. Schuetz, Janice. “Argumentation Theories.” Dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, diterjemahkan oleh Tri Wibowo BS. [Kota terbit PERLU VERIFIKASI]: Kencana, 2016.
+35. Schuetz, Janice. “Argumentation Theories.” Dalam *Encyclopedia of Communication Theory*, Vol. 1, disunting oleh Stephen W. Littlejohn dan Karen A. Foss, 40–45. Thousand Oaks, CA: SAGE Publications, 2009.
 36. Sharma, Daneshwar. “Developing Self-Efficacy in Public Speaking Using Video and Digital Oratory on YouTube.” *Business and Professional Communication Quarterly* 86, no. 2 (2023): 146–166. `https://doi.org/10.1177/23294906221133066`.
 37. Sherman, Todd. “Tall Updates Coming to Shorts.” *YouTube Official Blog*, 3 Oktober 2024. `https://blog.youtube/news-and-events/tall-updates-coming-to-shorts/`. Diakses 8 Desember 2026.
 38. Sugiyono. *Metode Penelitian Kualitatif*. Bandung: Alfabeta, 2022.
@@ -450,10 +450,10 @@ Penelitian direncanakan berlangsung empat bulan setelah seminar proposal. Tahapa
 [^35]: Selain kajian nomor 8–11, lihat Azidin Prayogi dan Hendra Bagus Yulianto, “Struktur Argumentasi Ustaz Menachem Ali dalam Siniar Berjudul ‘Nalar Islam Protestan dari Ponpes Az-Zaytun’,” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 1 (2024): 211–228; Nur Aida dan Devi Jezika Putri, “Teknik Argumentasi Dakwah Ustaz Sony Abi Kim dalam Video Podcast di YouTube,” *Bil Hikmah: Jurnal Komunikasi dan Penyiaran Islam* 2, no. 2 (2024): 437–456.
 [^36]: Stephen E. Toulmin, *The Uses of Argument*, h. 1–2, 87–89.
 [^37]: Stephen E. Toulmin, *The Uses of Argument*, h. 7–8.
-[^38]: Janice Schuetz, “Argumentation Theories,” dalam *Ensiklopedia Teori Komunikasi*, Jilid 1, ed. Stephen W. Littlejohn dan Karen A. Foss, terj. Tri Wibowo BS ([kota terbit PERLU VERIFIKASI]: Kencana, 2016), h. 54.
-[^39]: Janice Schuetz, “Argumentation Theories,” h. 55 untuk daftar bacaan; uraian adaptasi oleh Brockriede dan Ehninger pada h. [PERLU VERIFIKASI: foto halaman awal entri].
+[^38]: Janice Schuetz, “Argumentation Theories,” dalam *Encyclopedia of Communication Theory*, Vol. 1, ed. Stephen W. Littlejohn dan Karen A. Foss (Thousand Oaks, CA: SAGE Publications, 2009), h. 44–45.
+[^39]: Janice Schuetz, “Argumentation Theories,” h. 41, 45.
 [^40]: Stephen E. Toulmin, *The Uses of Argument*, h. vii–viii.
-[^41]: Janice Schuetz, “Argumentation Theories,” h. [PERLU VERIFIKASI: foto halaman awal entri]; Cosmin-Constantin Băiaș, “Analysis and Evaluation of Toulmin's Model of Practical Argumentation,” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 23–25.
+[^41]: Janice Schuetz, “Argumentation Theories,” h. 41; Cosmin-Constantin Băiaș, “Analysis and Evaluation of Toulmin's Model of Practical Argumentation,” *Scientific Bulletin of the Politehnica University of Timişoara: Transactions on Modern Languages* 24, no. 1 (2025): 23–25.
 [^42]: Stephen E. Toulmin, *The Uses of Argument*, h. 90–97.
 [^43]: Stephen E. Toulmin, *The Uses of Argument*, h. 96.
 [^44]: Aristoteles, *Retorika: Seni Berbicara* (Yogyakarta: Basabasi, 2018), h. 17. [PERLU VERIFIKASI: buka bukunya]

@@ -1,12 +1,12 @@
-# 21 — Daftar 63 Catatan Kaki: Status dan Tautan Unduh (diperbarui 10 Desember 2026)
+# 21 — Daftar 63 Catatan Kaki: Status dan Tautan Unduh (diperbarui 11 Desember 2026)
 
 Versi PDF untuk ditandai sendiri: `21_DAFTAR_59_CATATAN_KAKI_DAN_TAUTAN_UNDUH.pdf`. Sejak 14 November 21.18 PDF itu dibangun dari berkas ini dengan `python tools/buat_pdf_daftar_21.py`, jadi isinya sama. Di PDF, Bagian B (yang perlu Dito verifikasi) ditaruh paling depan.
 
-Hitungan: **56 beres, 7 belum**. Penanda `[PERLU VERIFIKASI]` di naskah tetap **8**: 7 catatan kaki itu (`1, 38, 39, 41, 44, 45, 49`) ditambah satu di pustaka no. 35 (Schuetz). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 10 Desember 2026 (log `41`): 63 catatan kaki, 49 pustaka, 8 penanda.
+Hitungan: **59 beres, 4 belum**. Penanda `[PERLU VERIFIKASI]` di naskah kini tinggal **4**: 4 catatan kaki itu (`1, 44, 45, 49`) pada 3 buku fisik. Empat penanda Schuetz (`38, 39, 41`, dan pustaka no. 35) resmi ditutup pada 11 Desember 2026 (log `42`) dengan verifikasi visual langsung atas PDF edisi asli bahasa Inggris (*Encyclopedia of Communication Theory*, Vol. 1, SAGE Publications, 2009). Dicocokkan dengan `04_NASKAH_PROPOSAL_BARU.md` versi 11 Desember 2026 (log `42`): 63 catatan kaki, 49 pustaka, 4 penanda.
 
-**Nomor bergeser tiga kali:** (1) 14 November 23.54 (log `38`, tambah ck. Afifah/Pramesti), (2) 1 Desember 2026 (log `40`, tambah ck. Sugiyono 2022), (3) 10 Desember 2026 (log `41`, tambah ck. 9 Sherman/YouTube Official Blog 2024 dan ck. 13 Tim Cek Fakta Kompas.com 2022 sehingga nomor lama 9–11 menjadi 10–12 dan nomor lama 12–61 menjadi 14–63). Nama berkas ini tetap memakai angka 59 supaya tautan di berkas lain tidak putus. Singkatan halaman mengikuti naskah, yaitu "h.".
+**Nomor bergeser tiga kali:** (1) 14 November 23.54 (log `38`, tambah ck. Afifah/Pramesti), (2) 1 Desember 2026 (log `40`, tambah ck. Sugiyono 2022), (3) 10 Desember 2026 (log `41`, tambah ck. 9 Sherman/YouTube Official Blog 2024 dan ck. 13 Tim Cek Fakta Kompas.com 2022 sehingga nomor lama 9–11 menjadi 10–12 dan nomor lama 12–61 menjadi 14–63). Log `42` (11 Desember 2026) tidak menggeser nomor catatan kaki. Nama berkas ini tetap memakai angka 59 supaya tautan di berkas lain tidak putus. Singkatan halaman mengikuti naskah, yaitu "h.".
 
-- **Beres** = dicek ke sumbernya (sesi 17–18, 13 Nov, 14 Nov, 1 Des, atau 8–10 Des).
+- **Beres** = dicek ke sumbernya (sesi 17–18, 13 Nov, 14 Nov, 1 Des, 8–10 Des, atau 11 Des).
 - **BELUM** = masih bertanda; butuh foto buku.
 
 ## A. Catatan kaki 1–63
@@ -50,10 +50,10 @@ Hitungan: **56 beres, 7 belum**. Penanda `[PERLU VERIFIKASI]` di naskah tetap **
 | 35 | Prayogi & Yulianto (2024); Aida & Putri (2024) | Beres | https://doi.org/10.55372/bilhikmahjkpi.v2i1.30 · https://doi.org/10.55372/bilhikmahjkpi.v2i2.46 | Abstrak dibaca 13 Nov |
 | 36 | Toulmin, h. 1–2, 87–89 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
 | 37 | Toulmin, h. 7–8 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
-| 38 | Schuetz, Ensiklopedia Teori Komunikasi, h. 54 | **BELUM** | – | Buku cetak: perlu foto halaman hak cipta (kota terbit) |
-| 39 | Schuetz, h. 55; Brockriede–Ehninger h. ? | **BELUM** | – | Buku cetak: perlu foto awal entri "Argumentation Theories" |
+| 38 | Schuetz, Encyclopedia of Communication Theory (SAGE, 2009), h. 44–45 | Beres | https://teddykw2.wordpress.com/wp-content/uploads/2013/10/encyclopedia-of-communication-theory.pdf | Log 42: dicek visual langsung dari PDF di referensi_fulltext/Littlejohn_Foss_2009_Encyclopedia_of_Communication_Theory.pdf |
+| 39 | Schuetz, h. 41, 45 | Beres | sama | Log 42: adaptasi Brockriede–Ehninger h. 41; daftar bacaan Toulmin (2003) h. 45 |
 | 40 | Toulmin, h. vii–viii | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
-| 41 | Schuetz, h. ?; Băiaș (2025), h. 23–25 | **BELUM** | https://sc.upt.ro/attachments/article/854/01_02_Baias%20.pdf | Băiaș beres (tautan = PDF). Schuetz: buku cetak: perlu foto |
+| 41 | Schuetz, h. 41; Băiaș (2025), h. 23–25 | Beres | https://sc.upt.ro/attachments/article/854/01_02_Baias%20.pdf | Keduanya beres (Log 42: Schuetz h. 41 dicek visual di PDF; Băiaș h. 23–25) |
 | 42 | Toulmin, h. 90–97 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
 | 43 | Toulmin, h. 96 | Beres | – | Teks di folder: referensi_fulltext/Toulmin_2003_The_Uses_of_Argument_djvu.txt |
 | 44 | Aristoteles, Retorika (Basabasi 2018), h. 17 | **BELUM** | – | Buku cetak: perlu foto definisi retorika |
@@ -79,13 +79,12 @@ Hitungan: **56 beres, 7 belum**. Penanda `[PERLU VERIFIKASI]` di naskah tetap **
 
 ## B. Yang perlu Dito verifikasi
 
-### B.1 Foto buku untuk 8 penanda yang tersisa
+### B.1 Foto buku untuk 4 penanda yang tersisa
 
-Empat buku lain (Aziz, Ilaihi, serta pengganti Arbi dan Jumroni lewat Ilaihi, Creswell & Creswell 2023, dan Sugiyono 2022) sudah tuntas pada 1 Desember 2026 (log `40`). Tinggal empat buku di bawah ini (ketiga buku pertama ada di **Perpustakaan FDIKOM**):
+Lima buku lain sudah tuntas: Aziz, Ilaihi, pengganti Arbi/Jumroni lewat Creswell & Creswell (2023) dan Sugiyono (2022) pada 1 Desember 2026 (log `40`), serta Schuetz dalam *Encyclopedia of Communication Theory* (SAGE, 2009) pada 11 Desember 2026 (log `42`). Tinggal **tiga buku fisik** di bawah ini:
 
 | Buku | Yang difoto | Menutup | Tempat dan nomor panggil | Cocokkan di halaman hak cipta |
 |---|---|---|---|---|
-| Ensiklopedia Teori Komunikasi Jilid 1 (Kencana, 2016) | Halaman hak cipta; awal entri "Argumentation Theories" sampai h. 54–55 | 38, 39, 41, pustaka no. 35 | FDIKOM: R302.203 ENS, 5 eksemplar. Pusat: tidak ada | Kota terbit (katalog: Jakarta), ISBN, jumlah halaman romawi |
 | Munawwir, Kamus Al-Munawwir (1997) | Entri da'a (naskah: h. 406) | 1 | FDIKOM: R492.703 MUN k, 2 eksemplar. Pusat: tidak ada | Nama penerbit: naskah "Pustaka Progresif", katalog "Pustaka Progresia" |
 | Aristoteles, Retorika: Seni Berbicara (Basabasi, 2018) | Definisi retorika (naskah: h. 17) | 44 | Tidak ada di Pusat dan FDIKOM. Tercatat di Perpusnas. Edisi lain (Anak Hebat Indonesia, 2024) di Perpustakaan FAH: 808 ARI r | Keputusan Dito dulu: tetap Aristoteles atau pindah ke buku pengganti (`24` Bagian 8.3, misalnya Rakhmat 2021 di Pusat: 808.51 RAK r) |
 | Hendrikus, Retorika (Kanisius) | Definisi retorika dan monologika (naskah: h. 14–16); teknik penyampaian (naskah: h. 61–65) | 45, 49 | FDIKOM: 808.5 HEN r (tercatat 2005). Pusat: 808 HEN r (tercatat 1991) | Tahun: naskah menulis 2009. Tahun dan halaman mengikuti eksemplar yang difoto |

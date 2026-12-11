@@ -93,16 +93,16 @@ Ini bagian yang diminta Pak Fans untuk dipastikan. Pelajari rantainya sampai kam
 
 > [!LANGKAH]
 > 1. Dalam ilmu komunikasi, model ini dibahas sebagai bagian dari **teori argumentasi**.
-> 2. Janice Schuetz menulis entri teori argumentasi dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss. Menurutnya, teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika, dan menjelaskan sentralitas penalaran bagi teori komunikasi. {k} ((ck. 38, hlm. 54; kota terbit belum dicek))
-> 3. Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi. {k} ((ck. 39))
-> 4. Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. {ok} ((ck. 40, Toulmin hlm. vii–viii))
-> 5. Model ini punya batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya. Karena itu, dalam penelitianmu model ini dipakai untuk memetakan susunan argumen dalam monolog singkat. {k} ((ck. 41 bagian Schuetz)) {ok} ((Băiaș hlm. 23–25))
+> 2. Janice Schuetz menulis entri teori argumentasi dalam *Encyclopedia of Communication Theory* suntingan Littlejohn dan Foss (SAGE, 2009). Menurutnya, teori argumentasi memanfaatkan tradisi logika, retorika, dan dialektika, dan menjelaskan sentralitas penalaran bagi teori komunikasi. {ok} ((ck. 38, h. 44–45))
+> 3. Entri itu memuat buku Toulmin dalam daftar bacaannya dan menguraikan adaptasi model tersebut untuk pengajaran argumentasi. {ok} ((ck. 39, h. 41 dan 45))
+> 4. Toulmin sendiri mencatat bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. {ok} ((ck. 40, Toulmin h. vii–viii))
+> 5. Model ini punya batas. Ensiklopedia yang sama menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya. Karena itu, dalam penelitianmu model ini dipakai untuk memetakan susunan argumen dalam monolog singkat. {ok} ((ck. 41: Schuetz h. 41; Băiaș h. 23–25))
 
 > [!KARTU] Kalimat yang jujur untuk diucapkan
-> “Toulmin menulis bukunya sebagai filsuf. Namun, sebutan ‘model Toulmin’ lahir di kalangan sarjana komunikasi, dan itu Toulmin sendiri yang mencatatnya di prakata edisi 2003. Dalam *Ensiklopedia Teori Komunikasi*, model ini dibahas di entri teori argumentasi. Jadi saya menempatkannya sebagai pisau analisis, dalam payung teori argumentasi dan retorika.”
+> “Toulmin menulis bukunya sebagai filsuf. Namun, sebutan ‘model Toulmin’ lahir di kalangan sarjana komunikasi, dan itu Toulmin sendiri yang mencatatnya di prakata edisi 2003. Dalam *Encyclopedia of Communication Theory* suntingan Littlejohn dan Foss (2009), model ini dibahas langsung di entri teori argumentasi halaman 41 dan tercantum di daftar bacaannya halaman 45. Jadi saya menempatkannya sebagai pisau analisis, dalam payung teori argumentasi dan retorika.”
 >
 > > [!CATATAN]
-> > {l} Disusun dari laporan riset di foldermu (berkas 11). Di naskah, hal ini tidak ditulis dengan nada membela diri, sesuai arahanmu sendiri. Ucapkan bagian ensiklopedia hanya setelah kamu membuka bukunya dan melihat halamannya.
+> > {l} Disusun dari laporan riset di foldermu (berkas 11) dan diverifikasi langsung pada PDF asli edisi Inggris (log 42, tersimpan di `referensi_fulltext\Littlejohn_Foss_2009_Encyclopedia_of_Communication_Theory.pdf`). Di naskah, hal ini tidak ditulis dengan nada membela diri, sesuai arahanmu sendiri.
 
 > [!KARTU] Rencana cadangan bila teori utama diminta diganti
 > Keputusan yang sudah kamu ambil: subbab landasan teori menjadi “Teori Retorika”, dan model Toulmin turun menjadi alat analisis unsur *logos*. Rumusan masalah dan data tidak berubah. Judul juga aman, karena judul tidak menyebut nama teori.
@@ -148,9 +148,9 @@ Dasar: {l}, dari berkas 35 Bagian 7 (bacaan atas skripsi Hilyah Afifah 2022 dan 
 
 ### T: Toulmin itu filsuf. Kenapa teorinya dipakai di penelitian komunikasi?
 
-Benar, Toulmin menulis bukunya sebagai filsuf. Namun, ia sendiri mencatat di prakata edisi 2003 bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. Dalam *Ensiklopedia Teori Komunikasi* suntingan Littlejohn dan Foss, model ini dibahas dalam entri teori argumentasi yang ditulis Janice Schuetz. Menurut Schuetz, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi. Karena itu saya menempatkannya sebagai pisau analisis dalam payung teori argumentasi dan retorika.
+Benar, Toulmin menulis bukunya sebagai filsuf. Namun, ia sendiri mencatat di prakata edisi 2003 bahwa sebutan “model Toulmin” lahir di kalangan sarjana komunikasi. Dalam *Encyclopedia of Communication Theory* suntingan Littlejohn dan Foss (2009), model ini dibahas dalam entri teori argumentasi yang ditulis Janice Schuetz. Menurut Schuetz, teori argumentasi menjelaskan sentralitas penalaran bagi teori komunikasi. Karena itu saya menempatkannya sebagai pisau analisis dalam payung teori argumentasi dan retorika.
 
-Dasar: H.1.a paragraf 2; ck. 40 Toulmin hlm. vii–viii {ok}; ck. 38–39 Schuetz {k}.
+Dasar: H.1.a paragraf 2; ck. 40 Toulmin h. vii–viii {ok}; ck. 38–39 Schuetz h. 41, 44–45 {ok}.
 
 ### T: Kenapa Toulmin, bukan Aristoteles seperti skripsi KPI lain?
 
@@ -184,9 +184,9 @@ Dasar: J.6 aturan kedua.
 
 ### T: Apa kelemahan model Toulmin?
 
-Dua yang saya tulis. *Ensiklopedia Teori Komunikasi* menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika. Karena itu saya memakainya untuk memetakan susunan argumen dalam monolog singkat, bukan untuk proses perdebatan.
+Dua yang saya tulis. *Encyclopedia of Communication Theory* (Schuetz, 2009, h. 41) menilai diagram Toulmin kurang memadai untuk menganalisis proses argumentasi yang kompleks, dan Băiaș menelaah keterbatasannya dalam kajian retorika. Karena itu saya memakainya untuk memetakan susunan argumen dalam monolog singkat, bukan untuk proses perdebatan.
 
-Dasar: H.1.a paragraf 3; ck. 41: Băiaș hlm. 23–25 {ok}, bagian Schuetz {k}.
+Dasar: H.1.a paragraf 3; ck. 41: Schuetz h. 41 {ok}, Băiaș h. 23–25 {ok}.
 
 ### T: Apakah setiap video pasti memuat enam elemen?
 
