@@ -43,7 +43,7 @@ Terakhir diperbarui: 11 Desember 2026.
 
 ## E. Keputusan isi yang sudah diambil
 
-1. Teori utama tetap **model Toulmin** sebagai pisau analisis; posisinya di ilmu komunikasi dijelaskan lewat entri Janice Schuetz di *Ensiklopedia Teori Komunikasi*. Retorika sebagai teori pendukung. Jangan kembali ke van Dijk.
+1. Teori utama tetap **model Toulmin** sebagai pisau analisis; posisinya di ilmu komunikasi dijelaskan lewat entri Janice Schuetz (“Argumentation Theories”, h. 40–45) dalam *Encyclopedia of Communication Theory*, Vol. 1, ed. Stephen W. Littlejohn dan Karen A. Foss (Thousand Oaks, CA: SAGE Publications, 2009) *(diperbarui dari edisi Indonesia pada 11 Des 2026, log `42`)*. Retorika sebagai teori pendukung. Jangan kembali ke van Dijk.
 2. Rencana cadangan bila dosen menolak Toulmin ("Skenario B"): subbab menjadi "Teori Retorika", Toulmin sebagai alat analisis *logos*. Rumusan masalah dan data tidak berubah.
 3. *Rebuttal* = kondisi pengecualian atas klaim penutur sendiri, bukan bantahan terhadap pihak lain.
 4. *Subscriber*: **sekitar 191 ribu per 12 November 2026** (angka ">150 ribu" dari Antigravity salah). Bukti: tangkapan layar halaman kanal **harus** disimpan di `assets/bukti/` (lihat G.3). Per 13 Nov 01.45 folder itu belum ada.
@@ -58,13 +58,13 @@ Terakhir diperbarui: 11 Desember 2026.
 2. Tabel 1.4 (contoh kalimat tiap kode dari video V1): Dito perlu mencocokkannya sendiri dengan video, karena inilah yang akan ditanya penguji.
 3. Jeda pengodean ulang ditulis "dua minggu". Ubah bila Dito ingin jeda lain.
 
-## G. Bahan yang perlu disiapkan Dito
+## G. Bahan yang perlu disiapkan Dito *(diperbarui 11 Des 2026; lihat `21` Bagian B)*
 
-1. Foto tiga halaman *Ensiklopedia Teori Komunikasi*: awal entri "Argumentation Theories" sampai hlm. 51, halaman Kronologi, halaman hak cipta.
-2. Buku fisik untuk nomor halaman: Aziz (*Ilmu Dakwah*), Ilaihi, Hendrikus, Aristoteles (Basabasi), Munawwir, Jumroni, Sugiyono, Abdussamad, dan **Arbi (*Psikologi Komunikasi dan Tabligh*)**. Catatan 13 Nov: PDF Arbi di repositori (handle 41254) hanya lima halaman pindaian, jadi harus buku fisik.
-3. Tangkapan layar halaman kanal `@agustinozulys730` yang memperlihatkan jumlah *subscriber*, disimpan sebagai `assets/bukti/kanal_subscriber_<tanggal>.png`.
-4. Cek redaksi terjemahan QS. An-Nahl 125 dan Al-Ahzab 70 di quran.kemenag.go.id.
-5. Volume dan halaman artikel Marwantika dkk. (2026), Pappas (2024), Băiaș (2025).
+1. ~~Foto tiga halaman *Ensiklopedia Teori Komunikasi*~~ — **SELESAI (11 Des 2026, log `42`):** diganti ke edisi asli Inggris *Encyclopedia of Communication Theory* (SAGE, 2009), PDF lengkap diverifikasi visual dan diarsipkan di `referensi_fulltext\Littlejohn_Foss_2009_Encyclopedia_of_Communication_Theory.pdf`.
+2. **Buku fisik yang masih tersisa (tinggal 1 buku):** **Dori Wuwur Hendrikus, *Retorika* (Kanisius)** untuk `[^45]` (h. 14–16) dan `[^49]` (h. 61–65) — tersedia di Perpustakaan FDIKOM (`808.5 HEN r`) dan Pusat (`808 HEN r`). *(Seluruh buku lain di daftar awal 12–13 Nov sudah selesai/diganti: Abdussamad di log `20`; Aziz, Ilaihi, pengganti Arbi/Jumroni lewat Creswell & Creswell 2023 dan Sugiyono 2022 di log `40`; Munawwir h. 406–407 dan Aristoteles Basabasi h. 19 di log `43`.)*
+3. Tangkapan layar halaman kanal `@agustinozulys730` yang memperlihatkan jumlah *subscriber*, disimpan sebagai `assets/bukti/kanal_subscriber_<tanggal>.png` *(masih terbuka)*.
+4. ~~Cek redaksi terjemahan QS. An-Nahl 125 dan Al-Ahzab 70 di quran.kemenag.go.id~~ — **SELESAI (log `18` & `41`)**.
+5. ~~Volume dan halaman artikel Marwantika dkk. (2026), Pappas (2024), Băiaș (2025)~~ — **SELESAI (log `18`)**.
 
 ## H. Arahan 13 November 2026, 01.06–01.30 WIB
 
