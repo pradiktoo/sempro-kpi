@@ -19,6 +19,7 @@ Dua PDF hasil unduhan dari Internet Archive diverifikasi langsung pada halaman c
    - **h. 19 (Bab 2 Buku I):** *“Retorika dapat didefinisikan sebagai kemampuan menemukan alat-alat persuasi yang tersedia pada setiap keadaan yang dihadapi; fungsi ini hanya dimiliki oleh seni retorika.”*
    - *Koreksi halaman:* Dibetulkan dari `h. 17` (yang dulu berasal dari skripsi lain) menjadi **`h. 19`**.
    - *Catatan transparansi:* Pindaian ini melewatkan halaman kolofon/hak cipta (langsung ke Daftar Isi h. 5); data edisi Basabasi (Yogyakarta, 2018) merujuk katalog Perpusnas RI (OneSearch `IOS1.INLIS000000000812296`).
+   - *Arsip cadangan (tambahan atas arahan Dito 11.33 WIB):* Edisi ilmiah bahasa Inggris lengkap dengan halaman kolofon/ISBN — **`referensi_fulltext\Aristotle_2007_On_Rhetoric_Kennedy_OUP.pdf`** (*On Rhetoric: A Theory of Civic Discourse*, ed. ke-2, terj. George A. Kennedy, New York: Oxford University Press, 2007, ISBN `978-0-19-530508-1`, definisi retorika pada **h. 37**) — ikut disimpan sebagai cadangan apabila sewaktu-waktu ingin dialihkan.
 3. **Dori Wuwur Hendrikus (*Retorika*, Kanisius):** Tidak ditemukan PDF terbuka yang sah di internet; sesuai keputusan Dito (Jalur 3), `[^45]` dan `[^49]` tetap dipertahankan menunggu foto fisik dari Perpustakaan FDIKOM (`808.5 HEN r`) atau Pusat (`808 HEN r`).
 
 ---
