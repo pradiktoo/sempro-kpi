@@ -55,6 +55,8 @@ bahan: istilah yang muncul di naskah 04
 | *Thesis statement* | Pernyataan penelitian. Dugaan awal pada penelitian kualitatif. | “Dugaanku begini; nanti kubuktikan di lapangan.” |
 | *Novelty* | Kebaruan. Hal yang belum dikerjakan penelitian sebelumnya. | Resep yang belum pernah dicoba orang di dapur itu. |
 | *State of the art* | Perkembangan terkini penelitian tentang suatu topik. | Tahu dulu ponsel terbaru sudah bisa apa sebelum merancang yang baru. |
+| *Qualitative codebook* {l} | Buku kode kualitatif: tabel kode turunan teori berisi definisi, aturan kapan dipakai dan tidak dipakai, serta contoh kutipan (Creswell & Creswell 2023, h. 211; tidak ditulis di naskah `04`). | Buku panduan pustakawan untuk menyortir buku ke rak fiksi, sejarah, atau sains. |
+| *Predetermined codes* {l} | Kode yang sudah ditetapkan lebih dulu berdasarkan teori sebelum membaca data (Creswell & Creswell 2023, h. 211; tidak ditulis di naskah `04`). | Label rak sudah disiapkan dulu dari katalog resmi, baru bukunya dimasukkan sesuai jenisnya. |
 
 > [!CATATAN]
 > {l} Kolom contoh sehari-hari buatan untuk belajar, tidak ada di naskah. Pakai untuk memahami, bukan untuk dikutip.

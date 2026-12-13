@@ -5,8 +5,8 @@ kelompok: Epistemologi: teori dan metode
 nomor: Bagian 10 · Epistemologi
 judul: Latihan mengode
 sumber-naskah: Naskah: J.6, Tabel 1.3 dan 1.4
-bahan: 04 bagian J.6, Tabel 1.3, Tabel 1.4; transkrip V1 dan V5; CATATAN_BELAJAR bagian 2, 3, 6; 22_AUDIT B6
-tugas: Jelaskan empat aturan pengodean dengan kalimatmu. Lalu jelaskan kenapa bantahan terhadap alasan cacing pita bukan rebuttal.
+bahan: 04 bagian J.6, Tabel 1.3, Tabel 1.4; transkrip V1 dan V5; CATATAN_BELAJAR bagian 2, 3, 6; 22_AUDIT B6; Toulmin 2003 h. 89–97; Creswell & Creswell 2023 h. 211; Guilfoyle dkk. 2023; Demirel Ucan & Henderson 2026
+tugas: Jelaskan kenapa membuat lembar pengodean dari teori di penelitian kualitatif berbeda dengan membuat kuesioner kuantitatif dari nol, lalu sebutkan empat aturan pengodeanmu.
 ---
 
 > [!INTI]
@@ -33,6 +33,59 @@ tugas: Jelaskan empat aturan pengodean dengan kalimatmu. Lalu jelaskan kenapa ba
 
 > [!CATATAN]
 > Aturan keempat punya pijakan di buku Toulmin sendiri: data dirujuk secara terang, sedangkan *warrant* dirujuk secara diam-diam. {ok} ((Toulmin hlm. 92; teks buku ada di foldermu))
+
+## Asal-usul lembar pengodean: kenapa beda dengan kuesioner kuantitatif?
+
+Bayangkan dua benda: **timbangan badan** dan **buku panduan menyortir buku di perpustakaan**. Kalau kamu bikin timbangan sendiri dari nol di rumah tanpa dikalibrasi lalu langsung dipakai menimbang, angkanya pasti janggal. Lain halnya dengan buku panduan menyortir buku: selama rak-raknya (fiksi, sejarah, sains) diambil dari sistem katalog yang sudah mapan dan aturan batasnya ditulis terang, pustakawan memang boleh menyusun lembar panduannya sendiri sesuai koleksi yang mau disortir.
+
+> [!BANDING] beda
+> **Kuesioner kuantitatif**
+>
+> - Alat ukur psikometris untuk menghasilkan skor angka.
+> - Tidak boleh asal disusun dari nol tanpa uji validitas dan reliabilitas (atau harus mengadopsi instrumen baku yang sudah teruji).
+> - Kalau bikin sendiri dari nol lalu hasilnya “bagus semua”, itu janggal secara ilmiah.
+>
+> **Lembar pengodean kualitatif**
+>
+> - Bukan alat ukur skor, melainkan **buku kode kualitatif (*qualitative codebook*)** berisi **kode turunan teori (*predetermined codes*)**.
+> - Instrumen utamanya tetap peneliti sendiri.
+> - Peneliti memang dianjurkan menurunkan tabel kode dari buku teori yang dipakai, lengkap dengan definisi, aturan kapan kode dipakai dan tidak dipakai, serta contoh kutipan.
+
+> [!CATATAN]
+> {l} Perumpamaan timbangan dan menyortir buku buatan untuk belajar. Dasar metodologi *qualitative codebook* dan *predetermined codes* ada di **Creswell & Creswell (2023), h. 211** (PDF hlm. 241, sudah ada di `referensi_fulltext/` dan Daftar Pustaka no. 10) {ok}. Halaman 211 ini belum dikutip di J.6 naskah `04`, jadi pakai sebagai pegangan jawaban lisan.
+
+### Jujur-jujuran: mana isi Tabel 1.3 yang dari buku asli, mana yang susunan adaptasi?
+
+| Bagian di J.6 dan Tabel 1.3 | Asalnya | Status rujukan |
+| --- | --- | --- |
+| Enam elemen (C, D, W, B, Q, R), definisinya, pertanyaan penuntun, argumen berantai, dan *warrant* tersirat | Langsung dari buku primer Toulmin, *The Uses of Argument* (Essay III, h. 89–97): misalnya *"What have you got to go on?"* untuk Data (h. 90), *"How do you get there?"* untuk *Warrant* (h. 90–91), *warrant* tersirat (h. 92), *qualifier* dan *rebuttal* sebagai pengecualian klaim sendiri (h. 93–94, 97), *backing* bergantung bidang (h. 96). | {ok} ((Toulmin 2003 h. 89–97)) |
+| Kode ketujuh [P] Penyampaian (suara, jeda, mimik, gerak tubuh) | Konsep *pronuntiatio* dalam retorika. | {k} ((Hendrikus 2009; halaman masih perlu dicek ke buku)) |
+| Bentuk tabel 3 kolom dan rumusan empat aturan pengodean di J.6 | **Susunan adaptasi** peneliti/agen untuk mencegah tumpang tindih kode pada transkrip videomu (misalnya agar ayat tidak masuk D dan B sekaligus, dan agar *rebuttal* tidak tertukar dengan membantah orang lain). Bukan salinan mentah dari satu jurnal tertentu, tetapi sah secara metodologi sebagai *qualitative codebook* turunan teori. | {l} {ok} ((dasar metodologi: Creswell & Creswell 2023 h. 211)) |
+
+### Bukan sekadar mencocokkan kata kunci
+
+Mengode tidak sama dengan mencari kata tertentu (misalnya setiap ada kata “karena” langsung dikode Data). Toulmin sendiri memperingatkan bahwa tes tata bahasa saja tidak cukup (*"By grammatical tests alone, the distinction may appear far from clear"*, h. 91) {ok}.
+
+Yang menentukan kode adalah **fungsi logis kalimatnya**, sedangkan kata penghubung hanya petunjuk awal. Lihat contoh nyata kata **“karena”** di video V1 (Tabel 1.4):
+
+- Detik 00:46 — *“**Karena** teknologi modern bisa mensterilkan bakteri patogen, menghilangkan cacing pita.”* → dikode **[D]1** karena isinya **fakta khusus** yang dipakai sebagai bukti.
+- Detik 01:52 — *“**Karena** iman tidak membutuhkan pembuktian laboratorium.”* → dikode **[W]3** karena isinya **prinsip umum** yang menjembatani “belum ada alasan ilmiah” ke “sains bukan dasar utama ketaatan”.
+
+### Bagaimana karya ilmiah terdahulu mengode dengan Toulmin?
+
+Peneliti di jurnal internasional maupun kajian dakwah di Indonesia memang menyusun atau mengadaptasi lembar kode dari teori Toulmin sesuai jenis datanya:
+
+1. **Guilfoyle, Hillier, & Fancourt (2023)** — meneliti argumentasi sains dan agama berbasis Toulmin. Mereka **menyusun rubrik pengodean sendiri** dari literatur dan masukan pakar, lalu menyempurnakannya berulang lewat uji kesepakatan antarpengode (awalnya `α = 0,6870`, lalu naik setelah rubrik diperbaiki). {ok} ((Daftar Pustaka no. 14; PDF pracetak di folder h. 6–9))
+2. **Demirel Ucan & Henderson (2026)** — meneliti argumentasi sains dan pendidikan agama dengan model Toulmin (bahkan mencontohkan doktrin *Tawhid* dalam Islam sebagai *backing*). Mereka juga menurunkan **pertanyaan penuntun** untuk tiap elemen, seperti *"How does that evidence support your claim?"* untuk *warrant* dan *"Under what circumstances might your claim not be true?"* untuk *rebuttal*. {ok} ((Daftar Pustaka no. 11; PDF di folder h. 21–23))
+3. **Hatta (2025)** — memetakan transkrip ceramah Quraish Shihab ke enam elemen Toulmin secara kualitatif deskriptif tanpa skor statistik, dan melaporkan apa adanya bila elemennya tidak lengkap. {ok} ((Daftar Pustaka no. 16; Kajian Terdahulu no. 8 — catatan: di folder baru dibaca ringkasan/abstrak))
+4. **Pembanding literatur metodologi internasional lainnya.** **Erduran, Simon, & Osborne (2004)** (tercantum di daftar rujukan PDF Guilfoyle dkk. dan Demirel Ucan dkk.) mempopulerkan *Toulmin's Argument Pattern* (TAP) dan mengakui batas D–W–B di tuturan lisan sering kabur sehingga peneliti memang harus membuat aturan keputusan pengodean sendiri (bedanya, mereka memberi skor kualitas Level 1–5, sedangkan kamu deskriptif). **Qin & Karabacak (2010)** di analisis esai memakai adaptasi *rebuttal* untuk “bantahan balik argumen lawan”, berbeda dari definisi asli Toulmin (2003, h. 93–94) yang kamu pakai. Sementara **Hsieh & Shannon (2005)** menamai pendekatan turunan teori ini *directed content analysis* dan memperingatkan bahaya bias konfirmasi bila peneliti memaksa data cocok ke semua kotak teori. {l} ((tiga artikel pembanding ini tidak ada PDF penuhnya di folder dan tidak dikutip di naskah `04`; dipakai sebagai wawasan lisan))
+
+> [!PERINGATAN]
+> **Tiga hal yang bikin pengodean kualitatif jadi “janggal ilmiah” (wajib dijaga):**
+>
+> 1. **Memaksa semua kotak terisi supaya kelihatan bagus.** Kalau di video tidak ada *backing* atau *rebuttal*, wajib ditulis “tidak ditemukan” (seperti yang sudah dilakukan pada argumen 1 dan 2 di Tabel 1.4).
+> 2. **Menyerahkan pengodean sepenuhnya ke AI tanpa menonton videonya sendiri.** Instrumen utamanya kamu; kamu harus menonton sendiri dan berani mengoreksi bila menurutmu fungsi kalimatnya berbeda.
+> 3. **Tidak bisa menjelaskan dasar metodologi lembar pengodean.** Peganganmu: isi dari **Toulmin (2003, h. 90–97)**, cara menyusun *qualitative codebook* dari **Creswell & Creswell (2023, h. 211)**, dan diuji konsistensinya lewat pengodean ulang serta diskusi pembimbing (J.8).
 
 ## Tabel 1.4 dijelaskan dari nol
 
@@ -170,6 +223,30 @@ Dasar: Tabel 1.3 baris Modalitas; V2 detik 00:00. Jawaban ini {l}; keputusan kod
 Modalitas. Kata itu menunjukkan seberapa pasti klaimnya dinyatakan: bukan “tidak ada”, tetapi “belum ada”. Penutur sendiri menegaskannya dengan meminta kata itu digarisbawahi.
 
 Dasar: Tabel 1.4 baris Q2; V1 detik 01:00.
+
+### T: Lembar pengodean (Tabel 1.3) ini kamu bikin sendiri atau mengambil dari peneliti lain? Emang boleh?
+
+Boleh di penelitian kualitatif, selama tidak mengarang kategorinya sendiri. Enam elemen, definisi, dan pertanyaan penuntunnya saya turunkan langsung dari buku primer Toulmin halaman 90 sampai 97, ditambah unsur penyampaian dari retorika. Yang saya susun sendiri adalah format tabel dan empat aturan batasnya agar pengodean transkrip tidak tumpang tindih. Dalam metodologi kualitatif, Creswell dan Creswell halaman 211 memang menganjurkan peneliti berbasis teori menyusun *qualitative codebook* (*predetermined codes*) seperti ini.
+
+Dasar: J.6, Tabel 1.3; Toulmin (2003) h. 90–97 {ok}; Creswell & Creswell (2023) h. 211 {ok} (pegangan lisan {l}, belum dikutip di J.6).
+
+### T: Apa bedanya bikin tabel pengodean sendiri di kualitatif dengan bikin kuesioner sendiri dari nol di kuantitatif?
+
+Kuesioner kuantitatif adalah alat ukur angka yang wajib melewati uji validitas dan reliabilitas sebelum dipakai; kalau disusun asal dari nol, hasilnya janggal. Di kualitatif, instrumen utamanya tetap peneliti sendiri. Tabel 1.3 bukan alat ukur skor, melainkan panduan transparansi cara membaca transkrip dari teori yang sudah mapan, supaya penguji bisa mengecek mengapa satu kalimat diberi kode tertentu. Peneliti Toulmin di jurnal sains-agama seperti Guilfoyle dkk. dan Demirel Ucan & Henderson juga menyusun rubrik dan pertanyaan penuntun adaptasi sendiri dari teori Toulmin.
+
+Dasar: J.6, ck. 59 Abdussamad h. 141 {ok}; Creswell & Creswell (2023) h. 211 {ok}; Guilfoyle dkk. (2023) PDF pracetak h. 6–9 {ok}; Demirel Ucan & Henderson (2026) h. 21–23 {ok}. Jawaban ini {l}.
+
+### T: Kamu mengode cuma melihat kata-kata tertentu seperti “karena” atau “jadi”?
+
+Tidak. Kata sambung hanya petunjuk awal, bukan penentu mutlak. Toulmin sendiri di halaman 91 mengingatkan bahwa tes tata bahasa saja tidak cukup untuk membedakan elemen argumen. Penentunya adalah fungsi logis kalimat. Contohnya di video V1, kalimat detik 00:46 dan 01:52 sama-sama diawali kata “karena”, tetapi yang 00:46 dikode Data karena berisi fakta khusus, sedangkan yang 01:52 dikode *Warrant* karena berisi prinsip umum penghubung bukti ke klaim.
+
+Dasar: Toulmin (2003) h. 91 {ok}; Tabel 1.4 baris D1 (00:46) dan W3 (01:52). Jawaban ini {l}.
+
+### T: Bagaimana kamu memastikan pengodeanmu tidak memaksa data supaya cocok semua dengan teori Toulmin?
+
+Pertama, elemen yang memang tidak diucapkan penutur tidak saya paksa ada; di Tabel 1.4 sendiri *backing* dan *rebuttal* dilaporkan “tidak ditemukan” pada argumen pertama dan kedua, dan *warrant* yang tidak diucapkan ditandai tersirat. Kedua, saya mengecek ulang dengan pengodean ulang setelah jeda tanpa melihat hasil pertama, lalu mendiskusikan kode yang meragukan atau berbeda dengan dosen pembimbing.
+
+Dasar: Keterangan Tabel 1.4; J.6 aturan keempat; J.8. Jawaban ini {l}.
 
 ## Data: latihan
 

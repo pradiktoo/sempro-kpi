@@ -2,7 +2,7 @@
 
 Berkas ini mengumpulkan semua arahan Dito agar tidak perlu diulang. Bila ada arahan baru, **tambahkan di sini** dengan tanggalnya. Bila dua arahan bertentangan, yang bertanggal lebih baru yang berlaku.
 
-Terakhir diperbarui: 11 Desember 2026.
+Terakhir diperbarui: 13 Desember 2026.
 
 ## A. Lingkup dan cara kerja
 
@@ -151,3 +151,8 @@ Tambahan untuk Bagian F (menunggu jawaban Dito, per 13 Nov 02.20): lihat `18` Ba
 1. Dito meminta tampilan proposal dirapikan, kata yang tidak perlu dibuang (termasuk di catatan kaki), lalu dilaporkan dan dibuatkan PDF.
 2. Diterapkan Claude (log `45`): sampul dipenggal rapi; kepala kolom Tabel 1.1 menjadi "Judul Video"; keterangan berulang di `[^16]` dan `[^20]` dibuang; "bertagar" ditambahkan di C; tinggi baris ayat dikunci 28 pt di `tools/build_docx.py`.
 3. Huruf Traditional Arabic tidak terpasang di laptop Dito. Disarankan memasang *Arabic Supplemental Fonts* Windows dan memperbarui daftar isi di Word (Ctrl+A, F9) sebelum mencetak atau mengekspor PDF resmi.
+
+## R. Arahan 13 Desember 2026, 19.08 WIB (Pembaruan Bahan Belajar: Dasar Metodologi Lembar Pengodean)
+
+1. Dito meminta penjelasan mengenai asal-usul lembar pengodean, perbedaannya dengan membuat kuesioner kuantitatif dari nol, prinsip fungsi logis vs kata kunci, serta contoh praktik pengodean Toulmin di karya ilmiah terdahulu dimasukkan ke `BELAJAR_SEMPRO\`.
+2. Diterapkan Antigravity pada cabang `kerja/antigravity` (log `46`): pembaruan `BELAJAR_SEMPRO\isi\10_mengode.md`, `09_metode.md`, `12_kuis.md`, `15_istilah.md`, `00_mulai.md`, dan `00_BACA_DULU_CARA_PAKAI_DAN_UPDATE.md`, lalu pembangunan ulang HTML layar, versi cetak, dan PDF (91 tanya-jawab, 26 soal kuis, 47 kartu, 67 hlm PDF). **Naskah `04` dan `.docx` tidak diubah.**

@@ -43,7 +43,7 @@ tugas: Ceritakan langkah kerjamu dari menonton video sampai menarik kesimpulan. 
 
 ## J.6 Instrumen
 
-Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lembar pengodean, yaitu tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Isi dan aturannya ada di [Latihan mengode](#mengode). {ok} ((ck. 59, Abdussamad h. 141))
+Instrumen utama penelitian kualitatif adalah peneliti sendiri. Alat bantunya lembar pengodean, yaitu tabel kerja untuk menandai setiap kalimat transkrip sesuai fungsinya dalam argumen. Isi, aturan, serta penjelasan mengapa menyusun lembar pengodean dari teori (*qualitative codebook*) sah di penelitian kualitatif dan berbeda dengan kuesioner kuantitatif ada di [Latihan mengode](#mengode). {ok} ((ck. 59, Abdussamad h. 141)) {l} ((pegangan lisan *qualitative codebook*: Creswell & Creswell 2023 h. 211))
 
 ## J.7 Teknik analisis data: tiga langkah Miles dan Huberman
 

@@ -228,6 +228,33 @@ Penjelasan: Huruf adalah jenis label, angka adalah urutan argumen. D2 adalah buk
 
 Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argumen kedua, dan kesimpulan argumen kedua menjadi bukti argumen ketiga.
 
+### S: Di penelitian kualitatif berbasis teori, buku metodologi mana di Daftar Pustakamu yang membolehkan peneliti menyusun tabel kode awal (*qualitative codebook*) dari teori?
+
+- [ ] Sugiyono (2022) h. 124
+- [x] Creswell & Creswell (2023) h. 211
+- [ ] Hendrikus (2009) h. 14
+- [ ] Bigliardi (2017) h. 146
+
+Penjelasan: Creswell & Creswell (2023) h. 211 (bagian Predetermined Codes) menganjurkan penyusunan qualitative codebook dari teori, lengkap dengan definisi, aturan batas pakai/tidak pakai, dan contoh kutipan. Bukunya ada di Daftar Pustaka no. 10 (pegangan lisan, belum dikutip di J.6).
+
+### S: Di video V1, kalimat detik 00:46 dan 01:52 sama-sama diawali kata “karena”, tetapi kodenya berbeda (D1 dan W3). Mengapa?
+
+- [ ] Karena durasinya berbeda
+- [ ] Karena yang satu diucapkan lebih keras
+- [x] Karena pengodean melihat fungsi logis kalimat (fakta khusus vs prinsip umum), bukan sekadar kata sambungnya
+- [ ] Karena setiap video hanya boleh punya satu Data
+
+Penjelasan: Toulmin (2003, h. 91) mengingatkan bahwa tes kata sambung/tata bahasa saja tidak cukup. Detik 00:46 berisi fakta khusus (Data), sedangkan detik 01:52 berisi prinsip umum penghubung (Warrant).
+
+### S: Mengapa menulis “tidak ditemukan” untuk elemen yang memang tidak ada di video itu penting secara ilmiah?
+
+- [ ] Supaya tabelnya lebih pendek
+- [x] Menunjukkan peneliti tidak memaksa data masuk ke semua kotak teori (menghindari bias konfirmasi)
+- [ ] Supaya tidak perlu melakukan pengodean ulang
+- [ ] Karena model Toulmin melarang keenam elemen muncul bersamaan
+
+Penjelasan: Lembar pengodean bukan kuesioner yang harus "bagus semua". Melaporkan elemen yang absen apa adanya menjaga kejujuran analisis kualitatif.
+
 ## Data: kartu
 
 ### Kajian terdahulu
@@ -265,6 +292,8 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Konstruktivisme | Paradigma yang memandang realitas komunikasi sebagai hasil pemaknaan. |
 | Triangulasi sumber | Membandingkan isi video dengan keterangan Prof. Zulys di podcast. |
 | Das Sollen dan das Sein | Yang seharusnya (idealita) dan yang terjadi (realita). |
+| Qualitative codebook | Buku kode kualitatif: tabel daftar kode turunan teori, definisi, aturan pakai/tidak pakai, dan contoh kutipan (Creswell & Creswell 2023, h. 211; pegangan lisan). |
+| Predetermined codes | Kode yang ditetapkan lebih dulu dari teori sebelum menganalisis data (Creswell & Creswell 2023, h. 211; pegangan lisan). |
 
 ### Siapa bilang apa
 
@@ -285,7 +314,7 @@ Penjelasan: Tiga argumen berantai. Kesimpulan argumen pertama menjadi bukti argu
 | Guilfoyle dkk. (2023) | Siswa lebih sulit merumuskan penghubung bukti dan klaim daripada mengenali keduanya. Dasar dugaan warrant. |
 | Aziz (2016) | Ilmu Dakwah. Definisi dakwah h. 19; seruan/ajakan h. 6, 17–18; metode QS. An-Nahl 125 h. 390, 392–393, 397. |
 | Ilaihi (2010) | Komunikasi Dakwah. Enam unsur dakwah h. 19–21; qaulan baligha h. 172–173; qaulan sadida h. 187–188. |
-| Creswell & Creswell (2023) | Research Design ed. ke-6. The Constructivist Worldview h. 9–10 (paradigma konstruktivisme, catatan kaki 57). |
+| Creswell & Creswell (2023) | Research Design ed. ke-6. The Constructivist Worldview h. 9–10 (paradigma konstruktivisme, catatan kaki 57). Pegangan lisan: Predetermined Codes / qualitative codebook h. 211. |
 | Sugiyono (2022) | Metode Penelitian Kualitatif. Observasi pasif/nonpartisipan h. 106–107 dan studi dokumen h. 124 (catatan kaki 58). |
 | Abdussamad (2021) | Peneliti sebagai instrumen h. 141; Miles dan Huberman h. 176; ketekunan pengamatan h. 189 (catatan kaki 59–61). |
 | Susanto dkk. (2023) | Triangulasi sumber dan teori, h. 56–57 (catatan kaki 62). |
